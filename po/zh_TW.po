@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: 2024-03-20 17:20+0800\n"
 "Last-Translator: 錢政維 <e.cwchien@gmail.com>\n"
 "Language: zh_TW\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -40,8 +40,7 @@ msgid "Empty note"
 msgstr "空白註解"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "取消"
 
@@ -56,8 +55,7 @@ msgid "Complete"
 msgstr "完成"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "屬性..."
 
@@ -127,11 +125,6 @@ msgid "Open Pop-Up Note"
 msgstr "開啟彈出式註解"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "儲存內嵌檔案…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "回覆"
@@ -142,8 +135,8 @@ msgid "Delete Thread"
 msgstr "刪除討論串"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "刪除"
 
@@ -166,6 +159,11 @@ msgstr "啟用文字選取"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "將目前屬性設為預設"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "儲存內嵌檔案…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -211,8 +209,7 @@ msgid "Insert Vertex"
 msgstr "插入頂點"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "刪除線"
 
@@ -454,14 +451,12 @@ msgid "Appearance"
 msgstr "外觀"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "粗體"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "斜體"
 
@@ -476,15 +471,13 @@ msgid "Size"
 msgstr "大小"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "顏色"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "不透明度"
 
@@ -1608,8 +1601,8 @@ msgstr "檔案"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "設定由 Qt 存放在這個平台的個別使用者位置；在 Windows 上是登錄檔的 "
 "<code>HKEY_CURRENT_USER\\Software\\Sheaf</code> 之下。沒有可供手動編輯的設定檔。"
@@ -1622,11 +1615,9 @@ msgstr "致謝"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
-msgstr ""
-"Sheaf 是 PDF Arranger 的 PySide6 移植，而後者本身衍生自 PDF-"
-"Shuffler。它是一個獨立的專案，與兩者都沒有從屬關係。"
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
+msgstr "Sheaf 是 PDF Arranger 的 PySide6 移植，而後者本身衍生自 PDF-Shuffler。它是一個獨立的專案，與兩者都沒有從屬關係。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1642,6 +1633,11 @@ msgstr "依 GNU General Public License 第 3 版或更新版本授權。"
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "使用者指南"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "版本資訊"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2201,8 +2197,7 @@ msgid "Circle"
 msgstr "圓形"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "註解"
 
@@ -3058,8 +3053,7 @@ msgid "Modified"
 msgstr "修改日期"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "底線"
 

@@ -95,6 +95,17 @@ fi
 echo "Running build for `arch` architecture"
 
 #===============================================
+# Release readiness
+#===============================================
+# Before the clean-up, so a refused build leaves the last one in dist/. Stops
+# a build whose version is already released, or whose release notes were not
+# rolled over after the last release; it prints the reason and the fix.
+python sheaf/_release_guard.py
+if [ $? -ne 0 ]; then
+    exit 1
+fi
+
+#===============================================
 # Clean-up
 #===============================================
 # build/mo is regenerated below; removing all of build/ keeps a stale catalogue

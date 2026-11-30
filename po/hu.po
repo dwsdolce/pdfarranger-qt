@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: hu\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -36,8 +36,7 @@ msgid "Empty note"
 msgstr "Üres jegyzet"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -52,8 +51,7 @@ msgid "Complete"
 msgstr "Befejezés"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Tulajdonságok..."
 
@@ -123,11 +121,6 @@ msgid "Open Pop-Up Note"
 msgstr "Felugró jegyzet megnyitása"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "Beágyazott fájl mentése…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Válasz"
@@ -138,8 +131,8 @@ msgid "Delete Thread"
 msgstr "Szál törlése"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Törlés"
 
@@ -162,6 +155,11 @@ msgstr "Szövegkijelölés engedélyezése"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Jelenlegi tulajdonságok beállítása alapértelmezettként"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "Beágyazott fájl mentése…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -207,8 +205,7 @@ msgid "Insert Vertex"
 msgstr "Csúcspont beszúrása"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Áthúzás"
 
@@ -453,14 +450,12 @@ msgid "Appearance"
 msgstr "Megjelenés"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "Félkövér"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "Dőlt"
 
@@ -475,15 +470,13 @@ msgid "Size"
 msgstr "Méret"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Szín"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Átlátszatlanság"
 
@@ -981,9 +974,9 @@ msgid ""
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"A Sheaf PDF-dokumentumokat egyesít, bont, rendez át, forgat és vág "
-"körbe. Minden a memóriában történik, azokon az oldalakon, amelyeket lát; "
-"semmi sem íródik ki, amíg nem ment."
+"A Sheaf PDF-dokumentumokat egyesít, bont, rendez át, forgat és vág körbe. "
+"Minden a memóriában történik, azokon az oldalakon, amelyeket lát; semmi sem "
+"íródik ki, amíg nem ment."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1777,8 +1770,8 @@ msgstr "Fájlok"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "A beállításokat a Qt tárolja ezen a rendszeren a felhasználónkénti helyen; "
 "Windowson ez a beállításjegyzék a "
@@ -1793,11 +1786,11 @@ msgstr "Köszönetnyilvánítás"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"A Sheaf a PDF Arranger PySide6-ra készült átirata, amely maga a "
-"PDF-Shufflerből származik. Külön projekt, és egyikkel sincs kapcsolatban."
+"A Sheaf a PDF Arranger PySide6-ra készült átirata, amely maga a PDF-"
+"Shufflerből származik. Külön projekt, és egyikkel sincs kapcsolatban."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1813,6 +1806,11 @@ msgstr "A GNU General Public License 3. vagy későbbi változata alatt kiadva."
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Felhasználói kézikönyv"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "Kiadási megjegyzések"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2379,8 +2377,7 @@ msgid "Circle"
 msgstr "Kör"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "Megjegyzés"
 
@@ -3252,8 +3249,7 @@ msgid "Modified"
 msgstr "Módosítva"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Aláhúzás"
 

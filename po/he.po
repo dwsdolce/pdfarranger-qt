@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: 2023-06-12 11:22+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language: he\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -36,8 +36,7 @@ msgid "Empty note"
 msgstr "הערה ריקה"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "ביטול"
 
@@ -52,8 +51,7 @@ msgid "Complete"
 msgstr "השלמה"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "מאפיינים..."
 
@@ -123,11 +121,6 @@ msgid "Open Pop-Up Note"
 msgstr "פתיחת הערה קופצת"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "שמירת הקובץ המוטמע…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "תגובה"
@@ -138,8 +131,8 @@ msgid "Delete Thread"
 msgstr "מחיקת השרשור"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "מחיקה"
 
@@ -162,6 +155,11 @@ msgstr "הפעלת בחירת טקסט"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "הגדרת המאפיינים הנוכחיים כברירת מחדל"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "שמירת הקובץ המוטמע…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -207,8 +205,7 @@ msgid "Insert Vertex"
 msgstr "הוספת קודקוד"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "קו חוצה"
 
@@ -452,14 +449,12 @@ msgid "Appearance"
 msgstr "מראה"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "מודגש"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "נטוי"
 
@@ -474,15 +469,13 @@ msgid "Size"
 msgstr "גודל"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "צבע"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "אטימות"
 
@@ -974,8 +967,8 @@ msgid ""
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"Sheaf ממזג, מפצל, מסדר מחדש, מסובב וחותך מסמכי PDF. הכול מתרחש "
-"בזיכרון, על העמודים שרואים; שום דבר אינו נכתב עד השמירה."
+"Sheaf ממזג, מפצל, מסדר מחדש, מסובב וחותך מסמכי PDF. הכול מתרחש בזיכרון, על "
+"העמודים שרואים; שום דבר אינו נכתב עד השמירה."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1715,12 +1708,12 @@ msgstr "קבצים"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "ההגדרות נשמרות על ידי Qt במיקום המיועד למשתמש יחיד בפלטפורמה הזאת; ב־Windows"
-" זהו הרישום תחת <code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. אין "
-"קובץ תצורה לעריכה ידנית."
+" זהו הרישום תחת <code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. אין קובץ "
+"תצורה לעריכה ידנית."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1730,11 +1723,11 @@ msgstr "תודות"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"Sheaf הוא הסבה של PDF Arranger ל־PySide6, והוא עצמו נגזר מ־PDF-"
-"Shuffler. זהו מיזם נפרד ואינו קשור לאף אחד מהם."
+"Sheaf הוא הסבה של PDF Arranger ל־PySide6, והוא עצמו נגזר מ־PDF-Shuffler. זהו"
+" מיזם נפרד ואינו קשור לאף אחד מהם."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1750,6 +1743,11 @@ msgstr "מופץ ברישיון GNU General Public License גרסה 3 או מא�
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "מדריך למשתמש"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "הערות גרסה"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2317,8 +2315,7 @@ msgid "Circle"
 msgstr "עיגול"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "הערה"
 
@@ -3196,8 +3193,7 @@ msgid "Modified"
 msgstr "נערך"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "קו תחתון"
 

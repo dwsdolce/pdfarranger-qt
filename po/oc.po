@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: 2026-02-15 15:16+0100\n"
 "Last-Translator: Quentin PAGÈS\n"
 "Language: oc\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -35,8 +35,7 @@ msgid "Empty note"
 msgstr "Nòta voida"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Anullar"
 
@@ -51,8 +50,7 @@ msgid "Complete"
 msgstr "Acabar"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Proprietats..."
 
@@ -122,11 +120,6 @@ msgid "Open Pop-Up Note"
 msgstr "Dobrir la nòta contextuala"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "Enregistrar lo fichièr incorporat…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Respondre"
@@ -137,8 +130,8 @@ msgid "Delete Thread"
 msgstr "Suprimir lo fial"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Suprimir"
 
@@ -161,6 +154,11 @@ msgstr "Activar la seleccion de tèxte"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Definir las proprietats actualas per defaut"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "Enregistrar lo fichièr incorporat…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -206,8 +204,7 @@ msgid "Insert Vertex"
 msgstr "Inserir un vertèx"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Raiat"
 
@@ -439,14 +436,12 @@ msgid "Appearance"
 msgstr "Aparéncia"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "Gras"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "Italic"
 
@@ -461,15 +456,13 @@ msgid "Size"
 msgstr "Talha"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Color"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Opacitat"
 
@@ -961,9 +954,9 @@ msgid ""
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"Sheaf fusiona, devesís, reorganiza, vira e retalha de documents PDF. "
-"Tot se passa en memòria sus las paginas que vesètz ; res es pas escrich fins"
-" que enregistretz."
+"Sheaf fusiona, devesís, reorganiza, vira e retalha de documents PDF. Tot se "
+"passa en memòria sus las paginas que vesètz ; res es pas escrich fins que "
+"enregistretz."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1755,13 +1748,13 @@ msgstr "Fichièrs"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "Los reglatges son enregistrats per Qt a l'emplaçament per utilizaire "
 "d'aquesta plataforma ; sus Windows es lo registre jos "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. I a pas cap de "
-"fichièr de configuracion de modificar a la man."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. I a pas cap de fichièr de "
+"configuracion de modificar a la man."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1771,11 +1764,11 @@ msgstr "Crèdits"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"Sheaf es un portatge en PySide6 de PDF Arranger, que el meteis "
-"descend de PDF-Shuffler. Es un projècte separat e es afiliat a cap dels dos."
+"Sheaf es un portatge en PySide6 de PDF Arranger, que el meteis descend de "
+"PDF-Shuffler. Es un projècte separat e es afiliat a cap dels dos."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1791,6 +1784,11 @@ msgstr "Difusat jos la GNU General Public License version 3 o ulteriora."
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Guida de l'utilizaire"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "Nòtas de version"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2348,8 +2346,7 @@ msgid "Circle"
 msgstr "Cercle"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "Comentari"
 
@@ -3220,8 +3217,7 @@ msgid "Modified"
 msgstr "Modificacion"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Soslinhar"
 

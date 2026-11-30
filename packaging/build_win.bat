@@ -26,6 +26,17 @@ if errorlevel 1 (
 echo Running build for %PROCESSOR_ARCHITECTURE% architecture
 
 REM ===============================================
+REM Release readiness
+REM ===============================================
+REM Before the clean-up, so a refused build leaves the last one in dist\.
+REM Stops a build whose version is already released, or whose release
+REM notes were not rolled over after the last release.
+python sheaf\_release_guard.py
+if errorlevel 1 (
+    exit /b 1
+)
+
+REM ===============================================
 REM Clean-up
 REM ===============================================
 REM build\mo is regenerated below; removing all of build\ keeps a stale

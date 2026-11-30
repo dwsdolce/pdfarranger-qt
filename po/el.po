@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDF Arranger 1.9.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: 2023-06-12 10:30+0300\n"
 "Last-Translator: Manussos Pulinakis "
 "<38626261+manussos@users.noreply.github.com>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -40,8 +40,7 @@ msgid "Empty note"
 msgstr "Κενή σημείωση"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Ακύρωση"
 
@@ -56,8 +55,7 @@ msgid "Complete"
 msgstr "Ολοκλήρωση"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Ιδιότητες..."
 
@@ -127,11 +125,6 @@ msgid "Open Pop-Up Note"
 msgstr "Άνοιγμα αναδυόμενης σημείωσης"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "Αποθήκευση ενσωματωμένου αρχείου…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Απάντηση"
@@ -142,8 +135,8 @@ msgid "Delete Thread"
 msgstr "Διαγραφή νήματος"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Διαγραφή"
 
@@ -166,6 +159,11 @@ msgstr "Ενεργοποίηση επιλογής κειμένου"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Ορισμός τρεχουσών ιδιοτήτων ως προεπιλογή"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "Αποθήκευση ενσωματωμένου αρχείου…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -211,8 +209,7 @@ msgid "Insert Vertex"
 msgstr "Εισαγωγή κορυφής"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Διακριτή διαγραφή"
 
@@ -459,14 +456,12 @@ msgid "Appearance"
 msgstr "Εμφάνιση"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "Έντονα"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "Πλάγια"
 
@@ -481,15 +476,13 @@ msgid "Size"
 msgstr "Μέγεθος"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Χρώμα"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Αδιαφάνεια"
 
@@ -991,9 +984,9 @@ msgid ""
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"Το Sheaf συγχωνεύει, διαχωρίζει, αναδιατάσσει, περιστρέφει και "
-"περικόπτει έγγραφα PDF. Όλα συμβαίνουν στη μνήμη, πάνω στις σελίδες που "
-"βλέπετε· τίποτα δεν γράφεται ώσπου να αποθηκεύσετε."
+"Το Sheaf συγχωνεύει, διαχωρίζει, αναδιατάσσει, περιστρέφει και περικόπτει "
+"έγγραφα PDF. Όλα συμβαίνουν στη μνήμη, πάνω στις σελίδες που βλέπετε· τίποτα"
+" δεν γράφεται ώσπου να αποθηκεύσετε."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1800,8 +1793,8 @@ msgstr "Αρχεία"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "Οι ρυθμίσεις αποθηκεύονται από το Qt στη θέση που προορίζεται για κάθε "
 "χρήστη σε αυτήν την πλατφόρμα· στα Windows είναι το μητρώο κάτω από το "
@@ -1816,12 +1809,12 @@ msgstr "Ευχαριστίες"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"Το Sheaf είναι μεταφορά του PDF Arranger σε PySide6, το οποίο με "
-"τη σειρά του προέρχεται από το PDF-Shuffler. Είναι ξεχωριστό έργο και δεν "
-"συνδέεται με κανένα από τα δύο."
+"Το Sheaf είναι μεταφορά του PDF Arranger σε PySide6, το οποίο με τη σειρά "
+"του προέρχεται από το PDF-Shuffler. Είναι ξεχωριστό έργο και δεν συνδέεται "
+"με κανένα από τα δύο."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1837,6 +1830,11 @@ msgstr "Υπό την άδεια GNU General Public License έκδοσης 3 ή 
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Οδηγός χρήσης"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "Σημειώσεις έκδοσης"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2408,8 +2406,7 @@ msgid "Circle"
 msgstr "Κύκλος"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "Σχόλιο"
 
@@ -3283,8 +3280,7 @@ msgid "Modified"
 msgstr "Τροποποιήθηκε"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Υπογράμμιση"
 

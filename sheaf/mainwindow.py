@@ -68,6 +68,8 @@ from . import (
     APP_NAME,
     PROJECT_URL,
     UPSTREAM_URL,
+    __build__,
+    __version__,
     __version_string__,
     booklet,
     clipboard,
@@ -86,6 +88,7 @@ from . import (
     tools,
     viewer,
 )
+from .app import release_notes_path
 from .core import DocumentSet, Page, PDFDocError
 from .export import SaveOptions, export
 from .find import Query
@@ -548,6 +551,10 @@ class MainWindow(QMainWindow):
         self.act_help = self._action("User Guide", mnemonic=False)
         self.act_help.setShortcut(QKeySequence.HelpContents)
         self.act_help.triggered.connect(self.show_help)
+
+        self.act_release_notes = self._action("Release Notes", mnemonic=False)
+        self.act_release_notes.triggered.connect(self.show_release_notes)
+        self.act_release_notes.setEnabled(release_notes_path() is not None)
 
         self.act_project = self._action("Project on GitHub", mnemonic=False)
         self.act_project.triggered.connect(self.open_project_page)
@@ -3601,6 +3608,7 @@ class MainWindow(QMainWindow):
 
         m = self._menu(bar, "_Help", role="Help")
         m.addAction(self.act_help)
+        m.addAction(self.act_release_notes)
         m.addSeparator()
         m.addAction(self.act_project)
         m.addAction(self.act_about)
@@ -6438,6 +6446,15 @@ class MainWindow(QMainWindow):
         self._help_dialog.show()
         self._help_dialog.raise_()
         self._help_dialog.activateWindow()
+
+    def show_release_notes(self):
+        """The release notes. Non-modal, like the user guide."""
+        if getattr(self, "_release_notes_dialog", None) is None:
+            self._release_notes_dialog = dialogs.ReleaseNotesDialog(
+                release_notes_path(), __version__, __build__, self)
+        self._release_notes_dialog.show()
+        self._release_notes_dialog.raise_()
+        self._release_notes_dialog.activateWindow()
 
     def open_project_page(self):
         """Open the repository in the user's browser.

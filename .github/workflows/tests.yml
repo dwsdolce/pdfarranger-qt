@@ -81,6 +81,12 @@ jobs:
       - name: Check the documentation
         run: python tools/check_docs.py
 
+      # A version already tagged with commits after it, or release notes not
+      # rolled over after the last release. The same check the application
+      # makes when started from a checkout, and every build script makes first.
+      - name: Check release readiness
+        run: python sheaf/_release_guard.py
+
       # The gate the first version of this workflow deliberately left out,
       # because `ruff check` reported 108 findings and starting red teaches
       # nobody anything. Those are cleaned up now -- 98 mechanically, ten by

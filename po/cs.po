@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: 2023-07-10 15:37+0000\n"
 "Last-Translator: PavelZ\n"
 "Language: cs_CZ\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -32,8 +32,7 @@ msgid "Empty note"
 msgstr "Prázdná poznámka"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Zrušit"
 
@@ -48,8 +47,7 @@ msgid "Complete"
 msgstr "Dokončit"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Vlastnosti..."
 
@@ -119,11 +117,6 @@ msgid "Open Pop-Up Note"
 msgstr "Otevřít vyskakovací poznámku"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "Uložit vložený soubor…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Odpovědět"
@@ -134,8 +127,8 @@ msgid "Delete Thread"
 msgstr "Odstranit vlákno"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Smazat"
 
@@ -158,6 +151,11 @@ msgstr "Povolit výběr textu"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Nastavit aktuální vlastnosti jako výchozí"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "Uložit vložený soubor…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -203,8 +201,7 @@ msgid "Insert Vertex"
 msgstr "Vložit vrchol"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Přeškrtnutí"
 
@@ -448,14 +445,12 @@ msgid "Appearance"
 msgstr "Vzhled"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "Tučné"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "Kurzíva"
 
@@ -470,15 +465,13 @@ msgid "Size"
 msgstr "Velikost"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Barva"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Krytí"
 
@@ -974,9 +967,8 @@ msgid ""
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"Sheaf slučuje, dělí, přeskupuje, otáčí a ořezává dokumenty PDF. Vše "
-"se děje v paměti nad stránkami, které vidíte; nic se nezapíše, dokud "
-"neuložíte."
+"Sheaf slučuje, dělí, přeskupuje, otáčí a ořezává dokumenty PDF. Vše se děje "
+"v paměti nad stránkami, které vidíte; nic se nezapíše, dokud neuložíte."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1751,13 +1743,13 @@ msgstr "Soubory"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "Nastavení ukládá Qt do umístění vyhrazeného jednotlivému uživateli na této "
 "platformě; ve Windows je to registr pod "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. Žádný konfigurační "
-"soubor k ruční úpravě neexistuje."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. Žádný konfigurační soubor k"
+" ruční úpravě neexistuje."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1767,11 +1759,11 @@ msgstr "Poděkování"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"Sheaf je port PDF Arrangeru do PySide6 a PDF Arranger sám vychází "
-"z PDF-Shuffleru. Je to samostatný projekt a není spojen ani s jedním z nich."
+"Sheaf je port PDF Arrangeru do PySide6 a PDF Arranger sám vychází z PDF-"
+"Shuffleru. Je to samostatný projekt a není spojen ani s jedním z nich."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1787,6 +1779,11 @@ msgstr "Licencováno pod GNU General Public License verze 3 nebo novější."
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Uživatelská příručka"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "Poznámky k vydání"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2355,8 +2352,7 @@ msgid "Circle"
 msgstr "Kruh"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "Komentář"
 
@@ -3232,8 +3228,7 @@ msgid "Modified"
 msgstr "Změněno"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Podtržení"
 

@@ -1874,6 +1874,37 @@ class HelpDialog(QDialog):
         return "\n".join(parts)
 
 
+class ReleaseNotesDialog(QDialog):
+    """The release notes, newest first. Not modal, like the user guide.
+
+    Shown from the Markdown itself, which Qt renders, so the file that becomes
+    the release's text on GitHub is the one shown here. Only the top section
+    has placeholders; this build's version and build number fill them.
+    """
+
+    def __init__(self, path: str, version: str, build: str, parent=None):
+        super().__init__(parent)
+        self.setWindowTitle(_("Release Notes"))
+        # The notes are English whatever the interface language, so they run
+        # left to right even when the window does not.
+        self.setLayoutDirection(Qt.LeftToRight)
+        layout = QVBoxLayout(self)
+
+        self.browser = QTextBrowser()
+        self.browser.setOpenExternalLinks(True)
+        with open(path, encoding="utf-8") as handle:
+            text = handle.read()
+        text = text.replace("{{version}}", version).replace("{{build}}", build)
+        self.browser.setMarkdown(text)
+        layout.addWidget(self.browser)
+
+        buttons = QDialogButtonBox(QDialogButtonBox.Close, self)
+        buttons.rejected.connect(self.close)
+        buttons.accepted.connect(self.close)
+        layout.addWidget(buttons)
+        self.resize(620, 640)
+
+
 #: Where Qt's name for a language is not the one to show. Every entry states a
 #: fact about CLDR rather than a preference, and the guard in the catalogue
 #: tests deletes any that stops being true.

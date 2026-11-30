@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: 2023-06-06 13:27+0200\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language: hr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -36,8 +36,7 @@ msgid "Empty note"
 msgstr "Prazna bilješka"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Odustani"
 
@@ -52,8 +51,7 @@ msgid "Complete"
 msgstr "Dovrši"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Svojstva..."
 
@@ -123,11 +121,6 @@ msgid "Open Pop-Up Note"
 msgstr "Otvori skočnu bilješku"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "Spremi ugrađenu datoteku…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Odgovori"
@@ -138,8 +131,8 @@ msgid "Delete Thread"
 msgstr "Izbriši nit"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Izbriši"
 
@@ -162,6 +155,11 @@ msgstr "Omogući odabir teksta"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Postavi trenutna svojstva kao zadana"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "Spremi ugrađenu datoteku…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -207,8 +205,7 @@ msgid "Insert Vertex"
 msgstr "Umetni vrh"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Precrtano"
 
@@ -452,14 +449,12 @@ msgid "Appearance"
 msgstr "Izgled"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "Podebljano"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "Kurziv"
 
@@ -474,15 +469,13 @@ msgid "Size"
 msgstr "Veličina"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Boja"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Neprozirnost"
 
@@ -978,9 +971,9 @@ msgid ""
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"Sheaf spaja, dijeli, preslaguje, okreće i obrezuje PDF dokumente. Sve"
-" se događa u memoriji, na stranicama koje vidiš; ništa se ne zapisuje dok ne"
-" spremiš."
+"Sheaf spaja, dijeli, preslaguje, okreće i obrezuje PDF dokumente. Sve se "
+"događa u memoriji, na stranicama koje vidiš; ništa se ne zapisuje dok ne "
+"spremiš."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1763,13 +1756,13 @@ msgstr "Datoteke"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "Postavke Qt sprema na mjesto namijenjeno pojedinom korisniku na ovoj "
 "platformi; na Windowsima je to registar pod "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. Ne postoji "
-"konfiguracijska datoteka koja bi se uređivala ručno."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. Ne postoji konfiguracijska "
+"datoteka koja bi se uređivala ručno."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1779,11 +1772,11 @@ msgstr "Zahvale"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"Sheaf je PySide6 prijenos PDF Arrangera, koji je i sam izveden iz "
-"PDF-Shufflera. To je zaseban projekt i nije povezan ni s jednim od njih."
+"Sheaf je PySide6 prijenos PDF Arrangera, koji je i sam izveden iz PDF-"
+"Shufflera. To je zaseban projekt i nije povezan ni s jednim od njih."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1799,6 +1792,11 @@ msgstr "Licencirano pod GNU General Public License inačice 3 ili novije."
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Korisnički priručnik"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "Bilješke o izdanju"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2371,8 +2369,7 @@ msgid "Circle"
 msgstr "Krug"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "Komentar"
 
@@ -3250,8 +3247,7 @@ msgid "Modified"
 msgstr "Promijenjeno"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Podcrtano"
 

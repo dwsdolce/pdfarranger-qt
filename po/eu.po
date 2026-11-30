@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-14 00:53+0000\n"
+"POT-Creation-Date: 2026-11-30 22:50+0000\n"
 "PO-Revision-Date: 2023-01-19 20:27+0100\n"
 "Last-Translator: alexgabi\n"
 "Language: eu\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: sheaf tools/merge_translations.py\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
@@ -40,8 +40,7 @@ msgid "Empty note"
 msgstr "Ohar hutsa"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Utzi"
 
@@ -56,8 +55,7 @@ msgid "Complete"
 msgstr "Osatu"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py
-#: sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Propietateak..."
 
@@ -127,11 +125,6 @@ msgid "Open Pop-Up Note"
 msgstr "Ireki ohar gainerakorra"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py
-msgid "Save Embedded File to Disk..."
-msgstr "Gorde txertatutako fitxategia…"
-
-# machine translation, unreviewed
 #: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Erantzun"
@@ -142,8 +135,8 @@ msgid "Delete Thread"
 msgstr "Ezabatu haria"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
-#: sheaf/stamppalette.py sheaf/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Ezabatu"
 
@@ -166,6 +159,11 @@ msgstr "Gaitu testu-hautapena"
 #: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Ezarri uneko propietateak lehenetsi gisa"
+
+# machine translation, unreviewed
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr "Gorde txertatutako fitxategia…"
 
 # machine translation, unreviewed
 #: sheaf/canvas.py
@@ -211,8 +209,7 @@ msgid "Insert Vertex"
 msgstr "Txertatu erpina"
 
 # machine translation, unreviewed
-#: sheaf/canvas.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Marratua"
 
@@ -457,14 +454,12 @@ msgid "Appearance"
 msgstr "Itxura"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Bold"
 msgstr "Lodia"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
-#: sheaf/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
 msgid "Italic"
 msgstr "Etzana"
 
@@ -479,15 +474,13 @@ msgid "Size"
 msgstr "Tamaina"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/mainwindow.py
-#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
 #: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Kolorea"
 
 # machine translation, unreviewed
-#: sheaf/dialogs.py sheaf/properties.py
-#: sheaf/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Opakutasuna"
 
@@ -989,9 +982,9 @@ msgid ""
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"Sheafrek PDF dokumentuak batu, zatitu, berrantolatu, biratu eta "
-"mozten ditu. Dena memorian gertatzen da ikusten dituzun orrialdeen gainean; "
-"ez da ezer idazten gorde arte."
+"Sheafrek PDF dokumentuak batu, zatitu, berrantolatu, biratu eta mozten ditu."
+" Dena memorian gertatzen da ikusten dituzun orrialdeen gainean; ez da ezer "
+"idazten gorde arte."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1792,8 +1785,8 @@ msgstr "Fitxategiak"
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
-"configuration file to edit by hand."
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
 msgstr ""
 "Ezarpenak Qt-k gordetzen ditu plataforma honetako erabiltzaile "
 "bakoitzarentzako kokapenean; Windowsen erregistroa da, "
@@ -1808,12 +1801,12 @@ msgstr "Kredituak"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
-"from PDF-Shuffler. It is a separate project and not affiliated with either."
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"Sheaf PDF Arrangerren PySide6 egokitzapena da, eta PDF Arranger "
-"bera PDF-Shufflerretik dator. Proiektu bereizia da eta ez dago haietako "
-"inorekin lotuta."
+"Sheaf PDF Arrangerren PySide6 egokitzapena da, eta PDF Arranger bera PDF-"
+"Shufflerretik dator. Proiektu bereizia da eta ez dago haietako inorekin "
+"lotuta."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1831,6 +1824,11 @@ msgstr ""
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Erabiltzailearen gida"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Release Notes"
+msgstr "Bertsio-oharrak"
 
 # machine translation, unreviewed
 #: sheaf/export.py
@@ -2399,8 +2397,7 @@ msgid "Circle"
 msgstr "Zirkulua"
 
 # machine translation, unreviewed
-#: sheaf/mainwindow.py sheaf/properties.py
-#: sheaf/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
 msgid "Comment"
 msgstr "Iruzkina"
 
@@ -3270,8 +3267,7 @@ msgid "Modified"
 msgstr "Aldatua"
 
 # machine translation, unreviewed
-#: sheaf/notepanel.py sheaf/properties.py
-#: sheaf/textpalette.py sheaf/tools.py
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Azpimarra"
 

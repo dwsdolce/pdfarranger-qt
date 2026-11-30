@@ -148,6 +148,20 @@ def icon_path() -> Optional[str]:
     return None
 
 
+def release_notes_path() -> Optional[str]:
+    """Where the release notes are, or None if they are not there.
+
+    ``docs/`` beside the package from source, and the same relative place
+    under ``sys._MEIPASS`` in a bundle, where the spec puts it.
+    """
+    if getattr(sys, "frozen", False):
+        root = sys._MEIPASS
+    else:
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    path = os.path.join(root, "docs", "ReleaseNotes.md")
+    return path if os.path.isfile(path) else None
+
+
 def install_icon(app) -> bool:
     """Give the application its own icon, rather than inheriting one.
 
@@ -227,10 +241,18 @@ def self_test(app) -> int:
 
         return f"pikepdf {pikepdf.__version__}, qpdf {pikepdf.__libqpdf_version__}"
 
+    def release_notes():
+        path = release_notes_path()
+        assert path, "docs/ReleaseNotes.md was not bundled"
+        with open(path, encoding="utf-8") as handle:
+            assert handle.read().strip(), f"{path} is empty"
+        return path
+
     check("icon", icon)
     check("catalogues", catalogues)
     check("rendering", rendering)
     check("pdf backend", exporting)
+    check("notes", release_notes)
     check("window", lambda: _build_a_window())
 
     for name, ok, detail in results:
