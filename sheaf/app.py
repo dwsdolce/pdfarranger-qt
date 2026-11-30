@@ -292,8 +292,9 @@ def main(argv=None):
     install_icon(app)
 
     # Translations must be installed before any widget is built: menu labels and
-    # dialog text are translated once, at construction. Hence also why changing
-    # the language in Preferences asks for a restart.
+    # dialog text are translated at construction. A later change of language in
+    # Preferences re-derives the window's labels from the msgids they recorded,
+    # so it needs no restart; this only decides the language the window starts in.
     from . import i18n
     from .settings import adopt_legacy_settings, app_settings
 

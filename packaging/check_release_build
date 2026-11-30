@@ -1,0 +1,47 @@
+#!/bin/bash
+# Check that a release build reports the version and build number it was made
+# from, in the built file's name - e.g. Sheaf_V0.1.0.1560.exe,
+# sheaf-0.1.0.1560-x86_64.AppImage.
+#
+# - The version is __version__ in sheaf/__init__.py, and pyproject.toml must say
+#   the same.
+# - When REF is a tag, the tag is the version: tags are bare, 0.1.0.
+# - The build number is sheaf/version_build, written by the build, and must be
+#   the commit count.
+#
+# Usage: packaging/check_release_build "<glob of the built file>"
+#        (REF: the tag, branch or commit built)
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+version="$(sed -n 's/^__version__ = "\([^"]*\)"$/\1/p' sheaf/__init__.py)"
+declared="$(sed -n 's/^version = "\([^"]*\)"$/\1/p' pyproject.toml)"
+build="$(tr -d '\r\n' < sheaf/version_build)"
+count="$(git rev-list --count HEAD)"
+
+if [ -z "$version" ]; then
+    echo "sheaf/__init__.py has no __version__." >&2
+    exit 1
+fi
+if [ "$declared" != "$version" ]; then
+    echo "pyproject.toml says $declared; sheaf/__init__.py says $version." >&2
+    exit 1
+fi
+if [ -n "${REF:-}" ] && git rev-parse -q --verify "refs/tags/$REF" >/dev/null && [ "$REF" != "$version" ]; then
+    echo "The tag $REF builds version $version." >&2
+    exit 1
+fi
+if [ "$build" != "$count" ]; then
+    echo "The build number is $build; the commit count is $count." >&2
+    exit 1
+fi
+# shellcheck disable=SC2086 # the glob is expanded here
+files=( $1 )
+if [ "${#files[@]}" -ne 1 ] || [ ! -f "${files[0]}" ]; then
+    echo "Expected one built file for $1, found: ${files[*]}" >&2
+    exit 1
+fi
+case "$(basename "${files[0]}")" in
+    *"$version.$build"*) echo "Built $version ($build): ${files[0]}" ;;
+    *) echo "${files[0]} does not carry $version.$build." >&2; exit 1 ;;
+esac

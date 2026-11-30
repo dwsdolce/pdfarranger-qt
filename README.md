@@ -65,8 +65,8 @@ All dependencies are declared in [pyproject.toml](pyproject.toml).
 - Run-only install: `pip install -e .`
 - Developer install (adds pytest, ruff, Babel and PyInstaller): `pip install -e ".[dev]"`
 
-The `dev` extra is a superset — it covers running the tests *and* building installers.
-A build machine that never runs the tests can use the smaller `packaging` extra instead.
+The `dev` extra covers running the tests *and* building installers, and a build machine
+needs it too: every build compiles the translation catalogues, which takes Babel.
 
 ### 5. Launch
 

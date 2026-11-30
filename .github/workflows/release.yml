@@ -1,0 +1,373 @@
+# The release builds made on GitHub -- the Linux AppImage, .deb and .rpm, the
+# Windows installer, and the macOS .dmg, signed and notarised -- attached to a
+# draft GitHub release with their SHA256SUMS, or kept as the run's artifacts.
+#
+# Run by hand (Actions > Release > Run workflow), for:
+# - a release tag: builds the tag; with "draft" it creates the tag's draft
+#   release with the files (or adds them to the tag's draft if there is one).
+#   The draft's text is the top section of docs/ReleaseNotes.md. The owner
+#   reads it over and publishes; publishing builds nothing.
+# - a test: builds a branch or commit; with "draft" it makes a draft named
+#   "release" for a tag that does not exist (release-test-<n>), which GitHub
+#   creates only if the draft is published -- delete the draft and nothing is
+#   left.
+#
+# The workflow runs from main, so it can build a tag made before it existed.
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Tag, branch or commit to build"
+        required: true
+      release:
+        description: "Draft release to create or add to: blank for the tag's own; a test name (release-test-1) for a branch or commit"
+        required: false
+        default: ""
+      draft:
+        description: "Attach the files to the draft release (otherwise keep them as the run's artifacts)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+env:
+  REF: ${{ inputs.ref }}
+
+jobs:
+  # The Linux AppImage, .deb and .rpm, built on the oldest supported Ubuntu LTS
+  # so they start on every supported Linux. The bundle uses the system's C
+  # library, so the machine it is built on sets the oldest Linux it runs on:
+  # here Ubuntu 22.04 (glibc 2.35). The current appimagetool embeds a static
+  # runtime, which needs no libfuse2 on the user's system. The .deb and .rpm
+  # carry the same bundle (packaging/make_linux_package).
+  linux:
+    runs-on: ubuntu-22.04
+    defaults:
+      run:
+        shell: bash
+    env:
+      APPIMAGETOOL_VERSION: "1.9.1"
+    steps:
+      # The whole history: the build number is the commit count, and the
+      # release guard compares the version with the last release's tag.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      # The libraries Qt needs to start, as a Linux desktop has them, and what
+      # makes the .deb (dpkg-dev) and the .rpm (rpm).
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libegl1 libgl1 libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 \
+            libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 \
+            libxcb-shape0 libxcb-xinerama0 libdbus-1-3 libfontconfig1 \
+            dpkg-dev rpm
+
+      - name: Python environment
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/python -m pip install -e ".[dev]"
+
+      - name: appimagetool
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/appimagetool" \
+            "https://github.com/AppImage/appimagetool/releases/download/${APPIMAGETOOL_VERSION}/appimagetool-x86_64.AppImage"
+          chmod +x "$RUNNER_TEMP/appimagetool"
+
+      # appimagetool is itself an AppImage; extracted and run, it needs no FUSE
+      # on the runner.
+      - name: Build
+        env:
+          APPIMAGETOOL: ${{ runner.temp }}/appimagetool
+          APPIMAGE_EXTRACT_AND_RUN: "1"
+        run: ./packaging/build_linux
+
+      - name: Check the version and build
+        run: |
+          for format in AppImage deb rpm; do
+            packaging/check_release_build "dist/sheaf-*.$format"
+          done
+
+      # The oldest Linux it starts on: the newest glibc symbol any bundled
+      # library needs, and a runtime that does not link libfuse2.
+      - name: Check what it needs from the system
+        run: |
+          image=$(ls dist/sheaf-*.AppImage)
+          echo "Built $image"
+          if ldd "$image" 2>&1 | grep -q "libfuse"; then
+              echo "The runtime links libfuse:"; ldd "$image"; exit 1
+          fi
+          # objdump fails on bundled files that are not ELF (scripts, data
+          # marked executable); those are skipped.
+          newest=$( { find dist/sheaf -type f \( -name '*.so*' -o -perm -u+x \) -exec objdump -T {} + 2>/dev/null || true; } \
+              | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1)
+          echo "Newest glibc needed: $newest"
+          printf '%s\n%s\n' "$newest" "GLIBC_2.35" | sort -V -C || { echo "Needs more than glibc 2.35"; exit 1; }
+
+      # The bundle has what it needs: the window, a rendered page, a catalogue,
+      # the icon and the release notes. Off-screen; nothing checked needs a
+      # display.
+      - name: Self-test
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: dist/sheaf/sheaf --self-test
+
+      # The .deb installs with apt, with the dependencies dpkg-shlibdeps found;
+      # the app is on the PATH and in the applications menu, and passes its
+      # self-test from where it was installed. Removed again, nothing is left
+      # in /opt.
+      - name: .deb install test
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          deb=$(ls dist/sheaf-*.deb)
+          dpkg-deb --field "$deb" Depends
+          sudo apt-get install -y "./$deb"
+          test -f /usr/share/applications/sheaf.desktop
+          sheaf --self-test
+          sudo apt-get remove -y sheaf
+          [ ! -e /opt/sheaf ] || { echo "/opt/sheaf is left after removing"; exit 1; }
+
+      # The .rpm installs with dnf on Fedora, in a container. It declares no
+      # dependencies (AutoReqProv: no), so the libraries a Fedora desktop has
+      # are installed first; then the same checks as the .deb.
+      - name: .rpm install test
+        run: |
+          docker run --rm -v "$PWD/dist:/dist:ro" fedora:latest bash -c '
+            set -e
+            dnf install -y -q mesa-libEGL mesa-libGL libxkbcommon libxkbcommon-x11 fontconfig dbus-libs xcb-util-cursor
+            dnf install -y -q /dist/sheaf-*.rpm
+            test -f /usr/share/applications/sheaf.desktop
+            QT_QPA_PLATFORM=offscreen sheaf --self-test
+            dnf remove -y -q sheaf
+            [ ! -e /opt/sheaf ]
+          '
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: sheaf-linux
+          path: |
+            dist/sheaf-*.AppImage
+            dist/sheaf-*.deb
+            dist/sheaf-*.rpm
+          if-no-files-found: error
+
+  # The Windows installer: PyInstaller, then Inno Setup (packaging/build_win).
+  # Not signed.
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Python environment
+        run: |
+          python -m venv .venv
+          .venv/Scripts/python -m pip install --upgrade pip
+          .venv/Scripts/python -m pip install -e ".[dev]"
+
+      # Inno Setup 6, where packaging/build_win runs it.
+      - name: Inno Setup
+        run: |
+          [ -f "C:/Program Files (x86)/Inno Setup 6/ISCC.exe" ] || choco install innosetup --no-progress -y
+
+      - name: Build
+        run: ./packaging/build_win
+
+      - name: Check the version and build
+        run: packaging/check_release_build "installer/Sheaf_V*.exe"
+
+      - name: Self-test
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: dist/sheaf/sheaf.exe --self-test
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: sheaf-windows-installer
+          path: installer/Sheaf_V*.exe
+          if-no-files-found: error
+
+  # The macOS .dmg, signed with the owner's Developer ID and notarised by
+  # Apple, built by packaging/build_mac as on the owner's Mac. Its credentials
+  # are the secrets of the macos-signing environment, which waits for the
+  # owner's approval before a run may use them: the Developer ID Application
+  # certificate with its private key (MACOS_CERTIFICATE_P12, base64, and
+  # MACOS_CERTIFICATE_PASSWORD) and an App Store Connect API key for
+  # notarisation (APPSTORE_API_KEY_P8, APPSTORE_API_KEY_ID,
+  # APPSTORE_API_ISSUER_ID). They go into a keychain of the run's own, deleted
+  # at the end. Without them the job fails: there is no unsigned release.
+  macos:
+    runs-on: macos-latest
+    environment: macos-signing
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Tools
+        run: brew install create-dmg
+
+      - name: Python environment
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/python -m pip install -e ".[dev]"
+
+      # A keychain of the run's own, the default for the run, holding the
+      # certificate, its private key, Apple's G2 Developer ID intermediate it
+      # is issued from, and the notarisation profile build_mac names.
+      - name: Signing keychain
+        env:
+          MACOS_CERTIFICATE_P12: ${{ secrets.MACOS_CERTIFICATE_P12 }}
+          MACOS_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+          APPSTORE_API_KEY_P8: ${{ secrets.APPSTORE_API_KEY_P8 }}
+          APPSTORE_API_KEY_ID: ${{ secrets.APPSTORE_API_KEY_ID }}
+          APPSTORE_API_ISSUER_ID: ${{ secrets.APPSTORE_API_ISSUER_ID }}
+        run: |
+          for name in MACOS_CERTIFICATE_P12 MACOS_CERTIFICATE_PASSWORD APPSTORE_API_KEY_P8 \
+                      APPSTORE_API_KEY_ID APPSTORE_API_ISSUER_ID; do
+              [ -n "${!name}" ] || { echo "The secret $name is not set in the macos-signing environment"; exit 1; }
+          done
+          keychain="$RUNNER_TEMP/signing.keychain-db"
+          password="$(openssl rand -hex 24)"
+          security create-keychain -p "$password" "$keychain"
+          security set-keychain-settings -lut 21600 "$keychain"
+          security unlock-keychain -p "$password" "$keychain"
+          echo "$MACOS_CERTIFICATE_P12" | base64 --decode > "$RUNNER_TEMP/certificate.p12"
+          security import "$RUNNER_TEMP/certificate.p12" -k "$keychain" -P "$MACOS_CERTIFICATE_PASSWORD" \
+            -T /usr/bin/codesign -T /usr/bin/security
+          rm "$RUNNER_TEMP/certificate.p12"
+          curl -fsSL -o "$RUNNER_TEMP/DeveloperIDG2CA.cer" https://www.apple.com/certificateauthority/DeveloperIDG2CA.cer
+          security import "$RUNNER_TEMP/DeveloperIDG2CA.cer" -k "$keychain"
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$password" "$keychain" > /dev/null
+          security list-keychains -d user -s "$keychain" $(security list-keychains -d user | tr -d '"')
+          security default-keychain -s "$keychain"
+          identity=$(security find-identity -v -p codesigning "$keychain" | awk '/Developer ID Application/ { print $2; exit }')
+          [ -n "$identity" ] || { echo "No valid Developer ID Application identity in the keychain"; exit 1; }
+          echo "CODESIGN_IDENTITY=$identity" >> "$GITHUB_ENV"
+          printf '%s' "$APPSTORE_API_KEY_P8" > "$RUNNER_TEMP/AuthKey.p8"
+          xcrun notarytool store-credentials sheaf-notary --key "$RUNNER_TEMP/AuthKey.p8" \
+            --key-id "$APPSTORE_API_KEY_ID" --issuer "$APPSTORE_API_ISSUER_ID" --keychain "$keychain"
+          rm "$RUNNER_TEMP/AuthKey.p8"
+          echo "NOTARY_PROFILE=sheaf-notary" >> "$GITHUB_ENV"
+          echo "SIGNING_KEYCHAIN=$keychain" >> "$GITHUB_ENV"
+
+      # PyInstaller, the .dmg, signing, notarisation and stapling.
+      - name: Build
+        run: ./packaging/build_mac
+
+      - name: Check the version and build
+        run: packaging/check_release_build "Sheaf_V*.dmg"
+
+      # Signed by the owner's team, notarised, the ticket stapled; Gatekeeper
+      # accepts the .dmg and the app in it.
+      - name: Check the signature and notarisation
+        run: |
+          dmg=$(ls Sheaf_V*.dmg)
+          xcrun stapler validate "$dmg"
+          spctl -a -t open --context context:primary-signature -vv "$dmg"
+          codesign -dvv "$dmg" 2>&1 | grep -q "TeamIdentifier=43QHHT3XK2" || { echo "Not signed by team 43QHHT3XK2"; exit 1; }
+          mount=$(hdiutil attach -nobrowse -readonly "$dmg" | awk -F'\t' '/\/Volumes\// { print $NF; exit }')
+          spctl -a -t exec -vv "$mount/Sheaf.app"
+          codesign --verify --deep --strict "$mount/Sheaf.app"
+          hdiutil detach "$mount"
+
+      - name: Self-test
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: dist/Sheaf.app/Contents/MacOS/sheaf --self-test
+
+      - name: Remove the signing keychain
+        if: ${{ always() }}
+        run: |
+          [ -z "${SIGNING_KEYCHAIN:-}" ] || security delete-keychain "$SIGNING_KEYCHAIN"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: sheaf-macos
+          path: Sheaf_V*.dmg
+          if-no-files-found: error
+
+  # The draft release: a draft for the release's tag, created at the built
+  # commit; GitHub creates the tag only when the draft is published (an
+  # existing tag stays as it is). An existing draft gets the files, replacing
+  # ones of the same name. SHA256SUMS lists the files this workflow attaches.
+  draft:
+    if: ${{ inputs.draft }}
+    needs: [linux, windows, macos]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    env:
+      RELEASE: ${{ inputs.release || inputs.ref }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # The whole history, for the build number in the notes.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 0
+
+      - uses: actions/download-artifact@v7
+        with:
+          path: files
+          merge-multiple: true
+
+      # The top section of the release notes -- this release's, the one with
+      # the placeholders -- filled in as the application fills it.
+      - name: The release's text
+        run: |
+          version="$(sed -n 's/^__version__ = "\([^"]*\)"$/\1/p' sheaf/__init__.py)"
+          build="$(git rev-list --count HEAD)"
+          awk '/^## Version \{\{version\}\}/ { on = 1 } on && /^## Version / && !/\{\{version\}\}/ { exit } on' \
+              docs/ReleaseNotes.md \
+            | sed -e "s/{{version}}/$version/g" -e "s/{{build}}/$build/g" > notes.md
+          [ -s notes.md ] || { echo "docs/ReleaseNotes.md has no top section to use"; exit 1; }
+          echo "TITLE=Sheaf $version" >> "$GITHUB_ENV"
+          cat notes.md
+
+      - name: Attach to the draft release
+        run: |
+          (cd files && sha256sum -- * > SHA256SUMS)
+          ls -l files
+          cat files/SHA256SUMS
+          if gh release view "$RELEASE" --json isDraft --jq .isDraft 2>/dev/null | grep -qx true; then
+            gh release upload "$RELEASE" files/* --clobber
+          elif gh release view "$RELEASE" >/dev/null 2>&1; then
+            echo "$RELEASE is already published: its files are not replaced by a workflow." >&2
+            exit 1
+          else
+            gh release create "$RELEASE" files/* --draft --target "$(git rev-parse HEAD)" \
+              --title "$TITLE" --notes-file notes.md
+          fi
+          echo "Draft $RELEASE: https://github.com/$GITHUB_REPOSITORY/releases"

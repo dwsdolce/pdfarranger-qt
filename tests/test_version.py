@@ -66,6 +66,16 @@ class TestVersion(unittest.TestCase):
         self.assertTrue(result.stdout.strip().startswith("0."), result.stdout)
 
 
+class TestReleaseGuard(unittest.TestCase):
+    """The guard that stops a checkout claiming an already-shipped release."""
+
+    def test_this_tree_passes(self):
+        """A failure here means the version or the notes need rolling over."""
+        from sheaf import _release_guard
+
+        self.assertEqual(_release_guard.failures(), [])
+
+
 class TestEntryPoint(unittest.TestCase):
     """__main__.py has to work the way PyInstaller runs it, not just as -m."""
 

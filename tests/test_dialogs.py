@@ -331,6 +331,21 @@ class TestHelpDialog(unittest.TestCase):
         self.assertIs(win._help_dialog, first)
 
 
+class TestReleaseNotesDialog(unittest.TestCase):
+    """Help > Release Notes, shown from docs/ReleaseNotes.md."""
+
+    def test_fills_the_version_and_build(self):
+        # Numbers no release will have, so a match cannot come from the file.
+        from sheaf.app import release_notes_path
+        from sheaf.dialogs import ReleaseNotesDialog
+
+        dialog = ReleaseNotesDialog(release_notes_path(), "9.8.7", "654")
+        self.addCleanup(dialog.close)
+        text = dialog.browser.toPlainText()
+        self.assertIn("Version 9.8.7 · Build 654", text)
+        self.assertNotIn("{{", text)
+
+
 class TestShortcutOrdering(unittest.TestCase):
     """The editor listed 73 actions in QObject construction order.
 

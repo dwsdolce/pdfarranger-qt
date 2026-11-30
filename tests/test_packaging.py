@@ -57,12 +57,12 @@ class TestPackaging(unittest.TestCase):
 
         self.assertEqual(self.pyproject()["project"]["version"], __version__)
 
-    def test_pyinstaller_is_declared(self):
-        """packaging/build_win runs pyinstaller out of the dev venv."""
+    def test_the_dev_extra_can_build(self):
+        """Every build script runs PyInstaller and compiles the catalogues first."""
         extras = self.pyproject()["project"]["optional-dependencies"]
-        for group in ("dev", "packaging"):
-            names = " ".join(extras[group]).lower()
-            self.assertIn("pyinstaller", names, f"the {group} extra cannot build")
+        names = " ".join(extras["dev"]).lower()
+        for tool in ("pyinstaller", "babel"):
+            self.assertIn(tool, names, f"the dev extra cannot build without {tool}")
 
     def packaging_file(self, name):
         path = os.path.join(os.path.dirname(HERE), "packaging", name)
