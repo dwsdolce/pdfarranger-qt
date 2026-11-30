@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -27,8 +27,8 @@ import unittest
 
 from support import QtDocumentTestCase
 
-from pdfarranger_qt import nup, raster
-from pdfarranger_qt.core import Dims
+from sheaf import nup, raster
+from sheaf.core import Dims
 
 #: Rendering resolution. Low on purpose: the tests ask which quadrant is red,
 #: not how well an edge is anti-aliased, and every one of them renders.

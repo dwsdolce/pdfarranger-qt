@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -27,7 +27,7 @@ import unittest
 import pikepdf
 from support import TEST_PDF, settle, temp_path
 
-from pdfarranger_qt import dialogs, viewer
+from sheaf import dialogs, viewer
 
 
 def with_viewer_prefs(**kwargs):
@@ -44,7 +44,7 @@ class WindowTestCase(unittest.TestCase):
     KEYS = ("export/linearize", "export/compress")
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.open_paths([TEST_PDF])
@@ -58,7 +58,7 @@ class WindowTestCase(unittest.TestCase):
 
     def captured_options(self):
         """The SaveOptions a save would be given, without writing anything."""
-        from pdfarranger_qt import mainwindow
+        from sheaf import mainwindow
 
         seen = {}
 
@@ -301,7 +301,7 @@ class TestPageMenuCommands(WindowTestCase):
         self.assertFalse(self.win.modified)
 
     def test_page_numbers_add_a_layer_without_adding_a_page(self):
-        from pdfarranger_qt import stamp
+        from sheaf import stamp
 
         self.dialog_returns("PageNumbersDialog", {
             "template": "{n}", "start": 1, "skip_first": False,
@@ -313,7 +313,7 @@ class TestPageMenuCommands(WindowTestCase):
         self.assertTrue(self.win.modified)
 
     def test_page_numbers_can_be_undone(self):
-        from pdfarranger_qt import stamp
+        from sheaf import stamp
 
         self.dialog_returns("PageNumbersDialog", {
             "template": "{n}", "start": 1, "skip_first": False,
@@ -324,7 +324,7 @@ class TestPageMenuCommands(WindowTestCase):
         self.assertEqual([len(p.layerpages) for p in self.win.model.pages], [0, 0])
 
     def test_a_watermark_needs_text(self):
-        from pdfarranger_qt import stamp
+        from sheaf import stamp
 
         self.dialog_returns("WatermarkDialog",
                             {"text": "   ", "style": stamp.WATERMARK_STYLE})
@@ -335,7 +335,7 @@ class TestPageMenuCommands(WindowTestCase):
         self.assertFalse(self.win.modified)
 
     def test_a_watermark_lands_on_every_selected_page(self):
-        from pdfarranger_qt import stamp
+        from sheaf import stamp
 
         self.dialog_returns("WatermarkDialog",
                             {"text": "DRAFT", "style": stamp.WATERMARK_STYLE})
@@ -353,7 +353,7 @@ class TestPageMenuCommands(WindowTestCase):
 
 class TestStampDialogs(unittest.TestCase):
     def test_page_numbers_default_to_the_bare_number(self):
-        from pdfarranger_qt import stamp
+        from sheaf import stamp
 
         value = dialogs.PageNumbersDialog().value()
         self.assertEqual(value["template"], stamp.PAGE_TOKEN)
@@ -361,7 +361,7 @@ class TestStampDialogs(unittest.TestCase):
         self.assertFalse(value["skip_first"])
 
     def test_an_empty_format_falls_back_to_the_page_number(self):
-        from pdfarranger_qt import stamp
+        from sheaf import stamp
 
         dialog = dialogs.PageNumbersDialog()
         dialog.template.setText("")

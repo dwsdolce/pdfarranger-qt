@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -18,12 +18,12 @@
 
 import unittest
 
-from pdfarranger_qt.core import Dims, Page, Sides
+from sheaf.core import Dims, Page, Sides
 
 
 class TestPageRangeParsing(unittest.TestCase):
     def parse(self, text, count=10):
-        from pdfarranger_qt.dialogs import parse_page_range
+        from sheaf.dialogs import parse_page_range
 
         return parse_page_range(text, count)
 
@@ -53,7 +53,7 @@ class TestPageRangeParsing(unittest.TestCase):
 
 class TestPaperSizeWidget(unittest.TestCase):
     def widget(self, size=None):
-        from pdfarranger_qt.dialogs import PaperSizeWidget
+        from sheaf.dialogs import PaperSizeWidget
 
         return PaperSizeWidget(size)
 
@@ -73,7 +73,7 @@ class TestPaperSizeWidget(unittest.TestCase):
     def test_choosing_a_preset_sets_the_values(self):
         w = self.widget((123.0, 456.0))
         w.combo.setCurrentIndex(1 + [p[0] for p in
-                                     __import__("pdfarranger_qt.dialogs",
+                                     __import__("sheaf.dialogs",
                                                 fromlist=["x"]).PAPER_SIZES].index("A3"))
         self.assertAlmostEqual(w.width.value(), 297.0, places=1)
         self.assertAlmostEqual(w.height.value(), 420.0, places=1)
@@ -100,7 +100,7 @@ class TestPhase2DialogValues(unittest.TestCase):
     """Dialogs are modal, so drive the widgets and read value() directly."""
 
     def test_crop_dialog_returns_fractions(self):
-        from pdfarranger_qt.dialogs import CropHideDialog
+        from sheaf.dialogs import CropHideDialog
 
         d = CropHideDialog(Sides(), hide=False)
         d.spins["left"].setValue(10.0)
@@ -110,13 +110,13 @@ class TestPhase2DialogValues(unittest.TestCase):
         self.assertAlmostEqual(sides.bottom, 0.25, places=6)
 
     def test_crop_dialog_prefills_from_the_page(self):
-        from pdfarranger_qt.dialogs import CropHideDialog
+        from sheaf.dialogs import CropHideDialog
 
         d = CropHideDialog(Sides(0.1, 0.2, 0.3, 0.4), hide=True)
         self.assertAlmostEqual(d.spins["right"].value(), 20.0, places=3)
 
     def test_crop_dialog_rejects_cropping_everything_away(self):
-        from pdfarranger_qt.dialogs import CropHideDialog
+        from sheaf.dialogs import CropHideDialog
 
         d = CropHideDialog(Sides(), hide=False)
         d.spins["left"].setValue(60.0)
@@ -124,7 +124,7 @@ class TestPhase2DialogValues(unittest.TestCase):
         self.assertIsNone(d.value(), "a page cropped to nothing must be refused")
 
     def test_crop_dialog_uniform_mirrors_all_sides(self):
-        from pdfarranger_qt.dialogs import CropHideDialog
+        from sheaf.dialogs import CropHideDialog
 
         d = CropHideDialog(Sides(), hide=False)
         d.spins["left"].setValue(12.0)
@@ -133,7 +133,7 @@ class TestPhase2DialogValues(unittest.TestCase):
         self.assertEqual(len(set(round(s, 6) for s in sides)), 1)
 
     def test_scale_dialog_relative_mode(self):
-        from pdfarranger_qt.dialogs import ScaleDialog
+        from sheaf.dialogs import ScaleDialog
 
         page = Page(1, 1, "a.pdf", size_orig=Dims(612, 792))
         d = ScaleDialog(page)
@@ -144,7 +144,7 @@ class TestPhase2DialogValues(unittest.TestCase):
         self.assertAlmostEqual(target, 1.5, places=6)
 
     def test_scale_dialog_fit_mode_returns_points(self):
-        from pdfarranger_qt.dialogs import ScaleDialog
+        from sheaf.dialogs import ScaleDialog
 
         page = Page(1, 1, "a.pdf", size_orig=Dims(612, 792))
         d = ScaleDialog(page)
@@ -157,12 +157,12 @@ class TestPhase2DialogValues(unittest.TestCase):
         self.assertAlmostEqual(target.width, 595.27, places=1)
 
     def test_split_dialog_defaults_to_two_columns(self):
-        from pdfarranger_qt.dialogs import SplitDialog
+        from sheaf.dialogs import SplitDialog
 
         self.assertEqual(SplitDialog().value(), (2, 1))
 
     def test_merge_dialog_offsets(self):
-        from pdfarranger_qt.dialogs import MergeDialog
+        from sheaf.dialogs import MergeDialog
 
         d = MergeDialog("UNDERLAY")
         laypos, offset, rescale = d.value()
@@ -172,7 +172,7 @@ class TestPhase2DialogValues(unittest.TestCase):
 
 class TestPreferencesDialogWidget(unittest.TestCase):
     def test_reads_back_what_it_was_given(self):
-        from pdfarranger_qt.dialogs import PreferencesDialog
+        from sheaf.dialogs import PreferencesDialog
 
         given = {"language": "fr", "theme": "light", "print/scale-mode": "actual",
                  "print/auto-rotate": False,
@@ -184,7 +184,7 @@ class TestPreferencesDialogWidget(unittest.TestCase):
             self.assertEqual(out[key], expected, key)
 
     def test_unknown_language_falls_back_to_system(self):
-        from pdfarranger_qt.dialogs import PreferencesDialog
+        from sheaf.dialogs import PreferencesDialog
 
         d = PreferencesDialog({"language": "xx"}, [])
         self.assertEqual(d.value()["language"], "")
@@ -192,7 +192,7 @@ class TestPreferencesDialogWidget(unittest.TestCase):
     def test_preferences_reports_no_shortcut_changes_by_default(self):
         from PySide6.QtGui import QAction, QKeySequence
 
-        from pdfarranger_qt.dialogs import PreferencesDialog
+        from sheaf.dialogs import PreferencesDialog
 
         action = QAction("&Duplicate")
         action.setObjectName("duplicate")
@@ -218,7 +218,7 @@ class TestShortcutsDialog(unittest.TestCase):
         return made
 
     def test_lists_every_action_with_its_current_binding(self):
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         d = ShortcutsDialog(self.actions())
         self.assertEqual(set(d.edits), {"duplicate", "delete", "save"})
@@ -227,21 +227,21 @@ class TestShortcutsDialog(unittest.TestCase):
     def test_editing_a_binding_is_reported(self):
         from PySide6.QtGui import QKeySequence
 
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         d = ShortcutsDialog(self.actions())
         d.edits["duplicate"].setKeySequence(QKeySequence("Ctrl+J"))
         self.assertEqual(d.value()["duplicate"], "Ctrl+J")
 
     def test_clearing_a_binding_drops_it(self):
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         d = ShortcutsDialog(self.actions())
         d.edits["delete"].clear()
         self.assertNotIn("delete", d.value())
 
     def test_reset_clears_everything(self):
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         d = ShortcutsDialog(self.actions())
         d._clear_all()
@@ -249,14 +249,14 @@ class TestShortcutsDialog(unittest.TestCase):
 
     def test_duplicate_actions_are_listed_once(self):
         """The same action can sit in a menu and a context menu."""
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         actions = self.actions()
         d = ShortcutsDialog(actions + actions)
         self.assertEqual(len(d.edits), 3)
 
     def test_overrides_take_precedence_over_the_action(self):
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         d = ShortcutsDialog(self.actions(), {"duplicate": "Ctrl+9"})
         self.assertEqual(d.edits["duplicate"].keySequence().toString(), "Ctrl+9")
@@ -264,7 +264,7 @@ class TestShortcutsDialog(unittest.TestCase):
     def test_body_is_scrollable(self):
         from PySide6.QtWidgets import QScrollArea
 
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         d = ShortcutsDialog(self.actions())
         self.assertTrue(d.findChildren(QScrollArea),
@@ -278,7 +278,7 @@ class TestHelpDialog(unittest.TestCase):
     """The in-app user guide replaces the man page."""
 
     def test_sections_are_present(self):
-        from pdfarranger_qt.dialogs import help_sections
+        from sheaf.dialogs import help_sections
 
         headings = [heading for heading, _body in help_sections()]
         self.assertIn("Description", headings)
@@ -286,14 +286,14 @@ class TestHelpDialog(unittest.TestCase):
         self.assertIn("Credits", headings)
 
     def test_every_section_has_content(self):
-        from pdfarranger_qt.dialogs import help_sections
+        from sheaf.dialogs import help_sections
 
         for heading, body in help_sections():
             self.assertTrue(body, f"{heading} has no text")
 
     def test_documents_the_mouse_gestures(self):
         """These are the least discoverable part of the app; help must cover them."""
-        from pdfarranger_qt.dialogs import help_sections
+        from sheaf.dialogs import help_sections
 
         text = " ".join(t for _h, body in help_sections() for t in body)
         for gesture in ("Ctrl + scroll", "Shift + scroll", "Alt + scroll",
@@ -301,14 +301,14 @@ class TestHelpDialog(unittest.TestCase):
             self.assertIn(gesture, text)
 
     def test_documents_the_duplex_scan_workflow(self):
-        from pdfarranger_qt.dialogs import help_sections
+        from sheaf.dialogs import help_sections
 
         text = " ".join(t for _h, body in help_sections() for t in body)
         self.assertIn("Reverse Order", text)
         self.assertIn("double-sided", text)
 
     def test_renders_as_html(self):
-        from pdfarranger_qt.dialogs import HelpDialog
+        from sheaf.dialogs import HelpDialog
 
         dialog = HelpDialog()
         self.addCleanup(dialog.close)
@@ -317,7 +317,7 @@ class TestHelpDialog(unittest.TestCase):
         self.assertGreater(len(body), 500)
 
     def test_help_action_opens_it_non_modally(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         self.addCleanup(win.close)
@@ -340,7 +340,7 @@ class TestShortcutOrdering(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
 
@@ -368,14 +368,14 @@ class TestShortcutOrdering(unittest.TestCase):
         self.assertEqual(len(names), len(set(names)))
 
     def test_dialog_renders_the_groups(self):
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         groups = self.win._shortcut_groups()
         dialog = ShortcutsDialog(groups)
         self.assertEqual(len(dialog.edits), sum(len(a) for _t, a in groups))
 
     def test_dialog_still_accepts_a_flat_list(self):
-        from pdfarranger_qt.dialogs import ShortcutsDialog
+        from sheaf.dialogs import ShortcutsDialog
 
         actions = self.win._shortcut_actions()
         dialog = ShortcutsDialog(actions)
@@ -394,12 +394,12 @@ class TestHelpCoversWhatWasBuilt(unittest.TestCase):
     """
 
     def text(self):
-        from pdfarranger_qt.dialogs import help_sections
+        from sheaf.dialogs import help_sections
 
         return " ".join(t for _h, body in help_sections() for t in body)
 
     def headings(self):
-        from pdfarranger_qt.dialogs import help_sections
+        from sheaf.dialogs import help_sections
 
         return [heading for heading, _body in help_sections()]
 
@@ -434,7 +434,7 @@ class TestHelpCoversWhatWasBuilt(unittest.TestCase):
 
     def test_the_arrow_key_table_is_a_table(self):
         """It is a grid of chords and reads badly as sentences."""
-        from pdfarranger_qt.dialogs import help_sections
+        from sheaf.dialogs import help_sections
 
         tables = [t for _h, body in help_sections() for t in body
                   if t.lstrip().startswith("<table")]
@@ -444,7 +444,7 @@ class TestHelpCoversWhatWasBuilt(unittest.TestCase):
 
     def test_a_table_is_not_wrapped_in_a_paragraph(self):
         """Nesting a block inside <p> renders unpredictably."""
-        from pdfarranger_qt.dialogs import HelpDialog
+        from sheaf.dialogs import HelpDialog
 
         dialog = HelpDialog()
         self.addCleanup(dialog.close)
@@ -473,7 +473,7 @@ class TestCompressDialog(unittest.TestCase):
     """A level for most people, fields for the rest, and the fields win."""
 
     def dialog(self, images=12, size=8_090_000):
-        from pdfarranger_qt.dialogs import CompressDialog
+        from sheaf.dialogs import CompressDialog
 
         return CompressDialog(images, size)
 
@@ -490,14 +490,14 @@ class TestCompressDialog(unittest.TestCase):
         self.assertEqual(settings.threshold, preset.threshold)
 
     def test_it_opens_on_balanced(self):
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         d = self.dialog()
         self.assertEqual(d.preset.currentData(), compress.BALANCED)
         self.assertSame(d.value(), compress.PRESETS[compress.BALANCED])
 
     def test_a_preset_fills_the_fields(self):
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         d = self.dialog()
         d.preset.setCurrentIndex(d.preset.findData(compress.SCREEN))
@@ -513,7 +513,7 @@ class TestCompressDialog(unittest.TestCase):
 
     def test_returning_to_a_preset_s_numbers_names_it_again(self):
         """Otherwise the combo says Custom about a preset's own settings."""
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         d = self.dialog()
         d.quality.setValue(42)
@@ -521,7 +521,7 @@ class TestCompressDialog(unittest.TestCase):
         self.assertEqual(d.preset.currentData(), compress.BALANCED)
 
     def test_print_keeps_the_resolution(self):
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         d = self.dialog()
         d.preset.setCurrentIndex(d.preset.findData(compress.PRINT))

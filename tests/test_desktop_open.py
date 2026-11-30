@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -42,12 +42,12 @@ class TestTheApplicationHearsTheDesktop(unittest.TestCase):
         Qt permits only one per process and conftest owns it, so the handler is
         exercised against the class rather than an instance of it.
         """
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         return Application
 
     def test_a_file_open_event_is_remembered(self):
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         seen = []
         held = []
@@ -63,7 +63,7 @@ class TestTheApplicationHearsTheDesktop(unittest.TestCase):
                          [os.path.normcase(os.path.abspath(PDF))])
 
     def test_an_empty_path_is_ignored(self):
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         held, seen = [], []
         Application.event(_Recorder(held, seen),
@@ -71,7 +71,7 @@ class TestTheApplicationHearsTheDesktop(unittest.TestCase):
         self.assertEqual(held, [])
 
     def test_the_event_is_swallowed_not_passed_on(self):
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         handled = Application.event(
             _Recorder([], []), QFileOpenEvent(QUrl.fromLocalFile(PDF)))
@@ -103,7 +103,7 @@ class TestWhereADesktopDocumentLands(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.addCleanup(self.win.close)
@@ -114,7 +114,7 @@ class TestWhereADesktopDocumentLands(unittest.TestCase):
         self.addCleanup(setattr, self.win, "modified", False)
 
     def open(self, path=PDF):
-        from pdfarranger_qt.app import open_from_desktop
+        from sheaf.app import open_from_desktop
 
         open_from_desktop(self.win, path)
         settle(timeout_ms=400)
@@ -162,7 +162,7 @@ class TestNewWindowCarriesPaths(unittest.TestCase):
         """
         from PySide6.QtCore import QProcess
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         window = MainWindow()
         self.addCleanup(window.close)
@@ -183,7 +183,7 @@ class TestNewWindowCarriesPaths(unittest.TestCase):
     def test_paths_reach_the_command_line(self):
         import inspect
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         signature = inspect.signature(MainWindow.new_window)
         self.assertIn("paths", signature.parameters)
@@ -205,7 +205,7 @@ class TestTheRunawayCannotHappenAgain(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.addCleanup(self.win.close)
@@ -214,7 +214,7 @@ class TestTheRunawayCannotHappenAgain(unittest.TestCase):
         self.win.new_window = lambda paths=None: self.spawned.append(list(paths or []))
 
     def open(self, path=PDF, app=None):
-        from pdfarranger_qt.app import open_from_desktop
+        from sheaf.app import open_from_desktop
 
         open_from_desktop(self.win, path, app)
         settle(timeout_ms=300)
@@ -261,7 +261,7 @@ class TestTheRunawayCannotHappenAgain(unittest.TestCase):
     # -- the backstop ------------------------------------------------------
 
     def test_the_spawn_limit_stops_a_runaway(self):
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         app = _Throttle()
         for _ in range(Application.SPAWN_LIMIT):
@@ -270,7 +270,7 @@ class TestTheRunawayCannotHappenAgain(unittest.TestCase):
                          "an unbounded number of windows can still be opened")
 
     def test_the_limit_lifts_once_the_window_passes(self):
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         app = _Throttle()
         for _ in range(Application.SPAWN_LIMIT):
@@ -281,7 +281,7 @@ class TestTheRunawayCannotHappenAgain(unittest.TestCase):
 
     def test_the_limit_is_generous_for_a_person(self):
         """Nobody opens four documents from the Finder in ten seconds."""
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         self.assertGreaterEqual(Application.SPAWN_LIMIT, 3)
         self.assertLessEqual(Application.SPAWN_WINDOW, 30)
@@ -298,7 +298,7 @@ class _Throttle:
     """Just the state `may_spawn` keeps, without a second QApplication."""
 
     def __init__(self):
-        from pdfarranger_qt.app import Application
+        from sheaf.app import Application
 
         self._spawns = []
         self.SPAWN_LIMIT = Application.SPAWN_LIMIT

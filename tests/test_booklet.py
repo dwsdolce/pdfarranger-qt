@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -22,23 +22,23 @@ import unittest
 import pikepdf
 from support import QtDocumentTestCase
 
-from pdfarranger_qt.core import Dims, Page
-from pdfarranger_qt.export import export
+from sheaf.core import Dims, Page
+from sheaf.export import export
 
 
 class TestBooklet(unittest.TestCase):
     def test_crops_from_tiles_two_columns(self):
-        from pdfarranger_qt.booklet import crops_from_tiles
+        from sheaf.booklet import crops_from_tiles
 
         self.assertEqual(crops_from_tiles([[1, 50], [2, 50]]), [(0, 0.5), (0.5, 1.0)])
 
     def test_crops_from_tiles_single(self):
-        from pdfarranger_qt.booklet import crops_from_tiles
+        from sheaf.booklet import crops_from_tiles
 
         self.assertEqual(crops_from_tiles([[1, 100]]), [(0, 1.0)])
 
     def test_crops_from_tiles_overlapping(self):
-        from pdfarranger_qt.booklet import crops_from_tiles
+        from sheaf.booklet import crops_from_tiles
 
         crops = crops_from_tiles([[1, 60], [2, 60]])
         self.assertAlmostEqual(crops[0][1], 0.6)
@@ -46,7 +46,7 @@ class TestBooklet(unittest.TestCase):
 
     def test_split_restores_reading_order(self):
         """A 2-sheet booklet holds [4|1] and [2|3]; unimposing gives 1 2 3 4."""
-        from pdfarranger_qt.booklet import split
+        from sheaf.booklet import split
 
         sheets = []
         for i, (left, right) in enumerate([("4", "1"), ("2", "3")]):
@@ -65,7 +65,7 @@ class TestBooklet(unittest.TestCase):
         self.assertAlmostEqual(result[3].crop.left, 0.0)   # "4" is the left half
 
     def test_can_split_requires_uniform_size(self):
-        from pdfarranger_qt.booklet import can_split
+        from sheaf.booklet import can_split
 
         a = Page(1, 1, "a.pdf", size_orig=Dims(1224, 792))
         b = Page(1, 2, "a.pdf", size_orig=Dims(612, 792))
@@ -84,13 +84,13 @@ class TestBookletGenerate(QtDocumentTestCase):
         return out
 
     def test_four_pages_make_two_sheets(self):
-        from pdfarranger_qt.booklet import generate
+        from sheaf.booklet import generate
 
         sheets = generate(self.pages(4), self.docs)
         self.assertEqual(len(sheets), 2)
 
     def test_sheets_are_double_width(self):
-        from pdfarranger_qt.booklet import generate
+        from sheaf.booklet import generate
 
         src = self.pages(4)
         sheets = generate(src, self.docs)
@@ -100,13 +100,13 @@ class TestBookletGenerate(QtDocumentTestCase):
                                src[0].size_in_points().height, places=3)
 
     def test_each_sheet_carries_two_pages(self):
-        from pdfarranger_qt.booklet import generate
+        from sheaf.booklet import generate
 
         for sheet in generate(self.pages(4), self.docs):
             self.assertEqual(len(sheet.layerpages), 2)
 
     def test_page_count_is_padded_to_a_multiple_of_four(self):
-        from pdfarranger_qt.booklet import generate
+        from sheaf.booklet import generate
 
         sheets = generate(self.pages(5), self.docs)
         self.assertEqual(len(sheets), 4, "5 pages pad to 8, giving 4 sheets")
@@ -115,7 +115,7 @@ class TestBookletGenerate(QtDocumentTestCase):
 
     def test_round_trip_generate_then_split(self):
         """Impose then unimpose should give the pages back in order."""
-        from pdfarranger_qt.booklet import generate, split
+        from sheaf.booklet import generate, split
 
         src = self.pages(4)
         sheets = generate(src, self.docs)
@@ -125,7 +125,7 @@ class TestBookletGenerate(QtDocumentTestCase):
     def test_imposed_booklet_exports(self):
         import tempfile
 
-        from pdfarranger_qt.booklet import generate
+        from sheaf.booklet import generate
 
         sheets = generate(self.pages(4), self.docs)
         path = os.path.join(tempfile.mkdtemp(), "booklet.pdf")

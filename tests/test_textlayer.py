@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -34,7 +34,7 @@ import unittest
 import pikepdf
 from support import temp_path
 
-from pdfarranger_qt.textlayer import TextLayer
+from sheaf.textlayer import TextLayer
 
 #: Where each line of the fixture sits, in page coordinates. Written down
 #: because every expectation below is relative to one of them.

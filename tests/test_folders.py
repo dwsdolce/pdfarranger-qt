@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -33,7 +33,7 @@ from support import TEST_PDF, settle, temp_path
 
 class FolderWindow(unittest.TestCase):
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         for key in (MainWindow.SOURCE_FOLDER, MainWindow.OUTPUT_FOLDER):
@@ -139,7 +139,7 @@ class TestSavingRemembers(FolderWindow):
 
 class TestSharedBetweenWindows(FolderWindow):
     def test_a_new_window_starts_where_the_last_one_left_off(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win.open_paths([TEST_PDF])
         settle(timeout_ms=300)

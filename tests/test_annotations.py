@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -33,7 +33,7 @@ from PySide6.QtCore import QBuffer, QByteArray, QSize
 from PySide6.QtGui import QImage, QPainter
 from PySide6.QtPdf import QPdfDocument, QPdfDocumentRenderOptions
 
-from pdfarranger_qt.render import ANNOTATIONS
+from sheaf.render import ANNOTATIONS
 
 
 def document_with_annotation(subtype, matrix=None, bbox=(0, 0, 200, 100),
@@ -136,8 +136,8 @@ class TestTheGridDrawsThem(unittest.TestCase):
 
         from support import temp_path
 
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.render import FileDocuments, RenderTask
+        from sheaf.core import DocumentSet
+        from sheaf.render import FileDocuments, RenderTask
 
         path = temp_path("annotated.pdf")
         with open(path, "wb") as handle:
@@ -229,8 +229,8 @@ class TestTheFormSurvivesASave(unittest.TestCase):
         """Put ``documents`` through a real export and reopen the result."""
         from support import temp_path
 
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import get_in_memory_pdf
+        from sheaf.core import DocumentSet
+        from sheaf.export import get_in_memory_pdf
 
         docs = DocumentSet()
         self.addCleanup(docs.cleanup)
@@ -296,8 +296,8 @@ class TestSharedFieldNamesAreReported(unittest.TestCase):
     def export_two(self, second_name):
         from support import temp_path
 
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import export
+        from sheaf.core import DocumentSet
+        from sheaf.export import export
 
         docs = DocumentSet()
         self.addCleanup(docs.cleanup)
@@ -379,7 +379,7 @@ class TestAResizedPageKeepsItsMarks(unittest.TestCase):
     """
 
     def scaled(self, factor=0.5):
-        from pdfarranger_qt.export import _scale
+        from sheaf.export import _scale
 
         pdf = marked_up_page()
         self.addCleanup(pdf.close)
@@ -444,7 +444,7 @@ class TestAResizedPageKeepsItsMarks(unittest.TestCase):
     def test_an_unscaled_page_is_not_touched(self):
         """Factor 1 returns the page itself, so the common case cannot drift
         by a rounding error."""
-        from pdfarranger_qt.export import _scale
+        from sheaf.export import _scale
 
         pdf = marked_up_page()
         self.addCleanup(pdf.close)
@@ -460,8 +460,8 @@ class TestResizingThroughTheExport(unittest.TestCase):
     def test_a_resized_page_reaches_the_file_with_its_marks(self):
         from support import temp_path
 
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import export
+        from sheaf.core import DocumentSet
+        from sheaf.export import export
 
         source = temp_path("marked.pdf")
         pdf = marked_up_page()
@@ -519,7 +519,7 @@ class TestAResizedPageKeepsWhatElseItHad(unittest.TestCase):
         return pdf
 
     def scaled(self, user_unit=None, factor=0.5):
-        from pdfarranger_qt.export import _scale
+        from sheaf.export import _scale
 
         pdf = self.page_with_everything(user_unit)
         self.addCleanup(pdf.close)

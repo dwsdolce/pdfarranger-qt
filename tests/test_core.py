@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -22,8 +22,8 @@ import unittest
 import pikepdf
 from support import TEST_PDF, QtDocumentTestCase, temp_path
 
-from pdfarranger_qt.core import Dims, Page, Sides
-from pdfarranger_qt.model import contiguous_blocks
+from sheaf.core import Dims, Page, Sides
+from sheaf.model import contiguous_blocks
 
 
 class TestGeometry(unittest.TestCase):
@@ -104,7 +104,7 @@ class TestDoctests(unittest.TestCase):
     def test_core_doctests(self):
         import doctest
 
-        from pdfarranger_qt import core
+        from sheaf import core
 
         result = doctest.testmod(core, verbose=False)
         self.assertEqual(result.failed, 0)
@@ -172,7 +172,7 @@ class TestPageSizesAreReadTheFastWay(unittest.TestCase):
     def test_it_agrees_with_the_renderer(self):
         from PySide6.QtPdf import QPdfDocument
 
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         path = temp_path("boxes.pdf")
         self.addCleanup(lambda: os.path.exists(path) and os.remove(path))
@@ -202,7 +202,7 @@ class TestPageSizesAreReadTheFastWay(unittest.TestCase):
 
     def test_it_falls_back_when_the_two_disagree_on_the_count(self):
         """Trust the renderer: it is what will actually draw the pages."""
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         docs = DocumentSet()
         self.addCleanup(docs.cleanup)

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -31,8 +31,8 @@ from html import unescape
 import pikepdf
 from support import FIXTURES, settle
 
-from pdfarranger_qt import markup
-from pdfarranger_qt.notepanel import when_text
+from sheaf import markup
+from sheaf.notepanel import when_text
 
 RUN = os.path.join(FIXTURES, "markup_highlight.pdf")
 
@@ -154,7 +154,7 @@ class TestAReplyIsAMarkOfItsOwn(unittest.TestCase):
     """What makes a reply a reply is `/IRT`, and nothing else."""
 
     def setUp(self):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         self.docs = DocumentSet()
         self.pages = self.docs.add_file(RUN)
@@ -162,7 +162,7 @@ class TestAReplyIsAMarkOfItsOwn(unittest.TestCase):
             self.mark = [m for m in markup.marks_in(pdf) if m.page == 1][0]
 
     def written(self, reply):
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         marks = markup.Annotations()
         marks.add(reply)
@@ -218,7 +218,7 @@ class TestEditingWhatAThreadSays(unittest.TestCase):
     Both are the same change to a different mark."""
 
     def setUp(self):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         self.docs = DocumentSet()
         self.pages = self.docs.add_file(RUN)
@@ -226,7 +226,7 @@ class TestEditingWhatAThreadSays(unittest.TestCase):
             self.marks = [m for m in markup.marks_in(pdf) if m.page == 1]
 
     def saved(self, **by_index):
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         edits = markup.MarkEdits()
         for index, fields in by_index.items():
@@ -284,7 +284,7 @@ class TestThePanelItself(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.notepanel import Item, NotePanel
+        from sheaf.notepanel import Item, NotePanel
 
         self.Item = Item
         self.panel = NotePanel()
@@ -631,7 +631,7 @@ class TestSettingAStatus(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         self.docs = DocumentSet()
         self.pages = self.docs.add_file(RUN)
@@ -646,7 +646,7 @@ class TestSettingAStatus(unittest.TestCase):
                       if m.is_status()]
 
     def written(self, state, answering=None):
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         ours = markup.Annotations()
         ours.add(markup.Annotation(
@@ -863,7 +863,7 @@ class TestWhatIsWrittenBesideTheText(unittest.TestCase):
     """The export half: `/RC` written with `/Contents`, or taken away."""
 
     def setUp(self):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         self.docs = DocumentSet()
         self.pages = self.docs.add_file(RUN)
@@ -871,7 +871,7 @@ class TestWhatIsWrittenBesideTheText(unittest.TestCase):
             self.marks = [m for m in markup.marks_in(pdf) if m.page == 1]
 
     def saved(self, **fields):
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         edits = markup.MarkEdits()
         edits.change(self.pages[0].uid, self.marks[0].index, **fields)
@@ -934,7 +934,7 @@ class TestALockedMark(unittest.TestCase):
     def test_a_locked_item_opens_no_editor(self):
         """However it is reached -- by clicking the text, by clicking the
         author line, or by the thread opening on it."""
-        from pdfarranger_qt.notepanel import Item, NotePanel
+        from sheaf.notepanel import Item, NotePanel
 
         panel = NotePanel()
         self.addCleanup(panel.deleteLater)
@@ -954,8 +954,8 @@ class TestALockedMark(unittest.TestCase):
     def test_locking_is_one_bit_and_the_others_are_the_producer_s(self):
         """A status link is Hidden and a reply is NoZoom+NoRotate, and
         neither has anything to do with being locked."""
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import export
+        from sheaf.core import DocumentSet
+        from sheaf.export import export
 
         docs = DocumentSet()
         pages = docs.add_file(RUN)
@@ -1031,7 +1031,7 @@ class TestTheFormOnOneMark(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.properties import MarkProperties, Properties
+        from sheaf.properties import MarkProperties, Properties
 
         self.MarkProperties = MarkProperties
         self.was = Properties(
@@ -1070,8 +1070,8 @@ class TestTheFormOnOneMark(unittest.TestCase):
         title in the tools' labels, which held only while every mark was
         named like its tool; *Add text comment* makes a Text Box.
         """
-        from pdfarranger_qt import tools
-        from pdfarranger_qt.properties import KIND_LABELS
+        from sheaf import tools
+        from sheaf.properties import KIND_LABELS
 
         marks = {mark for tool in tools.TOOLS for mark in tool.marks}
         for shown in set(KIND_LABELS.values()):
@@ -1107,8 +1107,8 @@ class TestTheFormOnOneMark(unittest.TestCase):
         Replace Selected Text is two annotations and has a title of its own;
         a caret on its own is Insert Text, and is titled as that.
         """
-        from pdfarranger_qt import markup
-        from pdfarranger_qt.properties import KIND_LABELS
+        from sheaf import markup
+        from sheaf.properties import KIND_LABELS
 
         marks = set(markup.KINDS) | {"replace_text"}
         self.assertEqual(marks - set(KIND_LABELS), set())
@@ -1268,7 +1268,7 @@ class TestTheColourOfWordsInANote(unittest.TestCase):
         edit to a reply that had them."""
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.notepanel import NoteEditor
+        from sheaf.notepanel import NoteEditor
 
         for mark in self.coloured:
             editor = NoteEditor()
@@ -1286,7 +1286,7 @@ class TestTheColourOfWordsInANote(unittest.TestCase):
         from PySide6.QtGui import QTextCursor
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.notepanel import NoteEditor
+        from sheaf.notepanel import NoteEditor
 
         editor = NoteEditor()
         self.addCleanup(editor.deleteLater)
@@ -1306,7 +1306,7 @@ class TestTheColourOfWordsInANote(unittest.TestCase):
         merge one over it."""
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.notepanel import NoteEditor
+        from sheaf.notepanel import NoteEditor
 
         editor = NoteEditor()
         self.addCleanup(editor.deleteLater)

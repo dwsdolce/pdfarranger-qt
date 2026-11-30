@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -22,12 +22,13 @@ after the user had cleared it. These are the guards.
 """
 
 import os
+import shutil
 import unittest
 
 from PySide6.QtCore import QSettings
 
-from pdfarranger_qt import settings as app_settings_module
-from pdfarranger_qt.settings import (
+from sheaf import settings as app_settings_module
+from sheaf.settings import (
     APPLICATION,
     ORGANISATION,
     TEST_SUFFIX,
@@ -90,7 +91,7 @@ class TestSettingsScope(unittest.TestCase):
 
     def test_the_window_uses_the_accessor(self):
         """A window built in a test must not reach the real store either."""
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         window = MainWindow()
         self.addCleanup(window.close)
@@ -123,13 +124,58 @@ class TestSettingsScope(unittest.TestCase):
         from unittest import mock
         with mock.patch.dict(os.environ, {}, clear=True):
             self.assertFalse(under_test())
-            os.environ["PDFARRANGER_QT_TEST_SETTINGS"] = "1"
+            os.environ["SHEAF_TEST_SETTINGS"] = "1"
             self.assertTrue(under_test())
 
     def test_production_scope_is_unchanged(self):
-        """The real scope must not move, or settings are orphaned."""
-        self.assertEqual(ORGANISATION, "pdfarranger")
-        self.assertEqual(APPLICATION, "pdfarranger_qt")
+        """The real scope must not move without carrying the old one over."""
+        self.assertEqual(ORGANISATION, "Sheaf")
+        self.assertEqual(APPLICATION, "Sheaf")
+
+    def stores(self):
+        """A new store and an old one, as scratch files of this test's own."""
+        import tempfile
+        folder = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, folder, True)
+        return (QSettings(os.path.join(folder, "new.ini"), QSettings.IniFormat),
+                QSettings(os.path.join(folder, "old.ini"), QSettings.IniFormat))
+
+    def test_the_old_settings_are_adopted_into_an_empty_store(self):
+        """Renamed, and everything chosen under the old name is still there."""
+        from sheaf.settings import adopt_legacy_settings
+        new, old = self.stores()
+        old.setValue("language", "de")
+        old.setValue("recent/files", ["a.pdf", "b.pdf"])
+        self.assertTrue(adopt_legacy_settings(new, old))
+        self.assertEqual(new.value("language"), "de")
+        self.assertEqual(new.value("recent/files"), ["a.pdf", "b.pdf"])
+        self.assertEqual(old.value("language"), "de", "the old store is left")
+
+    def test_they_are_never_adopted_over_a_choice(self):
+        """A store is never empty on macOS, so this is the normal case."""
+        from sheaf.settings import adopt_legacy_settings
+        new, old = self.stores()
+        old.setValue("language", "de")
+        old.setValue("theme", "dark")
+        new.setValue("language", "fr")
+        self.assertTrue(adopt_legacy_settings(new, old))
+        self.assertEqual(new.value("language"), "fr")
+        self.assertEqual(new.value("theme"), "dark")
+
+    def test_they_are_adopted_once(self):
+        """Not again after a setting the old store also has is removed."""
+        from sheaf.settings import adopt_legacy_settings
+        new, old = self.stores()
+        old.setValue("language", "de")
+        self.assertTrue(adopt_legacy_settings(new, old))
+        new.remove("language")
+        self.assertFalse(adopt_legacy_settings(new, old))
+        self.assertFalse(new.contains("language"))
+
+    def test_nothing_is_adopted_under_test(self):
+        """The old store is the user's; the suite never reads it."""
+        from sheaf.settings import adopt_legacy_settings
+        self.assertFalse(adopt_legacy_settings())
 
     def test_no_module_constructs_qsettings_directly(self):
         """One accessor, or the redirect has a hole in it."""

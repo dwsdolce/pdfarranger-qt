@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -35,7 +35,7 @@ import unittest
 import pikepdf
 from support import QtDocumentTestCase
 
-from pdfarranger_qt import raster, stamp
+from sheaf import raster, stamp
 
 PPI = 72
 
@@ -174,7 +174,7 @@ class TestApply(StampTestCase):
     def test_it_survives_an_export(self):
         stamp.add_page_numbers(self.model.pages, self.docs)
         path = self.out("numbered.pdf")
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         export(self.docs.files_for_export(), self.model.pages, {}, [path])
         with pikepdf.open(path) as pdf:
@@ -250,7 +250,7 @@ class TestPageNumbers(StampTestCase):
 
     @unittest.skipUnless(stamp.has_fonts(), "this Qt platform has no fonts")
     def test_the_numbers_are_extractable_text_after_export(self):
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         stamp.add_page_numbers(self.model.pages, self.docs,
                                template="Page {n} of {total}")
@@ -310,7 +310,7 @@ class TestWatermark(StampTestCase):
 
     def stamp_ink(self, style, text="WATERMARK", size=(612, 792)):
         """Where the ink is on a stamp sheet of its own, with nothing else on it."""
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         path = stamp.render_stamps(out(), [size], [text], style)
         docs = DocumentSet()

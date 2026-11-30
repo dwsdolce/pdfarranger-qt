@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -35,13 +35,13 @@ from support import TEST_PDF, settle
 
 class PseudolocaleTestCase(unittest.TestCase):
     def setUp(self):
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         pseudo.install(self)
         i18n.setup(pseudo.LOCALE)
 
     def window(self, with_document=True):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         self.addCleanup(win.close)
@@ -60,10 +60,10 @@ class TestTheHarness(PseudolocaleTestCase):
 
         from babel.messages.pofile import read_po
 
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-        with open(os.path.join(root, "po", "pdfarranger.pot"), encoding="utf-8") as fh:
+        with open(os.path.join(root, "po", "sheaf.pot"), encoding="utf-8") as fh:
             ids = [m.id for m in read_po(fh) if m.id]
         self.assertGreater(len(ids), 400, "the template looks empty")
         for one in ids:
@@ -92,7 +92,7 @@ class TestFollowsALanguageChange(PseudolocaleTestCase):
 
     def setUp(self):
         super().setUp()
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         # Built in English, then switched: the reverse of the case above.
         i18n.setup("xx")
@@ -102,7 +102,7 @@ class TestFollowsALanguageChange(PseudolocaleTestCase):
         before = [a.text() for a in win.menuBar().actions()]
         self.assertTrue(all(not t.startswith(pseudo.MARK) for t in before), before)
 
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup(pseudo.LOCALE)
         win.retranslate()
@@ -112,7 +112,7 @@ class TestFollowsALanguageChange(PseudolocaleTestCase):
 
     def test_every_string_follows(self):
         win = self.window()
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup(pseudo.LOCALE)
         win.retranslate()
@@ -123,7 +123,7 @@ class TestFollowsALanguageChange(PseudolocaleTestCase):
     def test_it_survives_being_done_twice(self):
         """Switching away and back must not leave a doubly-marked string."""
         win = self.window()
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup(pseudo.LOCALE)
         win.retranslate()
@@ -142,7 +142,7 @@ class TestFollowsALanguageChange(PseudolocaleTestCase):
         win = self.window()
         win.act_strip_metadata.setChecked(True)
         win.act_fullscreen.setChecked(False)
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup(pseudo.LOCALE)
         win.retranslate()
@@ -155,7 +155,7 @@ class TestFollowsALanguageChange(PseudolocaleTestCase):
         win = self.window()
         before = win.act_save.shortcut()
         self.assertFalse(before.isEmpty())
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup(pseudo.LOCALE)
         win.retranslate()
@@ -165,7 +165,7 @@ class TestFollowsALanguageChange(PseudolocaleTestCase):
         """Rebuilding them would break every connection made to them."""
         win = self.window()
         same = win.act_save
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup(pseudo.LOCALE)
         win.retranslate()

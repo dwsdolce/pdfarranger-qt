@@ -46,7 +46,7 @@ Console output
 
 If you can run it from a terminal, please include anything it printed:
 
-    python -m pdfarranger_qt
+    python -m sheaf
 
 Qt writes warnings there that never reach the window, and they are often the
 quickest route to the cause.

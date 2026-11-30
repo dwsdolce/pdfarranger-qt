@@ -1,6 +1,6 @@
 # Markup
 
-**Complete** — [Issue #16](https://github.com/dwsdolce/pdfarranger-qt/issues/16)
+**Complete** — [Issue #16](https://github.com/dwsdolce/sheaf/issues/16)
 is closed. Every markup tool in the strip is built, from Highlight to Pan:
 the requirements each was built to, the plan, and what landed, stage by
 stage.

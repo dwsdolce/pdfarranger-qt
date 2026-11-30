@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Sheaf
+Comment=Read, mark up, fill in and arrange PDF documents
+Exec=sheaf %U
+Icon=sheaf
+MimeType=application/pdf;image/bmp;image/gif;image/tiff;image/jpeg;image/png;
+Categories=Office;Graphics;
+Terminal=false
+StartupNotify=true
+Keywords=pdf;reader;annotate;forms;merge;split;rotate;crop;booklet;imposition;

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -30,8 +30,8 @@ import unittest
 import pikepdf
 from support import FIXTURES, TEST_PDF, settle, temp_path
 
-from pdfarranger_qt import markup, noteicons
-from pdfarranger_qt.markup import TEXT, Annotation, Annotations
+from sheaf import markup, noteicons
+from sheaf.markup import TEXT, Annotation, Annotations
 
 
 def note(uid, text="a note", rect=(72, 700, 92, 720), **kw):
@@ -115,7 +115,7 @@ class TestItReachesTheSavedFile(unittest.TestCase):
     """Export writes the marks of the pages it is writing, and no others."""
 
     def window(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         win.resize(600, 400)
@@ -206,7 +206,7 @@ class TestItSurvivesUndo(unittest.TestCase):
     """3.1's done-when, on the same stack as everything else."""
 
     def window(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         win.resize(600, 400)
@@ -291,7 +291,7 @@ class TestAMarkBelongsToOnePage(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -327,7 +327,7 @@ class TestAMarkBelongsToOnePage(unittest.TestCase):
         from PySide6.QtCore import QPointF
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.HIGHLIGHT)
         first = self.canvas.to_viewport(
@@ -401,7 +401,7 @@ class TestTextIsMarkedOnePageAtATime(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -483,7 +483,7 @@ class TestTextIsMarkedOnePageAtATime(unittest.TestCase):
     def test_the_message_is_shown_only_with_the_strip_open(self):
         """Somebody marking up is told why; somebody reading is not. And
         it goes with the selection it explained."""
-        from pdfarranger_qt.i18n import _
+        from sheaf.i18n import _
 
         said = _("Text is marked one page at a time.")
         bar = self.win.statusBar()
@@ -548,7 +548,7 @@ class TestAMarkIsWrittenWithTheKeysAReaderExpects(unittest.TestCase):
     """
 
     def mark(self, **kwargs):
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         fields = dict(quads=[(36, 600, 300, 614)],
                       colour=(1.0, 0.92, 0.23),
@@ -565,7 +565,7 @@ class TestAMarkIsWrittenWithTheKeysAReaderExpects(unittest.TestCase):
         object in it and the assertion fails against "object of type
         destroyed" rather than against a missing key.
         """
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         self.pdf = pikepdf.Pdf.new()
         self.pdf.add_blank_page(page_size=(612, 792))
@@ -586,7 +586,7 @@ class TestAMarkIsWrittenWithTheKeysAReaderExpects(unittest.TestCase):
         self.assertIn("/M", entry)
 
     def test_it_says_what_a_reader_should_call_it(self):
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         for kind in markup.KINDS:
             with self.subTest(kind=kind):
@@ -636,7 +636,7 @@ class TestWhereAMarkTheFileBroughtIs(unittest.TestCase):
     """
 
     def a_mark(self, **kwargs):
-        from pdfarranger_qt.markup import Mark
+        from sheaf.markup import Mark
 
         fields = dict(page=1, subtype="/Highlight", rect=(10, 20, 110, 40))
         fields.update(kwargs)
@@ -667,8 +667,8 @@ class TestWhereAMarkTheFileBroughtIs(unittest.TestCase):
                          [(10, 20, 110, 40)])
 
     def test_the_two_kinds_are_read_by_one_piece_of_code(self):
-        from pdfarranger_qt import markup
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf import markup
+        from sheaf.canvas import PageCanvas
 
         mine = markup.Annotation(markup.HIGHLIGHT, 1, (10, 20, 110, 40),
                                  quads=[(10, 20, 110, 40)])
@@ -697,7 +697,7 @@ class TestFromThePointerToThePage(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -804,7 +804,7 @@ class TestTheToolDecidesWhatThePointerDoes(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -856,7 +856,7 @@ class TestTheToolDecidesWhatThePointerDoes(unittest.TestCase):
         return self.canvas.fields().on_page(0)[0]
 
     def test_the_pointer_reads_until_a_tool_is_chosen(self):
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.assertEqual(self.canvas.tool(), PageCanvas.SELECT)
         self.assertFalse(self.canvas.marking())
@@ -869,7 +869,7 @@ class TestTheToolDecidesWhatThePointerDoes(unittest.TestCase):
         from PySide6.QtCore import Qt
         from PySide6.QtTest import QTest
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.DRAW)
         # Clear of the widget at (150, 550, 298, 570), so the field does not
@@ -886,7 +886,7 @@ class TestTheToolDecidesWhatThePointerDoes(unittest.TestCase):
 
     def test_over_a_field_there_is_no_markup(self):
         """The owner's rule: the field takes the press and is edited."""
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.NOTE)
         field = self.the_field()
@@ -903,7 +903,7 @@ class TestTheToolDecidesWhatThePointerDoes(unittest.TestCase):
         from PySide6.QtCore import Qt
         from PySide6.QtTest import QTest
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.DRAW)
         where = self.viewport_point(200, 690)
@@ -919,7 +919,7 @@ class TestTheToolDecidesWhatThePointerDoes(unittest.TestCase):
         from PySide6.QtCore import Qt
         from PySide6.QtGui import QKeyEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.DRAW)
         self.canvas.keyPressEvent(
@@ -976,7 +976,7 @@ class TestAHighlightIsASelection(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -1021,15 +1021,15 @@ class TestAHighlightIsASelection(unittest.TestCase):
         return self.win.model.annotations.for_page(self.win.model.pages[0].uid)
 
     def test_a_highlight_tool_selects_rather_than_drags_a_box(self):
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.HIGHLIGHT)
         self.assertTrue(self.canvas.marks_text())
         self.assertFalse(self.canvas.marks_area())
 
     def test_the_selection_becomes_a_mark(self):
-        from pdfarranger_qt import markup
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf import markup
+        from sheaf.canvas import PageCanvas
 
         self.drag_over_text(PageCanvas.HIGHLIGHT)
         marks = self.held()
@@ -1038,8 +1038,8 @@ class TestAHighlightIsASelection(unittest.TestCase):
         self.assertTrue(marks[0].quads)
 
     def test_strikethrough_is_the_same_gesture(self):
-        from pdfarranger_qt import markup
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf import markup
+        from sheaf.canvas import PageCanvas
 
         self.drag_over_text(PageCanvas.STRIKEOUT)
         self.assertEqual(self.held()[0].kind, markup.STRIKEOUT)
@@ -1047,7 +1047,7 @@ class TestAHighlightIsASelection(unittest.TestCase):
     def test_the_rectangle_contains_every_quad(self):
         """`/Rect` has to: a viewer that does not understand the subtype
         falls back to it."""
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.drag_over_text(PageCanvas.HIGHLIGHT)
         mark = self.held()[0]
@@ -1060,7 +1060,7 @@ class TestAHighlightIsASelection(unittest.TestCase):
     def test_the_selection_is_let_go_afterwards(self):
         """The words are marked now; leaving them selected as well says the
         gesture has not finished."""
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.drag_over_text(PageCanvas.HIGHLIGHT)
         self.assertFalse(self.canvas.has_selection())
@@ -1069,7 +1069,7 @@ class TestAHighlightIsASelection(unittest.TestCase):
         """The canvas draws the mark from what the window holds, so the
         document on screen does not have to be made again -- the same 682 ms
         the form work went to such lengths to avoid."""
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         rebuilds = []
         real = self.win._load_reader
@@ -1081,7 +1081,7 @@ class TestAHighlightIsASelection(unittest.TestCase):
     def test_it_is_drawn_before_anything_is_exported(self):
         from PySide6.QtGui import QImage
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         def yellow():
             """Pixels that are yellow-ish and not paper.
@@ -1109,7 +1109,7 @@ class TestAHighlightIsASelection(unittest.TestCase):
         self.assertGreater(yellow(), 100)
 
     def test_undo_takes_the_mark_back(self):
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.drag_over_text(PageCanvas.HIGHLIGHT)
         self.assertEqual(len(self.held()), 1)
@@ -1120,8 +1120,8 @@ class TestAHighlightIsASelection(unittest.TestCase):
     def test_it_reaches_the_saved_file(self):
         import io
 
-        from pdfarranger_qt.canvas import PageCanvas
-        from pdfarranger_qt.export import export
+        from sheaf.canvas import PageCanvas
+        from sheaf.export import export
 
         self.drag_over_text(PageCanvas.HIGHLIGHT)
         out = io.BytesIO()
@@ -1147,7 +1147,7 @@ class TestAHighlightFollowsTheLines(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -1186,7 +1186,7 @@ class TestAHighlightFollowsTheLines(unittest.TestCase):
         """
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.HIGHLIGHT)
         first, second = self.lines()[:2]
@@ -1274,7 +1274,7 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -1358,7 +1358,7 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
         are one action. ``text=None`` cancels instead, which takes the
         mark with it -- a comment nobody wrote is a comment nobody made.
         """
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.NOTE)
         self.click(self.at(x, y_down))
@@ -1377,7 +1377,7 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
         highlighter does, and a click places its icon -- which is why it is
         not an area tool: an area tool drags out a box, and this drags out a
         selection or nothing at all."""
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.NOTE)
         self.assertTrue(self.canvas.marks_text())
@@ -1411,7 +1411,7 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
     def test_placing_one_opens_its_editor(self):
         """A note with nothing in it is not a mark anyone meant to make, so
         the text is asked for as part of the same action."""
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.NOTE)
         self.click(self.at(120, 200))
@@ -1528,7 +1528,7 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
         from PySide6.QtCore import Qt
         from PySide6.QtTest import QTest
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.NOTE)
         self.click(self.at(120, 200))
@@ -1553,7 +1553,7 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
         default was measured and it became Purple."""
         from PySide6.QtGui import QColor, QImage
 
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         want = QColor.fromRgbF(*markup.swatch(tools.by_name("comment").colour))
 
@@ -1577,7 +1577,7 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
     def test_it_reaches_the_saved_file(self):
         import io
 
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         self.place(text="for the record")
         out = io.BytesIO()
@@ -1600,8 +1600,8 @@ class TestAStickyNoteIsPlaced(unittest.TestCase):
         from PySide6.QtGui import QImage, QPainter
         from PySide6.QtPdf import QPdfDocument, QPdfDocumentRenderOptions
 
-        from pdfarranger_qt.canvas import ANNOTATIONS
-        from pdfarranger_qt.export import export
+        from sheaf.canvas import ANNOTATIONS
+        from sheaf.export import export
 
         self.place(120, 200, "drawn by the reader")
         rect = self.held()[0].rect
@@ -1846,7 +1846,7 @@ class TestAScalableCommentIsReshaped(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -1883,7 +1883,7 @@ class TestAScalableCommentIsReshaped(unittest.TestCase):
         from PySide6.QtCore import QPointF
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.STAMP)
         spot = self.canvas.to_viewport(
@@ -2012,7 +2012,7 @@ class TestANoteLandsUnderThePointer(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -2039,7 +2039,7 @@ class TestANoteLandsUnderThePointer(unittest.TestCase):
         from PySide6.QtCore import QPoint, QPointF, Qt
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.NOTE)
         for kind in (QMouseEvent.Type.MouseButtonPress,
@@ -2121,7 +2121,7 @@ class TestAMarkLivesInTheSourcePagesSpace(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -2156,7 +2156,7 @@ class TestAMarkLivesInTheSourcePagesSpace(unittest.TestCase):
         from PySide6.QtCore import QPoint, QPointF, Qt
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         self.win.set_tool(PageCanvas.NOTE)
         point = canvas.to_viewport(
@@ -2193,7 +2193,7 @@ class TestAMarkLivesInTheSourcePagesSpace(unittest.TestCase):
         """
         import io
 
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         out = io.BytesIO()
         export(self.win.docs.files_for_export(), list(self.win.model.pages),
@@ -2216,7 +2216,7 @@ class TestAMarkLivesInTheSourcePagesSpace(unittest.TestCase):
         """
         import io
 
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         out = io.BytesIO()
         export(self.win.docs.files_for_export(), list(self.win.model.pages),
@@ -2270,7 +2270,7 @@ class TestAMarkLivesInTheSourcePagesSpace(unittest.TestCase):
     def test_a_note_placed_on_a_resized_page_is_stored_undone(self):
         """Placed on a page shown at half size, so what the canvas hands back
         is half -- and the mark has to hold the source page's numbers."""
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         canvas = self.reading(scale=0.5)
         self.assertEqual(canvas.page_scale(0), 0.5)
@@ -2303,7 +2303,7 @@ class TestAMarkLivesInTheSourcePagesSpace(unittest.TestCase):
         what the export actually writes rather than against a number, so
         the screen and the file cannot drift apart.
         """
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         wide, _tall = markup.icon_size(markup.DEFAULT_ICON)
         canvas = self.reading()
@@ -2340,7 +2340,7 @@ class TestAMarkLivesInTheSourcePagesSpace(unittest.TestCase):
         from PySide6.QtCore import QPoint, QPointF, Qt
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         canvas = self.reading()
         self.win.set_tool(PageCanvas.HIGHLIGHT)
@@ -2542,7 +2542,7 @@ class TestANoteOnTheWordsIsStillAHighlight(unittest.TestCase):
         """It had an entry of its own in the strip for two days. Reader
         never had one: *Add note to text* is in the right-click menu over a
         selection, and the toolbar tool it reaches is Add a comment."""
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.assertNotIn("note_on_text", [tool.name for tool in tools.TOOLS])
         with self.assertRaises(KeyError):
@@ -2629,7 +2629,7 @@ class TestTheIconACommentCarries(unittest.TestCase):
         return markup.to_dictionary(self.pdf, mark)
 
     def test_there_are_seventeen_and_these_are_they(self):
-        from pdfarranger_qt import noteicons
+        from sheaf import noteicons
 
         self.assertEqual(set(noteicons.ICONS), set(self.BOXES))
 
@@ -2656,7 +2656,7 @@ class TestTheIconACommentCarries(unittest.TestCase):
     def test_every_icon_but_one_takes_the_mark_s_colour(self):
         """`/Checkmark` hard-codes its grey in defiance of `/C`. An Acrobat
         defect, reproduced so that the two files match."""
-        from pdfarranger_qt import noteicons
+        from sheaf import noteicons
 
         without = [icon for icon, (_w, _h, body) in noteicons.ICONS.items()
                    if noteicons.FILL not in body]
@@ -2669,7 +2669,7 @@ class TestTheIconACommentCarries(unittest.TestCase):
     def test_none_of_them_needs_a_font(self):
         """Two declare one and never use it; the `NP` is drawn as curves.
         A drawing that needed a font would need the font in the file."""
-        from pdfarranger_qt import noteicons
+        from sheaf import noteicons
 
         for icon, (_w, _h, body) in noteicons.ICONS.items():
             with self.subTest(icon=icon or "Text Note"):
@@ -2796,7 +2796,7 @@ class TestWhatColourEachToolStartsIn(unittest.TestCase):
     one subtype can be two tools with two colours."""
 
     def test_every_tool_names_a_colour_in_the_palette(self):
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         for tool in tools.TOOLS:
             with self.subTest(tool=tool.name):
@@ -2809,7 +2809,7 @@ class TestWhatColourEachToolStartsIn(unittest.TestCase):
     def test_the_ones_read_off_reader(self):
         """Measured from a document made after Reader's settings were
         reset, in its own tool order."""
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         for name, colour in (("comment", "Purple"),
                              ("replace_text", "Light Red"),
@@ -2829,7 +2829,7 @@ class TestWhatColourEachToolStartsIn(unittest.TestCase):
     def test_one_subtype_can_be_two_tools_with_two_colours(self):
         """Which is why the question is asked per tool: `/Caret` starts
         Light Red for one and Fuchsia for the other."""
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.assertNotEqual(tools.by_name("replace_text").colour,
                             tools.by_name("insert_text").colour)

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -51,12 +51,12 @@ LOCALE = "zz"
 #: number. Anything added here needs a reason in this list, not just a fix.
 EXEMPT_EXACT = {
     "",
-    "PDF Arranger Qt",
+    "Sheaf",
 }
 
 
 def build(directory=None) -> str:
-    """Compile the pseudolocale from ``po/pdfarranger.pot``. Returns its root.
+    """Compile the pseudolocale from ``po/sheaf.pot``. Returns its root.
 
     Built from the *template* rather than from the source, so it inherits the
     extractor's view of what is translatable -- which is the same view
@@ -67,7 +67,7 @@ def build(directory=None) -> str:
     from babel.messages.pofile import read_po
 
     here = os.path.dirname(os.path.abspath(__file__))
-    template = os.path.join(os.path.dirname(here), "po", "pdfarranger.pot")
+    template = os.path.join(os.path.dirname(here), "po", "sheaf.pot")
     with open(template, encoding="utf-8") as handle:
         pot = read_po(handle)
 
@@ -83,14 +83,14 @@ def build(directory=None) -> str:
     root = directory or tempfile.mkdtemp(prefix="pseudolocale-")
     messages = os.path.join(root, LOCALE, "LC_MESSAGES")
     os.makedirs(messages, exist_ok=True)
-    with open(os.path.join(messages, "pdfarranger.mo"), "wb") as handle:
+    with open(os.path.join(messages, "sheaf.mo"), "wb") as handle:
         write_mo(handle, catalog)
     return root
 
 
 def install(test_case) -> str:
     """Point i18n at a fresh pseudolocale for the duration of one test."""
-    from pdfarranger_qt import i18n
+    from sheaf import i18n
 
     root = build()
     real = i18n.locale_dirs

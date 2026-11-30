@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -26,23 +26,23 @@ class TestI18n(unittest.TestCase):
     """Reusing the upstream catalogue depends on msgids surviving intact."""
 
     def test_mnemonic_conversion(self):
-        from pdfarranger_qt.i18n import menu_label
+        from sheaf.i18n import menu_label
 
         self.assertEqual(menu_label("_Open"), "&Open")
         self.assertEqual(menu_label("Save _As…"), "Save &As…")
 
     def test_literal_underscore_survives(self):
-        from pdfarranger_qt.i18n import menu_label
+        from sheaf.i18n import menu_label
 
         self.assertEqual(menu_label("Rock __Roll"), "Rock _Roll")
 
     def test_literal_ampersand_is_escaped_for_qt(self):
-        from pdfarranger_qt.i18n import menu_label
+        from sheaf.i18n import menu_label
 
         self.assertEqual(menu_label("Fish & Chips"), "Fish && Chips")
 
     def test_setup_is_safe_without_catalogues(self):
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup()
         self.assertEqual(i18n.gettext_("Unknown file format"), "Unknown file format")
@@ -93,7 +93,7 @@ class TestI18n(unittest.TestCase):
             with open(path, encoding="utf-8") as fh:
                 msgids |= set(re.findall(r'^msgid "(.*)"$', fh.read(), re.M))
 
-        source = os.path.join(os.path.dirname(HERE), "pdfarranger_qt", "mainwindow.py")
+        source = os.path.join(os.path.dirname(HERE), "sheaf", "mainwindow.py")
         with open(source, encoding="utf-8") as fh:
             text = fh.read()
         # Three shapes, because the window builds its labels three ways: a
@@ -123,7 +123,7 @@ class TestTranslations(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         self.i18n = i18n
         root = os.path.dirname(HERE)
@@ -177,7 +177,7 @@ class TestTranslations(unittest.TestCase):
                          "Nothing Translates This")
 
     def test_window_builds_translated(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.i18n.setup("de")
         win = MainWindow()
@@ -189,7 +189,7 @@ class TestDoctests(unittest.TestCase):
     def test_i18n_doctests(self):
         import doctest
 
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         result = doctest.testmod(i18n, verbose=False)
         self.assertEqual(result.failed, 0)
@@ -199,13 +199,13 @@ class TestDoctests(unittest.TestCase):
 class TestTranslatedInterface(unittest.TestCase):
     """The parts of the interface a catalogue alone does not reach.
 
-    Reported by Lumenman in dwsdolce/pdfarranger-qt#1, which is where these
+    Reported by Lumenman in dwsdolce/sheaf#1, which is where these
     three faults were found. Each one made the application *less* usable in a
     language than in English, so each is worth a test that fails without it.
     """
 
     def tearDown(self):
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         i18n.setup(None)
 
@@ -220,7 +220,7 @@ class TestTranslatedInterface(unittest.TestCase):
         import sys
         import unittest.mock
 
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         meipass = os.path.join("X", "_internal")
         with unittest.mock.patch.object(sys, "frozen", True, create=True), \
@@ -237,7 +237,7 @@ class TestTranslatedInterface(unittest.TestCase):
         """
         from support import TEST_PDF, settle
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         self.addCleanup(win.close)
@@ -255,7 +255,7 @@ class TestTranslatedInterface(unittest.TestCase):
         win.modified = False
 
     def test_the_menu_roles_are_untranslated(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         self.addCleanup(win.close)
@@ -264,8 +264,8 @@ class TestTranslatedInterface(unittest.TestCase):
 
     def test_the_shortcut_editor_still_shows_translated_headings(self):
         """The role is for deciding; the title is for reading."""
-        from pdfarranger_qt import i18n
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf import i18n
+        from sheaf.mainwindow import MainWindow
 
         root = os.path.dirname(HERE)
         if not os.path.isdir(os.path.join(root, "build", "mo", "de")):
@@ -283,7 +283,7 @@ class TestTranslatedInterface(unittest.TestCase):
         """OK and Cancel come from Qt, not from the catalogue here."""
         from PySide6.QtWidgets import QApplication
 
-        from pdfarranger_qt.app import install_qt_translations
+        from sheaf.app import install_qt_translations
 
         app = QApplication.instance()
         if not install_qt_translations(app, "ru"):
@@ -306,7 +306,7 @@ class TestExtractable(unittest.TestCase):
             from babel.messages.extract import extract_from_dir
         except ImportError:
             self.skipTest("babel is not installed")
-        root = os.path.join(os.path.dirname(HERE), "pdfarranger_qt")
+        root = os.path.join(os.path.dirname(HERE), "sheaf")
         keywords = {"_": None, "_m": None, "N_": None, "gettext_": None,
                     "menu_label": None, "ngettext": (1, 2),
                     "_action": None, "_menu": (2,)}
@@ -319,7 +319,7 @@ class TestExtractable(unittest.TestCase):
         return found
 
     def test_the_theme_names_reach_the_template(self):
-        from pdfarranger_qt.dialogs import THEMES
+        from sheaf.dialogs import THEMES
 
         found = self.msgids()
         for _value, label in THEMES:
@@ -339,7 +339,7 @@ class TestQtsOwnTranslations(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication
 
-        from pdfarranger_qt.app import install_qt_translations
+        from sheaf.app import install_qt_translations
 
         self.app = QApplication.instance()
         self.install = install_qt_translations
@@ -387,7 +387,7 @@ class TestApplicationIcon(unittest.TestCase):
     """
 
     def test_the_artwork_is_found(self):
-        from pdfarranger_qt.app import icon_path
+        from sheaf.app import icon_path
 
         path = icon_path()
         self.assertIsNotNone(path, "the icon is missing from the source tree")
@@ -396,7 +396,7 @@ class TestApplicationIcon(unittest.TestCase):
     def test_it_loads_and_is_not_empty(self):
         from PySide6.QtGui import QIcon
 
-        from pdfarranger_qt.app import icon_path
+        from sheaf.app import icon_path
 
         icon = QIcon(icon_path())
         self.assertFalse(icon.isNull())
@@ -405,8 +405,8 @@ class TestApplicationIcon(unittest.TestCase):
     def test_a_window_gets_it(self):
         from PySide6.QtWidgets import QApplication
 
-        from pdfarranger_qt.app import install_icon
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.app import install_icon
+        from sheaf.mainwindow import MainWindow
 
         app = QApplication.instance()
         before = app.windowIcon()
@@ -421,7 +421,7 @@ class TestApplicationIcon(unittest.TestCase):
         import sys
         import unittest.mock
 
-        from pdfarranger_qt.app import icon_path
+        from sheaf.app import icon_path
 
         with unittest.mock.patch.object(sys, "frozen", True, create=True), \
              unittest.mock.patch.object(sys, "_MEIPASS", "X", create=True):

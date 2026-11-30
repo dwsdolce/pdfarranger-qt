@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -22,7 +22,7 @@ Run from the repository root::
     python tools/build_mo.py            # every language
     python tools/build_mo.py de fr      # just these
 
-Output goes to ``build/mo/<lang>/LC_MESSAGES/pdfarranger.mo``, which is the
+Output goes to ``build/mo/<lang>/LC_MESSAGES/sheaf.mo``, which is the
 development location ``i18n.locale_dirs()`` looks in after ``share/locale``.
 
 Uses Babel rather than a `msgfmt` binary, because GNU gettext tools are not
@@ -62,13 +62,13 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PO_DIR = os.path.join(ROOT, "po")
-TEMPLATE = os.path.join(PO_DIR, "pdfarranger.pot")
+TEMPLATE = os.path.join(PO_DIR, "sheaf.pot")
 
 #: Spelled out because a literal newline inside an f-string is a syntax
 #: error and the escape is easy to lose to a shell heredoc.
 NEWLINE = chr(10)
 OUT_DIR = os.path.join(ROOT, "build", "mo")
-DOMAIN = "pdfarranger"
+DOMAIN = "sheaf"
 
 
 def compile_catalogue(language: str, verbose: bool = True) -> int:
@@ -105,7 +105,7 @@ def _messages(catalog):
 
 
 def strings_missing_from_the_template():
-    """Msgids the source asks for that `po/pdfarranger.pot` does not carry."""
+    """Msgids the source asks for that `po/sheaf.pot` does not carry."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import update_pot
     from babel.messages.pofile import read_po
@@ -154,7 +154,7 @@ def rot(languages):
         shown = ", ".join(repr(m) for m in absent[:3])
         complaints.append(
             f"{len(absent)} string(s) in the source never reached "
-            f"po/pdfarranger.pot: {shown}"
+            f"po/sheaf.pot: {shown}"
             f"{', …' if len(absent) > 3 else ''}"
             + NEWLINE + "    fix: python tools/update_pot.py")
 

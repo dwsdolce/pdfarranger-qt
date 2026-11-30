@@ -5,7 +5,7 @@ Run from the repository root::
 
     python tools/extract_note_icons.py corpus/"Markup Comment.pdf"
 
-Writes `pdfarranger_qt/noteicons.py`. **The drawings are Reader's**: the
+Writes `sheaf/noteicons.py`. **The drawings are Reader's**: the
 same document made in either application has to look the same, and an
 icon is the most visible part of that. Seventeen path
 drawings, no text in any of them, measured rather than redrawn.
@@ -108,9 +108,9 @@ def main(argv=None):
         out.append("    )),")
     out.append("}")
     out.append("")
-    with open("pdfarranger_qt/noteicons.py", "w") as handle:
+    with open("sheaf/noteicons.py", "w") as handle:
         handle.write("\n".join(out))
-    print("wrote pdfarranger_qt/noteicons.py with %d icons" % len(found))
+    print("wrote sheaf/noteicons.py with %d icons" % len(found))
 
 
 if __name__ == "__main__":

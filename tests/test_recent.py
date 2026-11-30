@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -57,7 +57,7 @@ class TestRecentFiles(unittest.TestCase):
 
         from PySide6.QtCore import QSettings
 
-        from pdfarranger_qt.recent import RecentFiles
+        from sheaf.recent import RecentFiles
 
         directory = tempfile.mkdtemp(prefix="pdfarranger-recent-")
         self.addCleanup(shutil.rmtree, directory, ignore_errors=True)
@@ -134,7 +134,7 @@ class TestRecentFiles(unittest.TestCase):
 
 class TestRecentFilesMenu(unittest.TestCase):
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.addCleanup(self.win.close)

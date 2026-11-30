@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -40,7 +40,7 @@ from PySide6.QtCore import QTimer
 from PySide6.QtWidgets import QApplication, QProgressDialog
 from support import TEST_PDF, settle, temp_path
 
-from pdfarranger_qt.core import DocumentSet
+from sheaf.core import DocumentSet
 
 
 class TestTheCopierSeam(unittest.TestCase):
@@ -98,7 +98,7 @@ class TestTheWindowCopiesOffTheGuiThread(unittest.TestCase):
     """The whole point: the blocking read happens somewhere else."""
 
     def window(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         win.resize(600, 400)

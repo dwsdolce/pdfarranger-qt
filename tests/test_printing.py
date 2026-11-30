@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -54,7 +54,7 @@ class TestPrinting(QtDocumentTestCase):
         return os.path.join(tempfile.mkdtemp(), name)
 
     def test_prints_every_page(self):
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         path = self.out()
         printed = printing.print_pages(self.model.pages, self.docs.files_for_export(),
@@ -66,7 +66,7 @@ class TestPrinting(QtDocumentTestCase):
     def test_auto_rotate_does_not_change_the_sheet_mid_job(self):
         """Regression: setPageOrientation() between pages wedged the native
         Windows engine after the output had already been written."""
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         self.model.rotate([1], 90)  # one landscape page among portrait ones
         path = self.out()
@@ -81,7 +81,7 @@ class TestPrinting(QtDocumentTestCase):
     def test_dominant_orientation(self):
         from PySide6.QtGui import QPageLayout
 
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         self.assertEqual(printing.dominant_orientation(self.model.pages),
                          QPageLayout.Portrait)
@@ -93,7 +93,7 @@ class TestPrinting(QtDocumentTestCase):
     def test_mismatched_pages_are_rotated_to_fit(self):
         from PySide6.QtGui import QImage
 
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         portrait = QImage(100, 200, QImage.Format_RGB32)
         turned = printing._match_orientation(portrait, sheet_is_landscape=True)
@@ -108,7 +108,7 @@ class TestPrinting(QtDocumentTestCase):
         That is when the spooler's own save dialog has been answered, and just
         before the render -- the long stretch that previously had no feedback.
         """
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         seen = []
         printing.print_pages(self.model.pages, self.docs.files_for_export(),
@@ -118,7 +118,7 @@ class TestPrinting(QtDocumentTestCase):
         self.assertEqual(seen[-1], (2, 2))
 
     def test_progress_callback_can_cancel(self):
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         seen = []
 
@@ -135,7 +135,7 @@ class TestPrinting(QtDocumentTestCase):
     def test_finalise_runs_before_the_painter_ends(self):
         """Regression: the progress dialog auto-closed on reaching its maximum,
         so the app went dark for exactly the slowest part of the job."""
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         order = []
         printing.print_pages(
@@ -147,7 +147,7 @@ class TestPrinting(QtDocumentTestCase):
                          "finalise must come after every page, before end()")
 
     def test_prepare_sets_the_document_name(self):
-        from pdfarranger_qt import printing
+        from sheaf import printing
 
         printer = self.printer(self.out())
         printing.prepare(printer, self.model.pages, doc_name="Hopwell.pdf")

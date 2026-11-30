@@ -65,7 +65,7 @@ jobs:
         run: python tools/gen_version_build.py
 
       - name: Build
-        run: pyinstaller --noconfirm --clean packaging/pdfarranger-qt.spec
+        run: pyinstaller --noconfirm --clean packaging/sheaf.spec
 
       # The point of the whole workflow. --self-test constructs the real
       # window, renders a page through QtPdf, loads a catalogue and finds the
@@ -75,17 +75,17 @@ jobs:
         env:
           QT_QPA_PLATFORM: offscreen
         run: |
-          dist/pdfarranger-qt/pdfarranger-qt --self-test
+          dist/sheaf/sheaf --self-test
         if: runner.os != 'Windows'
 
       - name: Launch it (Windows)
         env:
           QT_QPA_PLATFORM: offscreen
-        run: dist\pdfarranger-qt\pdfarranger-qt.exe --self-test
+        run: dist\sheaf\sheaf.exe --self-test
         if: runner.os == 'Windows'
 
       - uses: actions/upload-artifact@v7
         with:
-          name: pdfarranger-qt-${{ matrix.os }}
+          name: sheaf-${{ matrix.os }}
           path: dist/
           retention-days: 14

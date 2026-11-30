@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -36,7 +36,7 @@ from PySide6.QtGui import QImage
 from support import MESSAGE_BOXES, TEST_PDF, settle, temp_path
 from test_annotations import blue_pixels, document_with_annotation
 
-from pdfarranger_qt import forms
+from sheaf import forms
 
 
 class TestTheRewrite(unittest.TestCase):
@@ -98,7 +98,7 @@ class TestTheRewrite(unittest.TestCase):
 
 class TestTheDocumentChoosesItsCopy(unittest.TestCase):
     def doc(self, data=None, path=None):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         docs = DocumentSet()
         self.addCleanup(docs.cleanup)
@@ -165,7 +165,7 @@ class _FakePage:
 
 class TestTheReaderShowsThem(unittest.TestCase):
     def window(self, data):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         path = temp_path("reader-form.pdf")
         with open(path, "wb") as handle:
@@ -204,7 +204,7 @@ class TestTheReaderShowsThem(unittest.TestCase):
 
     def test_a_plain_document_still_takes_the_fast_path_unchanged(self):
         """A document with no fields must not pay for one that has them."""
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         self.addCleanup(win.close)
@@ -223,7 +223,7 @@ class TestItNeverReachesASavedFile(unittest.TestCase):
     """The one that matters. A field drawn into a file is not a field."""
 
     def saved(self, data, edit=False):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         path = temp_path("source-form.pdf")
         with open(path, "wb") as handle:
@@ -273,7 +273,7 @@ class TestTheOutputPathsShowThemToo(unittest.TestCase):
     """
 
     def pages(self, data):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         path = temp_path("printed-form.pdf")
         with open(path, "wb") as handle:
@@ -283,7 +283,7 @@ class TestTheOutputPathsShowThemToo(unittest.TestCase):
         return docs.add_file(path), docs
 
     def blue_in_render(self, data, ppi=144):
-        from pdfarranger_qt.raster import render_pages
+        from sheaf.raster import render_pages
 
         pages, docs = self.pages(data)
         images = list(render_pages(pages, docs.files_for_export(), ppi=ppi))
@@ -314,7 +314,7 @@ class TestTheOutputPathsShowThemToo(unittest.TestCase):
     def test_the_source_is_not_modified_by_rendering(self):
         """Rendering reads; it must not leave the widgets rewritten on disk."""
         pages, docs = self.pages(document_with_annotation("/Widget"))
-        from pdfarranger_qt.raster import render_pages
+        from sheaf.raster import render_pages
 
         list(render_pages(pages, docs.files_for_export(), ppi=72))
         with pikepdf.open(docs.docs[0].copyname) as pdf:
@@ -377,8 +377,8 @@ class TestAFieldIsNotSplitAcrossPages(unittest.TestCase):
     """
 
     def exported(self, data, order=None):
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import get_in_memory_pdf
+        from sheaf.core import DocumentSet
+        from sheaf.export import get_in_memory_pdf
 
         path = temp_path("across-pages.pdf")
         with open(path, "wb") as handle:
@@ -420,8 +420,8 @@ class TestAFieldIsNotSplitAcrossPages(unittest.TestCase):
         self.assertEqual((fields, widgets), (1, 1))
 
     def test_no_merge_warning_for_a_document_nobody_merged(self):
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import export
+        from sheaf.core import DocumentSet
+        from sheaf.export import export
 
         path = temp_path("across-pages.pdf")
         with open(path, "wb") as handle:
@@ -446,7 +446,7 @@ class TestTheOverlayItself(unittest.TestCase):
     """What has been typed, as a container, with no Qt and no document."""
 
     def values(self):
-        from pdfarranger_qt.forms import FormValues
+        from sheaf.forms import FormValues
 
         return FormValues()
 
@@ -511,7 +511,7 @@ class TestAValueSurvivesEditing(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.open_paths([TEST_PDF])
@@ -604,7 +604,7 @@ class TestReadingTheFieldsOfADocument(unittest.TestCase):
     """What the fields are, read with pikepdf and no canvas in sight."""
 
     def map_of(self, data):
-        from pdfarranger_qt.forms import FieldMap
+        from sheaf.forms import FieldMap
 
         return FieldMap.read(data)
 
@@ -637,7 +637,7 @@ class TestReadingTheFieldsOfADocument(unittest.TestCase):
     # -- what a click should and should not act on -------------------------
 
     def field(self, **kwargs):
-        from pdfarranger_qt.forms import Field
+        from sheaf.forms import Field
 
         base = dict(page=0, rect=(0, 0, 10, 10), name="f", kind="/Tx",
                     flags=0, states=[], value=None, hidden=False)
@@ -720,7 +720,7 @@ class TestAStampIsNotAField(unittest.TestCase):
 
 class TestWhichFieldIsUnderAPoint(unittest.TestCase):
     def map_of(self, *rects):
-        from pdfarranger_qt.forms import Field, FieldMap
+        from sheaf.forms import Field, FieldMap
 
         return FieldMap(
             Field(page=0, rect=r, name=f"f{i}", kind="/Tx", flags=0,
@@ -760,7 +760,7 @@ class TestClickingAField(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         path = temp_path("clickable.pdf")
         with open(path, "wb") as handle:
@@ -864,7 +864,7 @@ class TestDrawingOneAppearance(unittest.TestCase):
     """The layer's engine: one widget's appearance, on its own."""
 
     def renderer(self):
-        from pdfarranger_qt.fieldlayer import AppearanceRenderer
+        from sheaf.fieldlayer import AppearanceRenderer
 
         return AppearanceRenderer()
 
@@ -916,7 +916,7 @@ class TestWhichAppearanceAWidgetShows(unittest.TestCase):
     """One field, one value, many widgets -- which draws itself on."""
 
     def field(self, states, kind="/Btn", flags=0):
-        from pdfarranger_qt.forms import Field
+        from sheaf.forms import Field
 
         return Field(page=0, rect=(0, 0, 10, 10), name="f", kind=kind,
                      flags=flags, states=states, value=None, hidden=False)
@@ -943,7 +943,7 @@ class TestTickingABox(unittest.TestCase):
     """2.3's done-when: clicking one toggles it on screen and after a save."""
 
     def window(self, data=None):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         path = temp_path("tickable.pdf")
         with open(path, "wb") as handle:
@@ -1190,7 +1190,7 @@ class TestTypingIntoAField(unittest.TestCase):
     """2.5's done-when: typing shows, survives undo, and saves."""
 
     def window(self, data=None):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         path = temp_path("typable.pdf")
         with open(path, "wb") as handle:
@@ -1434,7 +1434,7 @@ class TestASignedDocumentRefusesAFill(unittest.TestCase):
     """
 
     def window(self, data):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         path = temp_path("signed.pdf")
         with open(path, "wb") as handle:
@@ -1535,8 +1535,8 @@ class TestExportLeavesNoSignatureBehind(unittest.TestCase):
     """
 
     def exported(self, data, order=None):
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import get_in_memory_pdf
+        from sheaf.core import DocumentSet
+        from sheaf.export import get_in_memory_pdf
 
         path = temp_path("signed-export.pdf")
         with open(path, "wb") as handle:
@@ -1590,7 +1590,7 @@ class TestExportLeavesNoSignatureBehind(unittest.TestCase):
         keeps one for that sample and collects one from a fixture built here.
         What this code does is empty it, so that is what is checked.
         """
-        from pdfarranger_qt.export import _blank_signature
+        from sheaf.export import _blank_signature
 
         pdf = pikepdf.open(io.BytesIO(signed()))
         widget = next(a for a in pdf.pages[0][pikepdf.Name.Annots]
@@ -1645,8 +1645,8 @@ class TestExportLeavesNoSignatureBehind(unittest.TestCase):
         path = temp_path("signed-source.pdf")
         with open(path, "wb") as handle:
             handle.write(signed())
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import get_in_memory_pdf
+        from sheaf.core import DocumentSet
+        from sheaf.export import get_in_memory_pdf
 
         docs = DocumentSet()
         self.addCleanup(docs.cleanup)
@@ -1673,7 +1673,7 @@ class TestSavingADocumentThatWasSigned(unittest.TestCase):
     """
 
     def window(self, data, name="to-save.pdf"):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.path = temp_path(name)
         with open(self.path, "wb") as handle:
@@ -1914,7 +1914,7 @@ class TestTheAppearanceIsTurnedToo(unittest.TestCase):
     by the same amount or it comes out on its side."""
 
     def rendered(self, angle, size):
-        from pdfarranger_qt.fieldlayer import AppearanceRenderer
+        from sheaf.fieldlayer import AppearanceRenderer
 
         fields = forms.FieldMap.read(turned(angle))
         self.addCleanup(fields.close)

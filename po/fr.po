@@ -22,296 +22,296 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: pdfarranger-qt tools/merge_translations.py\n"
+"X-Generator: sheaf tools/merge_translations.py\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: pdfarranger_qt/app.py pdfarranger_qt/mainwindow.py
+#: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
 msgstr "_Enregistrer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/reader.py
+#: sheaf/canvas.py sheaf/reader.py
 #, python-brace-format
 msgid "Page {}"
 msgstr "Page {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Empty note"
 msgstr "Note vide"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
-#: pdfarranger_qt/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py
+#: sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Annuler"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Remove Last Stroke"
 msgstr "Supprimer le dernier trait"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Complete"
 msgstr "Terminer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py
+#: sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Propriétés..."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Remove Last Point"
 msgstr "Supprimer le dernier point"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Open Link"
 msgstr "Ouvrir le lien"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Copy Link Address"
 msgstr "Copier l'adresse du lien"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-brace-format
 msgid "Go to {}"
 msgstr "Aller à {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Follow Link"
 msgstr "Suivre le lien"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Copy"
 msgstr "Copier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Highlight text"
 msgstr "Surligner le texte"
 
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Underline text"
 msgstr "Souligner le texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Strikethrough text"
 msgstr "Barrer le texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Add note to text"
 msgstr "Ajouter une note au texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Add a comment to replace text"
 msgstr "Ajouter un commentaire pour remplacer le texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Select All"
 msgstr "Tout sélectionner"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Open Pop-Up Note"
 msgstr "Ouvrir la note contextuelle"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Save Embedded File to Disk..."
 msgstr "Enregistrer le fichier incorporé…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Répondre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Delete Thread"
 msgstr "Supprimer le fil"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py pdfarranger_qt/reader.py
-#: pdfarranger_qt/stamppalette.py pdfarranger_qt/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
+#: sheaf/stamppalette.py sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Supprimer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Set status"
 msgstr "Définir l'état"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Copy Text"
 msgstr "Copier le texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Enable Text Selection"
 msgstr "Activer la sélection de texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Définir les propriétés actuelles par défaut"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Flip Line"
 msgstr "Inverser la ligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-format
 msgid "%d Reply"
 msgstr "%d réponse"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-format
 msgid "%d Replies"
 msgstr "%d réponses"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-format
 msgid "%d Status"
 msgstr "%d statut"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/notepanel.py
+#: sheaf/canvas.py sheaf/notepanel.py
 msgid "Status"
 msgstr "État"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Attached file"
 msgstr "Fichier joint"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Remove Vertex"
 msgstr "Supprimer le sommet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Insert Vertex"
 msgstr "Insérer un sommet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/textpalette.py pdfarranger_qt/tools.py
+#: sheaf/canvas.py sheaf/properties.py
+#: sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Barrer"
 
-#: pdfarranger_qt/core.py pdfarranger_qt/mainwindow.py
+#: sheaf/core.py sheaf/mainwindow.py
 msgid "Image files are only supported with img2pdf"
 msgstr "Les fichiers image sont seulement pris en charge avec img2pdf"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "File not found"
 msgstr "Fichier introuvable"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Invalid file format"
 msgstr "Format de fichier non valide"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Data not yet available"
 msgstr "Données pas encore disponibles"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Unsupported security scheme"
 msgstr "Schéma de sécurité non pris en charge"
 
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Unknown file format"
 msgstr "Format de fichier inconnu"
 
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Image format is not supported by img2pdf"
 msgstr "Le format d’image n’est pas pris en charge par img2pdf"
 
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "File is neither pdf nor image"
 msgstr "Le fichier n’est ni un PDF ni une image"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Cannot open document"
 msgstr "Impossible d'ouvrir le document"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Paper size"
 msgstr "Format du papier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Custom"
 msgstr "Personnalisé"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "mm"
 msgstr "mm"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Width"
 msgstr "Largeur"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Height"
 msgstr "Hauteur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Keep aspect ratio"
 msgstr "Conserver les proportions"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Portrait"
 msgstr "Portrait"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Landscape"
 msgstr "Paysage"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Orientation"
 msgstr "Orientation"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Range Select"
 msgstr "Sélectionner une plage"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Select range of pages: "
 msgstr "Sélectionner une plage de pages : "
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Use a comma to separate page numbers, a dash to select a range of pages. \n"
 "e.g. : \"1,3,5-7,9\""
@@ -320,279 +320,279 @@ msgstr ""
 "sélectionner une plage. \n"
 "ex. : \"1,3,5-7,9\""
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Insert Blank Page"
 msgstr "Insérer une page blanche"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Page size"
 msgstr "Dimensions de la page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Fit to paper"
 msgstr "Ajuster au papier"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Relative"
 msgstr "Relative"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale"
 msgstr "Mettre à l'échelle"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale & Add margins"
 msgstr "Mettre à l'échelle et ajouter des marges"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Crop & Add margins"
 msgstr "Rogner et ajouter des marges"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Fit mode"
 msgstr "Mode d'ajustement"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale factor"
 msgstr "Facteur d’échelle"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Hide Margins"
 msgstr "Cacher les marges"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Crop Margins"
 msgstr "Rogner les marges"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Left"
 msgstr "À gauche"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Right"
 msgstr "À droite"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Top"
 msgstr "En haut"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Bottom"
 msgstr "En bas"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Margins"
 msgstr "Marges"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Same for all sides"
 msgstr "Identique sur tous les côtés"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Split Pages"
 msgstr "Séparer les pages"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Vertical Splits"
 msgstr "Nombre de colonnes"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Horizontal Splits"
 msgstr "Nombre de lignes"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Pages per Sheet"
 msgstr "Pages par feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Automatic"
 msgstr "Automatique"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Automatic turns the sheet sideways when that lets the pages come out larger."
 msgstr ""
 "Le mode automatique met la feuille en paysage lorsque cela permet d'agrandir"
 " les pages."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Empty space left around each page."
 msgstr "Espace vide laissé autour de chaque page."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Layout"
 msgstr "Disposition"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Columns"
 msgstr "En colonnes"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Rows"
 msgstr "En lignes"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Sheet"
 msgstr "Feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Gap"
 msgstr "Écart"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/properties.py
+#: sheaf/dialogs.py sheaf/properties.py
 msgid "Appearance"
 msgstr "Apparence"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/notepanel.py pdfarranger_qt/reader.py
-#: pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
+#: sheaf/textpalette.py
 msgid "Bold"
 msgstr "Gras"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/notepanel.py pdfarranger_qt/reader.py
-#: pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
+#: sheaf/textpalette.py
 msgid "Italic"
 msgstr "Italique"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Font"
 msgstr "Police"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Size"
 msgstr "Taille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
-#: pdfarranger_qt/properties.py pdfarranger_qt/stamppalette.py
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
+#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Couleur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py
+#: sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Opacité"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Position"
 msgstr "Position"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Angle"
 msgstr "Angle"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Add Page Numbers"
 msgstr "Ajouter des numéros de page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid "%s is replaced by the page number, %s by the number of pages."
 msgstr "%s est remplacé par le numéro de page, %s par le nombre de pages."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Leave the first page unnumbered"
 msgstr "Laisser la première page sans numéro"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "It is still counted; a title page just does not carry a number."
 msgstr ""
 "Elle est tout de même comptée ; une page de titre ne porte simplement pas de"
 " numéro."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Format"
 msgstr "Format"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Start at"
 msgstr "Commencer à"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Numbering"
 msgstr "Numérotation"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Add Watermark"
 msgstr "Ajouter un filigrane"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "DRAFT"
 msgstr "BROUILLON"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/stamppalette.py
+#: sheaf/dialogs.py sheaf/stamppalette.py
 msgid "Text"
 msgstr "Texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Watermark"
 msgstr "Filigrane"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Compress Images"
 msgstr "Compresser les images"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid "%(count)d images, %(size)s"
 msgstr "%(count)d images, %(size)s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Screen"
 msgstr "Écran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Balanced"
 msgstr "Équilibré"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Print"
 msgstr "Impression"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Unchanged"
 msgstr "Inchangée"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid ""
 "Images painted at a higher resolution than this are shrunk to it. Leaving it"
@@ -604,7 +604,7 @@ msgstr ""
 "rapporte environ 40 % sur un scan sans rien coûter en netteté."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Images below this are left exactly as they are. Without it a logo at its "
 "natural size would be made larger and blurrier."
@@ -614,128 +614,128 @@ msgstr ""
 "plus flou."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Lower loses more detail. Below about 60 the losses start to show on text."
 msgstr ""
 "Plus bas, plus de détails sont perdus. En dessous de 60 environ, les pertes "
 "commencent à se voir sur le texte."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Convert to greyscale"
 msgstr "Convertir en niveaux de gris"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Level"
 msgstr "Niveau"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Resolution"
 msgstr "Résolution"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Only images above"
 msgstr "Seulement les images au-dessus de"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Quality"
 msgstr "Qualité"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "This cannot be undone by saving — undo it in the document."
 msgstr "Cela ne s’annule pas en ne sauvegardant pas : annulez-le dans le document."
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Merge Pages"
 msgstr "Fusionner les pages"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Overlay"
 msgstr "Sur-couche"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Underlay"
 msgstr "Sous-couche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/stamp.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/stamp.py sheaf/textpalette.py
 msgid "Centre"
 msgstr "Centre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Middle"
 msgstr "Milieu"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Horizontal"
 msgstr "Horizontal"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Vertical"
 msgstr "Vertical"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Edit properties"
 msgstr "Éditer les propriétés"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "System"
 msgstr "Système"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Light"
 msgstr "Clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Dark"
 msgstr "Sombre"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Preferences"
 msgstr "Préférences"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "System setting"
 msgstr "Configuration système"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Language"
 msgstr "Langue"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Theme"
 msgstr "Thème"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/properties.py
+#: sheaf/dialogs.py sheaf/properties.py
 msgid "General"
 msgstr "Général"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Fit to page"
 msgstr "Ajuster à la page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Actual size"
 msgstr "Taille réelle"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Auto Rotate"
 msgstr "Rotation automatique"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Pages are rasterised at this resolution before being sent to the printer. "
 "Lower it if printing is slow: the printer driver has less to process."
@@ -745,41 +745,41 @@ msgstr ""
 "traiter."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale mode"
 msgstr "Mode d'échelle"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Pixels/inch:"
 msgstr "Pixels/pouce :"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Printing"
 msgstr "Impression"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Preserve document information from the first file opened"
 msgstr "Conserver les informations du premier fichier ouvert"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "When checked: use document properties from the first file opened."
 msgstr "Coché : utiliser les propriétés du premier fichier ouvert."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "When unchecked: merge bookmarks from all documents."
 msgstr "Décoché : fusionner les signets de tous les documents."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Optimize for the web (linearize)"
 msgstr "Optimiser pour le web (linéariser)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Lay the file out so a browser can show page one before the rest has "
 "downloaded."
@@ -788,17 +788,17 @@ msgstr ""
 "avant la fin du téléchargement."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Recompress streams and pack objects"
 msgstr "Recompresser les flux et regrouper les objets"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Recompress the file's streams and pack its objects together."
 msgstr "Recompresser les flux du fichier et regrouper ses objets."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "This does not touch the images. To make a file of scans smaller, use Page ▸ "
 "Compress Images."
@@ -807,116 +807,116 @@ msgstr ""
 "Page ▸ Compresser les images."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Saving/exporting to single file"
 msgstr "Enregistrement/exportation vers un seul fichier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Greyscale"
 msgstr "Niveaux de gris"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Image Export"
 msgstr "Exportation d'images"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Keyboard shortcuts"
 msgstr "Raccourcis clavier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Viewer Preferences"
 msgstr "Préférences du lecteur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Open showing:"
 msgstr "À l'ouverture, afficher :"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Page layout:"
 msgstr "Disposition des pages :"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "On opening"
 msgstr "À l'ouverture"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Window"
 msgstr "Fenêtre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Readers are free to ignore all of this."
 msgstr "Les lecteurs sont libres d'ignorer tout ceci."
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Password"
 msgstr "Mot de passe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Confirm password"
 msgstr "Confirmer le mot de passe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Enter a password, or cancel to leave the document unencrypted."
 msgstr "Saisissez un mot de passe, ou annulez pour laisser le document non chiffré."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "The passwords do not match."
 msgstr "Les mots de passe ne correspondent pas."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Reset"
 msgstr "Réinitialiser"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Find"
 msgstr "Rechercher"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Find:"
 msgstr "Rechercher :"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Case sensitive"
 msgstr "Respecter la casse"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Whole words only"
 msgstr "Mots entiers uniquement"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Regular expression"
 msgstr "Expression régulière"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Wrap around"
 msgstr "Boucler"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Carry on from the other end of the document when the last match is passed."
 msgstr "Reprendre à l'autre extrémité du document après le dernier résultat."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Interpret the text as a regular expression, so that \"tap(s|ping)\" matches "
 "either word."
@@ -925,33 +925,33 @@ msgstr ""
 "tap(s|ping) » trouve l'un ou l'autre mot."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Page"
 msgstr "Page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Previous"
 msgstr "Précédent"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Next"
 msgstr "Suivant"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 #, python-format
 msgid "Not a valid pattern: %s"
 msgstr "Motif non valide : %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "No matches"
 msgstr "Aucun résultat"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 #, python-format
 msgid "%d match"
 msgid_plural "%d matches"
@@ -959,40 +959,40 @@ msgstr[0] "%d résultat"
 msgstr[1] "%d résultats"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 #, python-format
 msgid "%(number)d of %(total)d"
 msgstr "%(number)d sur %(total)d"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid "(first %d listed)"
 msgstr "(les %d premiers affichés)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "A regular expression states its own word boundaries, with \\b."
 msgstr "Une expression régulière indique elle-même ses limites de mots, avec \\b."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Description"
 msgstr "Description"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
-"PDF Arranger merges, splits, rearranges, rotates and crops PDF documents. "
+"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"PDF Arranger fusionne, sépare, réorganise, pivote et rogne des documents "
+"Sheaf fusionne, sépare, réorganise, pivote et rogne des documents "
 "PDF. Tout se passe en mémoire sur les pages que vous voyez ; rien n'est "
 "écrit tant que vous n'enregistrez pas."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "It is a front end for pikepdf. Page content is never rewritten — only page "
 "order, geometry and composition."
@@ -1001,12 +1001,12 @@ msgstr ""
 "— seuls l'ordre, la géométrie et la composition le sont."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Command line"
 msgstr "Ligne de commande"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Files given on the command line are opened as one document. "
 "<code>--version</code> prints the version and exits."
@@ -1015,12 +1015,12 @@ msgstr ""
 "document. <code>--version</code> affiche la version et quitte."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Reading"
 msgstr "Lecture"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The application opens in <b>read mode</b>: a continuous page view for "
 "reading the document rather than rearranging it. <b>View ▸ Arrange Mode</b> "
@@ -1031,7 +1031,7 @@ msgstr ""
 "organisation</b> (Ctrl+E) bascule vers la grille de vignettes et revient."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Reading shows the document <i>as edited</i>: rotations, crops, deletions and"
 " reordering are all applied, so what you read is what you would get if you "
@@ -1045,7 +1045,7 @@ msgstr ""
 "exception, et se modifient ici et nulle part ailleurs."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The page you are on follows you between the two modes. Switching to read "
 "mode opens at the page selected in the grid, the first of them if several "
@@ -1062,7 +1062,7 @@ msgstr ""
 "mémorisée d'une visite à l'autre."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The toolbar shows which page you are on and how many there are; type a "
 "number into it to jump there, or use <b>Ctrl+G</b>."
@@ -1071,7 +1071,7 @@ msgstr ""
 "saisissez-y un numéro pour y aller, ou utilisez <b>Ctrl+G</b>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>View ▸ Continuous Scroll</b> is on by default; turning it off shows one "
 "page at a time. <b>View ▸ Facing Pages</b> puts two pages side by side, the "
@@ -1082,12 +1082,12 @@ msgstr ""
 " pages côte à côte, comme un livre ouvert. Les deux réglages sont mémorisés."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Moving around a document"
 msgstr "Se déplacer dans un document"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "One rule for the arrow keys: <b>the modifier decides what moves</b>. Nothing"
 " scrolls the view, Option (Alt) moves the text cursor, Shift extends the "
@@ -1102,77 +1102,77 @@ msgstr ""
 " cela ne change selon qu'un curseur de texte se trouve ou non sur la page."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Keys"
 msgstr "Touches"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Continuous"
 msgstr "Continu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/viewer.py
+#: sheaf/dialogs.py sheaf/viewer.py
 msgid "One page at a time"
 msgstr "Une page à la fois"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "scroll one line"
 msgstr "défiler d'une ligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "top of the previous / next page"
 msgstr "haut de la page précédente / suivante"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "previous / next page"
 msgstr "page précédente / suivante"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "scroll one screen"
 msgstr "défiler d'un écran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "start / end of the document"
 msgstr "début / fin du document"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "move the text cursor, by character or line"
 msgstr "déplacer le curseur de texte, par caractère ou par ligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "extend the selection, by character or line"
 msgstr "étendre la sélection, par caractère ou par ligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "move the text cursor one word"
 msgstr "déplacer le curseur de texte d'un mot"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "extend the selection one word"
 msgstr "étendre la sélection d'un mot"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "cursor to the start / end of the line"
 msgstr "curseur au début / à la fin de la ligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "cursor to the start / end of the document"
 msgstr "curseur au début / à la fin du document"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Add Shift to a Command or Option combination to extend the selection instead"
 " of moving — <b>Shift+Command+→</b> selects to the end of the line. Adding "
@@ -1186,12 +1186,12 @@ msgstr ""
 "est le même partout."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Selecting and copying text"
 msgstr "Sélectionner et copier du texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag across the page to select text, across page boundaries if you keep "
 "going. <b>Double-click</b> selects a word. <b>Ctrl/Cmd+C</b> copies, "
@@ -1205,7 +1205,7 @@ msgstr ""
 "dans le menu contextuel."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Shift+click</b> extends an existing selection to where you clicked. The "
 "end you are moving grows out to a whole word, because a single click is an "
@@ -1221,7 +1221,7 @@ msgstr ""
 "voulez."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Clicking on text leaves a blinking <b>text cursor</b>. That is what "
 "Shift+arrow extends from, and what the Option and Command combinations above"
@@ -1235,12 +1235,12 @@ msgstr ""
 "jusqu'à ce que vous appuyiez sur Échap ou ouvriez un autre document."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Following links"
 msgstr "Suivre les liens"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Click a link to follow it. Links to a page in the same document jump there; "
 "links to the web open in your browser. Hovering over one shows where it "
@@ -1255,7 +1255,7 @@ msgstr ""
 "de sorte que la cible n'est pas toujours ce que les mots semblent dire."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Only ordinary web and mail links are handed to the system — http, https, "
 "mailto and ftp. A document is a file that arrived from somewhere, and "
@@ -1266,19 +1266,19 @@ msgstr ""
 " qu'il demande d'ouvrir d'autre est refusé et signalé plutôt qu'exécuté."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Right-clicking a link offers <b>Open Link</b> and <b>Copy Link Address</b>."
 msgstr ""
 "Un clic droit sur un lien propose <b>Ouvrir le lien</b> et <b>Copier "
 "l'adresse du lien</b>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Bookmarks"
 msgstr "Signets"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>View ▸ Bookmarks</b> (F4), and the button on the reading toolbar, show "
 "and hide the panel. It appears by itself for a document that has bookmarks "
@@ -1294,7 +1294,7 @@ msgstr ""
 "mémorisée."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The sidebar shows the document's bookmarks. Click one to jump to it. "
 "Everything below is on the sidebar's right-click menu, and every command can"
@@ -1305,7 +1305,7 @@ msgstr ""
 " commande peut être annulée."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Add Bookmark Here</b> makes one pointing at the page you are reading, "
 "named after whatever text you have selected — so select a heading, then add."
@@ -1318,7 +1318,7 @@ msgstr ""
 "signet ici</b> fait de même, imbriqué sous l'entrée cliquée."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Rename</b> edits the title in place. <b>Re-home to This Page</b> points "
 "an existing bookmark at the page you are on, keeping its title. "
@@ -1331,7 +1331,7 @@ msgstr ""
 " ; <b>Supprimer avec les enfants</b> retire toute la branche."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag entries within the sidebar to re-nest or reorder them. <b>Expand All "
 "Children</b> and <b>Collapse All Children</b> open or shut a whole branch at"
@@ -1342,7 +1342,7 @@ msgstr ""
 "enfants</b> ouvrent ou ferment toute une branche d'un coup."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Style</b> sets a bookmark bold or italic, or gives it a colour, as the "
 "tree shows."
@@ -1351,7 +1351,7 @@ msgstr ""
 " comme l'arborescence le montre."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "A bookmark whose page has been deleted is <b>greyed out</b> rather than "
 "removed: its title may still be worth keeping, and you can point it "
@@ -1367,7 +1367,7 @@ msgstr ""
 "titre."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Bookmark edits are part of the document and are written when you save, along"
 " with each entry's colour and style and which branches are left open. The "
@@ -1382,12 +1382,12 @@ msgstr ""
 " page disparue », il revient donc comme un titre, intact."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Organiser les pages"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag pages to reorder them. Hold <b>Ctrl</b> while dropping to copy instead "
 "of move."
@@ -1396,7 +1396,7 @@ msgstr ""
 "déposant pour copier au lieu de déplacer."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag pages onto another window of the application to copy them there, or use"
 " ordinary copy and paste."
@@ -1405,7 +1405,7 @@ msgstr ""
 "copier, ou utilisez le copier-coller habituel."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Paste As Odd/Even Pages</b> interleaves the clipboard with the document —"
 " this is how two single-sided scans of a double-sided original are "
@@ -1419,7 +1419,7 @@ msgstr ""
 "l'ordre</b>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "To move pages a long way, use <b>Move to Start</b>, <b>Move to End</b> or "
 "<b>Move to Page…</b> rather than dragging — in a long document the far end "
@@ -1434,7 +1434,7 @@ msgstr ""
 " le numéro que la page doit <i>devenir</i>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Prefer these to cut and paste for moving. A pasted page is a <i>new</i> page"
 " as far as the document is concerned, so any bookmarks pointing at the "
@@ -1447,12 +1447,12 @@ msgstr ""
 " conserve la page elle-même, et ses signets la suivent."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Stamping and tiling"
 msgstr "Marquage et mosaïque"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Page ▸ Add Page Numbers…</b> and <b>Page ▸ Add Watermark…</b> draw text "
 "onto the selected pages. Both add a <i>layer</i> rather than rewriting the "
@@ -1464,7 +1464,7 @@ msgstr ""
 "annulables et aucun ne touche le fichier ouvert."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-brace-format
 msgid ""
 "Page numbers follow the arrangement, not the source document: they are "
@@ -1478,7 +1478,7 @@ msgstr ""
 "<code>Page {n} sur {total}</code> fait ce qu'il annonce."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Arrange ▸ Pages per Sheet…</b> tiles several pages onto one, in reading "
 "order — the printer's <i>N-up</i>. The sheet turns sideways when that lets "
@@ -1491,12 +1491,12 @@ msgstr ""
 "deux pages et non pour quatre."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Saving a document"
 msgstr "Enregistrer un document"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Optimize for the web</b> in Preferences lays the saved file out so a "
 "browser can show the first page before the rest has arrived. <b>Compress</b>"
@@ -1510,7 +1510,7 @@ msgstr ""
 "bougera guère."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Remove All Metadata</b> is a switch, like Password: turn it on and"
 " the next save writes a document with no title, no author and no record of "
@@ -1524,7 +1524,7 @@ msgstr ""
 "rien à modifier."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Viewer Preferences…</b> is how the saved document asks a reader to"
 " open it — with the bookmarks showing, two pages at a time, and so on. "
@@ -1538,7 +1538,7 @@ msgstr ""
 "avait déjà les conserve."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Repair Document…</b> rebuilds a damaged PDF. It works on a file "
 "you pick rather than the one on screen, because the file worth repairing is "
@@ -1552,32 +1552,32 @@ msgstr ""
 "ce soit."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Mouse"
 msgstr "Souris"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Ctrl + scroll</b> — zoom"
 msgstr "<b>Ctrl + molette</b> — zoom"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Shift + scroll</b> — scroll sideways"
 msgstr "<b>Maj + molette</b> — défiler latéralement"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Alt + scroll</b> — scroll exactly one row"
 msgstr "<b>Alt + molette</b> — défiler d'exactement une rangée"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Double-click</b> — fit the page to the window, and back"
 msgstr "<b>Double-clic</b> — ajuster la page à la fenêtre, et revenir"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Click and drag</b> on empty space — rubber-band select; keep scrolling to"
 " extend it"
@@ -1586,12 +1586,12 @@ msgstr ""
 "continuez à défiler pour l'étendre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Moving around the grid"
 msgstr "Se déplacer dans la grille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Arrow keys</b> move between pages, <b>Page Up</b> and <b>Page Down</b> "
 "move a screenful at a time, and <b>Home</b> and <b>End</b> jump to the first"
@@ -1603,7 +1603,7 @@ msgstr ""
 "d'elles pour étendre la sélection."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Fit One Page</b> (F) scales so a whole page fits in the window and shows "
 "one page per row — use it to work on a single page at a time. <b>Fit "
@@ -1621,7 +1621,7 @@ msgstr ""
 " sur la grille active et désactive Ajuster une page."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "With pages selected, all three fit the selection rather than the whole "
 "document."
@@ -1630,12 +1630,12 @@ msgstr ""
 "le document entier."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Finding text"
 msgstr "Rechercher du texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Edit ▸ Find</b> (Ctrl+F) opens a panel that stays open while you work, so"
 " you can walk through the results without closing it. It lists every match "
@@ -1650,7 +1650,7 @@ msgstr ""
 " F3 et Maj+F3, qui continuent de fonctionner lorsque le panneau est fermé."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The counter beside the field says which match you are on and how many there "
 "are, counting individual matches rather than pages: a phrase can occur "
@@ -1661,7 +1661,7 @@ msgstr ""
 "expression peut apparaître plusieurs fois sur une même page."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Three options change what counts as a match. <b>Case sensitive</b> "
 "distinguishes \"Tap\" from \"tap\". <b>Whole words only</b> ignores a match "
@@ -1682,7 +1682,7 @@ msgstr ""
 "détermine si Suivant reprend au début du document après le dernier résultat."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "While reading, Next scrolls to the match and picks it out from the others on"
 " the page. While arranging, it selects the page the match is on and boxes "
@@ -1698,7 +1698,7 @@ msgstr ""
 "l'organisation conserve votre place."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The boxes clear as soon as you change the document, since the pages they "
 "were drawn for may have moved. The phrase and the options survive — Next "
@@ -1709,7 +1709,7 @@ msgstr ""
 "les options sont conservées — Suivant relance la recherche et poursuit."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Text is searched as the document will be <i>saved</i>, not as it sits in the"
 " original file, so a page you have cropped is searched cropped. A page that "
@@ -1722,7 +1722,7 @@ msgstr ""
 " de texte ne peut pas être recherchée du tout ; rien n'y sera jamais trouvé."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Every shortcut can be changed in <b>Edit ▸ Preferences ▸ Keyboard "
 "shortcuts</b>, where they are listed under the menu each one belongs to."
@@ -1732,12 +1732,12 @@ msgstr ""
 "appartiennent."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Passwords"
 msgstr "Mots de passe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Opening an encrypted document asks for its password, which is remembered "
 "until the document is closed."
@@ -1746,7 +1746,7 @@ msgstr ""
 "jusqu'à la fermeture du document."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Password</b> encrypts the document when it is next saved. It is a "
 "switch: turn it on and you are asked for a password, turn it off and the "
@@ -1761,7 +1761,7 @@ msgstr ""
 "cette session — et si vous l'oubliez, le fichier est irrécupérable."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Unlock</b> goes the other way: open the document with its "
 "password, choose Unlock, and the next save writes it without one. It is only"
@@ -1772,532 +1772,532 @@ msgstr ""
 "l'écrit sans. Disponible uniquement s'il y a un chiffrement à retirer."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Files"
 msgstr "Fichiers"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\pdfarranger</code>. There is no "
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
 "configuration file to edit by hand."
 msgstr ""
 "Les réglages sont enregistrés par Qt à l'emplacement propre à l'utilisateur "
 "sur cette plateforme ; sous Windows, c'est le registre sous "
-"<code>HKEY_CURRENT_USER\\Software\\pdfarranger</code>. Il n'y a aucun "
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. Il n'y a aucun "
 "fichier de configuration à modifier à la main."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Credits"
 msgstr "Crédits"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
-"PDF Arranger Qt is a PySide6 port of PDF Arranger, which is itself derived "
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
 "from PDF-Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"PDF Arranger Qt est un portage PySide6 de PDF Arranger, lui-même dérivé de "
+"Sheaf est un portage PySide6 de PDF Arranger, lui-même dérivé de "
 "PDF-Shuffler. C'est un projet distinct, sans affiliation avec l'un ni "
 "l'autre."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Original authors: Konstantinos Poulios, Jerome Robert."
 msgstr "Auteurs d'origine : Konstantinos Poulios, Jerome Robert."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Licensed under the GNU General Public License version 3 or later."
 msgstr "Sous licence GNU General Public License version 3 ou ultérieure."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Guide de l'utilisateur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/export.py
+#: sheaf/export.py
 msgid "Merged form fields share a name, so they will share a value: "
 msgstr ""
 "Des champs de formulaire fusionnés portent le même nom et partageront donc "
 "une valeur : "
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Insert pages from another PDF or an image"
 msgstr "Insérer des pages d'un autre PDF ou d'une image"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Needs pages copied from a document"
 msgstr "Nécessite des pages copiées depuis un document"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_New Window"
 msgstr "_Nouvelle fenêtre"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Open"
 msgstr "_Ouvrir"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Import"
 msgstr "_Importer"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save _As…"
 msgstr "Enregistrer _sous…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "E_xport Selection to a Single File…"
 msgstr "E_xporter la sélection vers un seul fichier…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Close"
 msgstr "_Fermer"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Quit"
 msgstr "_Quitter"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Undo"
 msgstr "Ann_uler"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Redo"
 msgstr "_Rétablir"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _All"
 msgstr "_Tout sélectionner"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Invert Selection"
 msgstr "_Inverser la sélection"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Delete"
 msgstr "_Supprimer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Duplicate"
 msgstr "Dupli_quer"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Rotate _Left"
 msgstr "Rotation vers la _gauche"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Rotate Right"
 msgstr "Rotation vers la _droite"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Zoom _In"
 msgstr "Zoom a_vant"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Zoom _Out"
 msgstr "Zoom _arrière"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Reset Zoom"
 msgstr "_Réinitialiser le zoom"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Project on GitHub"
 msgstr "Projet sur GitHub"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_About"
 msgstr "À _propos"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Cu_t"
 msgstr "C_ouper"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Copy"
 msgstr "_Copier"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste _After"
 msgstr "Co_ller après"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste _Before"
 msgstr "Coller a_vant"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As _Odd Pages"
 msgstr "Coller en pages i_mpaires"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As _Even Pages"
 msgstr "Coller en pages _paires"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Deselect All"
 msgstr "Tout _désélectionner"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _Odd Pages"
 msgstr "Pages _impaires"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _Even Pages"
 msgstr "Pages _paires"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "All From _Same File"
 msgstr "Pages du _même fichier"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Same Page _Format"
 msgstr "Pages de même _format"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to Start"
 msgstr "Déplacer au début"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to End"
 msgstr "Déplacer à la fin"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to Page…"
 msgstr "Déplacer vers la page…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Reverse Order"
 msgstr "Inverser l'ordre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Swap Odd/Even"
 msgstr "Permuter impaires/paires"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Split (unimposition)"
 msgstr "_Séparer (désimposition)"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export _All Pages to Individual Files…"
 msgstr "Exporter ch_aque page vers un fichier…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _Individual Files…"
 msgstr "Exporter chaque page sélect_ionnée vers un fichier…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Crop Margins…"
 msgstr "_Rogner les marges…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Hide Margins…"
 msgstr "_Cacher les marges…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Page Size…"
 msgstr "_Dimensions de page…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Insert Blan_k Page…"
 msgstr "Insérer une page _blanche…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Split Pages…"
 msgstr "_Séparer les pages…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Merge Pages…"
 msgstr "_Fusionner les pages…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Generate (imposition)"
 msgstr "_Générer (imposition)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Pages per S_heet…"
 msgstr "Pages par feuil_le…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Add Page N_umbers…"
 msgstr "Ajouter des _numéros de page…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Add _Watermark…"
 msgstr "Ajouter un _filigrane…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Compress _Images…"
 msgstr "Compresser les _images…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Pass_word"
 msgstr "Mot de _passe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Unlock"
 msgstr "_Déverrouiller"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Edit _Properties"
 msgstr "Édi_ter les propriétés"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Viewer Preferences…"
 msgstr "Préférences du _lecteur…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Remove All _Metadata"
 msgstr "Supprimer toutes les _métadonnées"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Repair Document…"
 msgstr "_Réparer le document…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Crop White Borders"
 msgstr "Rogner au contenu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _PNG Images…"
 msgstr "Exporter la sélection en images _PNG…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _JPG Images…"
 msgstr "Exporter la sélection en images _JPG…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (png)…"
 msgstr "Exporter la sélection en PDF _matriciel (png)…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (jpg)…"
 msgstr "Exporter la sélection en PDF matriciel (_jpg)…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Copy _Image"
 msgstr "Copier l'_image"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Explode into Images"
 msgstr "_Extraire les images"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Print…"
 msgstr "_Imprimer…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Find…"
 msgstr "Rec_hercher…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Find Next"
 msgstr "Rechercher le suivant"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Find Previous"
 msgstr "Rechercher le précédent"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Find All"
 msgstr "Rechercher tout"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Markup _Tools"
 msgstr "_Outils d’annotation"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _Range"
 msgstr "Sélectionner une pla_ge"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As O_verlay…"
 msgstr "Coller en s_ur-couche…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As _Underlay…"
 msgstr "Coller en s_ous-couche…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fit _One Page"
 msgstr "Ajuster _une page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fit _Multiple Pages"
 msgstr "Ajuster _plusieurs pages"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fit Width"
 msgstr "Ajuster la largeur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Arrange Mode"
 msgstr "Mode organisation"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Facing Pages"
 msgstr "Pages en vis-à-vis"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Show or hide the bookmarks panel"
 msgstr "Afficher ou masquer le panneau des signets"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Continuous Scroll"
 msgstr "Défilement continu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Next Page"
 msgstr "Page suivante"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Previous Page"
 msgstr "Page précédente"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "First Page"
 msgstr "Première page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Last Page"
 msgstr "Dernière page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Go to Page…"
 msgstr "Aller à la page…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fullscreen"
 msgstr "Plein écran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Add Mark"
 msgstr "Ajouter une marque"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%s Colour"
 msgstr "Couleur : %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Change Mark"
 msgstr "Modifier la marque"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Resize Mark"
 msgstr "Redimensionner la marque"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Reshape Mark"
 msgstr "Remodeler la marque"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Edit Text"
 msgstr "Modifier le texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "by %(author)s, %(when)s"
 msgstr "par %(author)s, %(when)s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Image"
 msgstr "Image"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/stamppalette.py
+#: sheaf/mainwindow.py sheaf/stamppalette.py
 msgid "Images"
 msgstr "Images"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "That file could not be read as a picture."
 msgstr "Ce fichier n'a pas pu être lu comme une image."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/stamppalette.py
+#: sheaf/mainwindow.py sheaf/stamppalette.py
 msgid "Import from PDF"
 msgstr "Importer depuis un PDF"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "PDF files"
 msgstr "Fichiers PDF"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "That file could not be read as a PDF."
 msgstr "Ce fichier n'a pas pu être lu comme un PDF."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "Delete the stamp “%s”? It cannot be had back."
 msgstr "Supprimer le tampon « %s » ? Il ne pourra pas être récupéré."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/stamppalette.py
+#: sheaf/mainwindow.py sheaf/stamppalette.py
 msgid "Delete Category"
 msgstr "Supprimer la catégorie"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid ""
 "Delete the category “%(name)s” and its %(count)d stamp? It cannot be had "
@@ -2313,12 +2313,12 @@ msgstr[1] ""
 "pourront pas être récupérés."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Attach File"
 msgstr "Joindre un fichier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid ""
 "This file is %s. The PDF will grow by that much and may be too large to send"
@@ -2328,239 +2328,239 @@ msgstr ""
 "volumineux pour être envoyé par courriel."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Attach"
 msgstr "Joindre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save Embedded File to Disk"
 msgstr "Enregistrer le fichier incorporé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The attached file could not be read."
 msgstr "Le fichier joint n'a pas pu être lu."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move Mark"
 msgstr "Déplacer la marque"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Set Status"
 msgstr "Définir l'état"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-brace-format
 msgid "{state} set by {author}"
 msgstr "{state} par {author}"
 
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/properties.py
+#: sheaf/mainwindow.py sheaf/properties.py
 msgid "Mark Properties"
 msgstr "Propriétés de la marque"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Straight"
 msgstr "Droit"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Squiggly"
 msgstr "Ondulé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Check"
 msgstr "Coche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Checkmark"
 msgstr "Coche pleine"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Circle"
 msgstr "Cercle"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py
+#: sheaf/tools.py
 msgid "Comment"
 msgstr "Commentaire"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/markup.py
+#: sheaf/mainwindow.py sheaf/markup.py
 msgid "Cross"
 msgstr "Croix"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Cross Hairs"
 msgstr "Réticule"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Help"
 msgstr "Aide"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/properties.py
+#: sheaf/mainwindow.py sheaf/properties.py
 msgid "Insert Text"
 msgstr "Insérer du texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Key"
 msgstr "Clé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "New Paragraph"
 msgstr "Nouveau paragraphe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Text Note"
 msgstr "Note de texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paragraph"
 msgstr "Paragraphe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Right Arrow"
 msgstr "Flèche droite"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Right Pointer"
 msgstr "Pointeur droit"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Star"
 msgstr "Étoile"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Up Arrow"
 msgstr "Flèche haut"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Up-Left Arrow"
 msgstr "Flèche haut-gauche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Edit Note"
 msgstr "Modifier la note"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Delete Mark"
 msgstr "Supprimer la marque"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This mark has replies."
 msgstr "Cette marque comporte des réponses."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Deleting this mark will also delete any replies to it."
 msgstr ""
 "La suppression de cette marque supprimera également les réponses qui s'y "
 "rapportent."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_File"
 msgstr "_Fichier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Open Recent"
 msgstr "Documents récents"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "E_xport"
 msgstr "E_xporter"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Edit"
 msgstr "É_dition"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Past_e Special"
 msgstr "Coll_age spécial"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Page"
 msgstr "_Page"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Extract"
 msgstr "_Extraire"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Arrange"
 msgstr "Organiser"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Select"
 msgstr "_Sélectionner"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Booklet"
 msgstr "_Livret"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_View"
 msgstr "_Vue"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Help"
 msgstr "Aid_e"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Read"
 msgstr "Lecture"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "_Undo %s"
 msgstr "Ann_uler : %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "_Redo %s"
 msgstr "_Rétablir : %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Signed — read only"
 msgstr "Signé — lecture seule"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Text is marked one page at a time."
 msgstr "Le texte est annoté une page à la fois."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d page selected"
 msgid_plural "%d pages selected"
@@ -2568,77 +2568,77 @@ msgstr[0] "%d page sélectionnée"
 msgstr[1] "%d pages sélectionnées"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Untitled"
 msgstr "Sans titre"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Password required"
 msgstr "Mot de passe requis"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-brace-format
 msgid "The document “{}” is locked and requires a password before it can be opened."
 msgstr ""
 "Le document « {} » est verrouillé et nécessite un mot de passe avant son "
 "ouverture."
 
-#: pdfarranger_qt/mainwindow.py
-msgid "The password will be remembered until you close PDF Arranger."
-msgstr "Le mot de passe sera mémorisé jusqu’à la fermeture de PDF Arranger."
+#: sheaf/mainwindow.py
+msgid "The password will be remembered until you close Sheaf."
+msgstr "Le mot de passe sera mémorisé jusqu’à la fermeture de Sheaf."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "Opening %s…"
 msgstr "Ouverture de %s…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Importing…"
 msgstr "Importation…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Import"
 msgstr "Importer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "No recent files"
 msgstr "Aucun document récent"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Clear Menu"
 msgstr "Vider le menu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This file is no longer there:"
 msgstr "Ce fichier n'est plus là :"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document cannot be read."
 msgstr "Ce document ne peut pas être lu."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Go to Page"
 msgstr "Aller à la page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Page number:"
 msgstr "Numéro de page :"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Aucun document"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d page"
 msgid_plural "%d pages"
@@ -2646,37 +2646,37 @@ msgstr[0] "%d page"
 msgstr[1] "%d pages"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-brace-format
 msgid "of {}"
 msgstr "sur {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The document will not be encrypted."
 msgstr "Le document ne sera pas chiffré."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The document will be encrypted when it is saved."
 msgstr "Le document sera chiffré lors de l'enregistrement."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The password will be removed when the document is saved."
 msgstr "Le mot de passe sera supprimé à l'enregistrement."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Could not open a new window."
 msgstr "Impossible d'ouvrir une nouvelle fenêtre."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Open"
 msgstr "Ouvrir"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid ""
 "%s is signed. A signed document is read only and cannot be combined with "
@@ -2686,14 +2686,14 @@ msgstr ""
 "combiné avec un autre ; ouvrez-le seul."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document is signed, so it is read only and nothing can be added to it."
 msgstr ""
 "Ce document est signé, il est donc en lecture seule et rien ne peut y être "
 "ajouté."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid ""
 "This document is signed. Saving over it would leave a broken signature in "
 "its place, so save it under another name."
@@ -2701,31 +2701,31 @@ msgstr ""
 "Ce document est signé. L'écraser laisserait à sa place une signature "
 "invalide ; enregistrez-le donc sous un autre nom."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save As…"
 msgstr "Enregistrer sous…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export…"
 msgstr "Exporter…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "There is nothing to save."
 msgstr "Il n'y a rien à enregistrer."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Could not save:"
 msgstr "Impossible d'enregistrer :"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Saved"
 msgstr "Enregistré"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid ""
 "The signature has not been carried over. Only the original file is signed; "
 "this is a new document."
@@ -2734,95 +2734,95 @@ msgstr ""
 "ceci est un nouveau document."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document has unsaved changes."
 msgstr "Ce document contient des modifications non enregistrées."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save before continuing?"
 msgstr "Enregistrer avant de continuer ?"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Cut"
 msgstr "Couper"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste"
 msgstr "Coller"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to Page"
 msgstr "Déplacer vers la page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move"
 msgstr "Déplacer"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page selection is not contiguous. Cannot unimpose."
 msgstr "La sélection de pages n'est pas contigue. Impossible de désimposer."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "All pages must have the same size."
 msgstr "Toutes les pages doivent avoir la même taille."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Split Booklet"
 msgstr "Séparer le livret"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Overwrite existing files?"
 msgstr "Écraser les fichiers existants ?"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Blank page"
 msgstr "Page vierge"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Copy the pages you want to merge in first."
 msgstr "Copiez d'abord les pages que vous souhaitez fusionner."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Generate Booklet"
 msgstr "Générer un livret"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page selection is not contiguous."
 msgstr "La sélection de pages n'est pas contiguë."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The selected pages contain no images to compress."
 msgstr "Les pages sélectionnées ne contiennent aucune image à compresser."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Compressing…"
 msgstr "Compression…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Measuring the images…"
 msgstr "Mesure des images…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Writing the compressed document…"
 msgstr "Écriture du document compressé…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d image re-encoded"
 msgid_plural "%d images re-encoded"
@@ -2830,18 +2830,18 @@ msgstr[0] "%d image réencodée"
 msgstr[1] "%d images réencodées"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%(before)s → %(after)s (%(percent)d%% smaller)"
 msgstr "%(before)s → %(after)s (%(percent)d%% de moins)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Nothing was worth re-encoding."
 msgstr "Rien ne méritait d’être réencodé."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d image was left as it was"
 msgid_plural "%d images were left as they were"
@@ -2849,57 +2849,57 @@ msgstr[0] "%d image laissée telle quelle"
 msgstr[1] "%d images laissées telles quelles"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "images"
 msgstr "images"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "drawings and text"
 msgstr "dessins et texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "fonts"
 msgstr "polices"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "everything else"
 msgstr "tout le reste"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Where the bytes are now:"
 msgstr "Où sont les octets à présent :"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "All metadata will be removed when the document is saved."
 msgstr "Toutes les métadonnées seront supprimées lors de l'enregistrement."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Metadata will be kept."
 msgstr "Les métadonnées seront conservées."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Repair Document…"
 msgstr "Réparer le document…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Write a rebuilt copy?"
 msgstr "Écrire une copie reconstruite ?"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save Repaired Document"
 msgstr "Enregistrer le document réparé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d image written"
 msgid_plural "%d images written"
@@ -2907,45 +2907,45 @@ msgstr[0] "%d image écrite"
 msgstr[1] "%d images écrites"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page has no text."
 msgstr "La page ne contient pas de texte."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Copied"
 msgstr "Copié"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page has no image."
 msgstr "La page ne contient pas d'image."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page has several images. Use \"Explode into Images\" first.\""
 msgstr "La page contient plusieurs images. Utilisez d'abord \"Extraire les images\"."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Explode into Images"
 msgstr "Éclater en images"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Printing…"
 msgstr "Impression…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Finishing…"
 msgstr "Finalisation…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The printer driver is processing the job."
 msgstr "Le pilote d'impression traite la tâche."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d page printed"
 msgid_plural "%d pages printed"
@@ -2953,969 +2953,969 @@ msgstr[0] "%d page imprimée"
 msgstr[1] "%d pages imprimées"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document is signed. Filling a field would break the signature."
 msgstr "Ce document est signé. Remplir un champ invaliderait la signature."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fill Field"
 msgstr "Remplir le champ"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%(matches)s on %(pages)s"
 msgstr "%(matches)s sur %(pages)s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Last match"
 msgstr "Dernier résultat"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "First match"
 msgstr "Premier résultat"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Duplicate"
 msgstr "Dupliquer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Rotate"
 msgstr "Pivoter"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Graph"
 msgstr "Graphique"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Paperclip"
 msgstr "Trombone"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Attachment"
 msgstr "Pièce jointe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Tag"
 msgstr "Étiquette"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Approved"
 msgstr "Approuvé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Not Approved"
 msgstr "Non approuvé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Draft"
 msgstr "Brouillon"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Final"
 msgstr "Final"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Experimental"
 msgstr "Expérimental"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Confidential"
 msgstr "Confidentiel"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Top Secret"
 msgstr "Top secret"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "For Comment"
 msgstr "Pour commentaires"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "For Public Release"
 msgstr "Pour diffusion publique"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Not For Public Release"
 msgstr "Non destiné au public"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "As Is"
 msgstr "En l'état"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Expired"
 msgstr "Expiré"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Departmental"
 msgstr "Interne au service"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Sold"
 msgstr "Vendu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Sign Here"
 msgstr "Signer ici"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Initial Here"
 msgstr "Parapher ici"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Witness"
 msgstr "Témoin"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Check Mark"
 msgstr "Coche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py pdfarranger_qt/properties.py
+#: sheaf/markup.py sheaf/properties.py
 msgid "None"
 msgstr "Aucun"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Accepted"
 msgstr "Accepté"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Cancelled"
 msgstr "Annulé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Completed"
 msgstr "Terminé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Rejected"
 msgstr "Rejeté"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Blue"
 msgstr "Bleu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Green"
 msgstr "Vert"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Yellow"
 msgstr "Jaune"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Orange"
 msgstr "Orange"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Red"
 msgstr "Rouge"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Fuchsia"
 msgstr "Fuchsia"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Purple"
 msgstr "Violet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Blue"
 msgstr "Bleu clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Green"
 msgstr "Vert clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Yellow"
 msgstr "Jaune clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Orange"
 msgstr "Orange clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Red"
 msgstr "Rouge clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Fuchsia"
 msgstr "Fuchsia clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Purple"
 msgstr "Violet clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "White"
 msgstr "Blanc"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Pale Grey"
 msgstr "Gris pâle"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Grey"
 msgstr "Gris clair"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Medium Grey"
 msgstr "Gris moyen"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Dark Grey"
 msgstr "Gris foncé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Darker Grey"
 msgstr "Gris plus foncé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Black"
 msgstr "Noir"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Title"
 msgstr "Titre"
 
-#: pdfarranger_qt/metadata.py pdfarranger_qt/properties.py
+#: sheaf/metadata.py sheaf/properties.py
 msgid "Subject"
 msgstr "Sujet"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Keywords"
 msgstr "Mots-clés"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Producer"
 msgstr "Producteur"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Creator"
 msgstr "Auteur"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Creator tool"
 msgstr "Outil"
 
-#: pdfarranger_qt/metadata.py pdfarranger_qt/properties.py
+#: sheaf/metadata.py sheaf/properties.py
 msgid "Created"
 msgstr "Créé le"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Modified"
 msgstr "Modifié le"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/textpalette.py pdfarranger_qt/tools.py
+#: sheaf/notepanel.py sheaf/properties.py
+#: sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Souligner"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/textpalette.py
+#: sheaf/notepanel.py sheaf/textpalette.py
 msgid "Superscript"
 msgstr "Exposant"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/textpalette.py
+#: sheaf/notepanel.py sheaf/textpalette.py
 msgid "Subscript"
 msgstr "Indice"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/toolstrip.py
+#: sheaf/notepanel.py sheaf/toolstrip.py
 msgid "Text Style"
 msgstr "Style de texte"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/textpalette.py
+#: sheaf/notepanel.py sheaf/textpalette.py
 msgid "Text Colour"
 msgstr "Couleur du texte"
 
-#: pdfarranger_qt/notepanel.py
+#: sheaf/notepanel.py
 msgid "Clear Formatting"
 msgstr "Effacer la mise en forme"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/notepanel.py
+#: sheaf/notepanel.py
 msgid "Add a reply"
 msgstr "Ajouter une réponse"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/notepanel.py
+#: sheaf/notepanel.py
 msgid "Post"
 msgstr "Publier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "2 pages per sheet"
 msgstr "2 pages par feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "4 pages per sheet"
 msgstr "4 pages par feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "6 pages per sheet"
 msgstr "6 pages par feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "8 pages per sheet"
 msgstr "8 pages par feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "9 pages per sheet"
 msgstr "9 pages par feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "16 pages per sheet"
 msgstr "16 pages par feuille"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Highlight"
 msgstr "Surligner"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Scalable Comment"
 msgstr "Commentaire redimensionnable"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Replace Selected Text"
 msgstr "Remplacer le texte sélectionné"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Text Box"
 msgstr "Zone de texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Rectangle/Square"
 msgstr "Rectangle/Carré"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Oval/Circle"
 msgstr "Ovale/Cercle"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Line"
 msgstr "Ligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Polygon"
 msgstr "Polygone"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Polyline"
 msgstr "Polyligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Pencil"
 msgstr "Crayon"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Callout"
 msgstr "Légende"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Stamp"
 msgstr "Tampon"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "File Attachment"
 msgstr "Fichier joint"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Review History"
 msgstr "Historique de révision"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Locked"
 msgstr "Verrouillé"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Make Properties Default"
 msgstr "Définir les propriétés par défaut"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Icon"
 msgstr "Icône"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/reader.py
+#: sheaf/properties.py sheaf/reader.py
 msgid "Style"
 msgstr "Style"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "No Border"
 msgstr "Aucune bordure"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Border Colour"
 msgstr "Couleur de bordure"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Thickness"
 msgstr "Épaisseur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Fill Colour"
 msgstr "Couleur de remplissage"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Open Arrow"
 msgstr "Flèche ouverte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Closed Arrow"
 msgstr "Flèche fermée"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Open Arrow (Reverse)"
 msgstr "Flèche ouverte (inversée)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Closed Arrow (Reverse)"
 msgstr "Flèche fermée (inversée)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Butt"
 msgstr "Butée"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Diamond"
 msgstr "Losange"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Round"
 msgstr "Rond"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Square"
 msgstr "Carré"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Slash"
 msgstr "Barre oblique"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Start"
 msgstr "Début"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "End"
 msgstr "Fin"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Line Ending"
 msgstr "Extrémité de ligne"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Line Colour"
 msgstr "Couleur du trait"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/toolstrip.py
+#: sheaf/properties.py sheaf/toolstrip.py
 msgid "Hairline"
 msgstr "Filet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 #, python-format
 msgid "%s Properties"
 msgstr "Propriétés de %s"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Author"
 msgstr "Auteur"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Date modified"
 msgstr "Date de modification"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "The Review History lists any change of status for this comment."
 msgstr "L'historique de révision répertorie tout changement d'état de ce commentaire."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Bookmark Colour"
 msgstr "Couleur du signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Bookmark Here"
 msgstr "Ajouter un signet ici"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Child Bookmark Here"
 msgstr "Ajouter un sous-signet ici"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Re-home to This Page"
 msgstr "Rattacher à cette page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Rename"
 msgstr "Renommer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Colour…"
 msgstr "Couleur…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Default Colour"
 msgstr "Couleur par défaut"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Expand All Children"
 msgstr "Déplier tous les enfants"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Collapse All Children"
 msgstr "Replier tous les enfants"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete with Children"
 msgstr "Supprimer avec les enfants"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete Dangling Bookmarks"
 msgstr "Supprimer les signets orphelins"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Nothing to read."
 msgstr "Rien à lire."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 #, python-brace-format
 msgid "Page {} of {}"
 msgstr "Page {} sur {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Move Bookmark"
 msgstr "Déplacer le signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "This bookmark's page is no longer in the document"
 msgstr "La page de ce signet n'est plus dans le document"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "This bookmark does not point at a page"
 msgstr "Ce signet ne pointe vers aucune page"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Rename Bookmark"
 msgstr "Renommer le signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Child Bookmark"
 msgstr "Ajouter un sous-signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Bookmark"
 msgstr "Ajouter un signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Bookmark Style"
 msgstr "Style du signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Re-home Bookmark"
 msgstr "Rattacher le signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete Bookmark"
 msgstr "Supprimer le signet"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete Bookmark and Children"
 msgstr "Supprimer le signet et ses enfants"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "This file cannot be read, even with recovery."
 msgstr "Ce fichier ne peut pas être lu, même avec récupération."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "No damage found; the file reads cleanly."
 msgstr "Aucun dommage trouvé ; le fichier se lit correctement."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "Damaged, and recoverable."
 msgstr "Endommagé, mais récupérable."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "The file cannot be read."
 msgstr "Le fichier ne peut pas être lu."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Top left"
 msgstr "En haut à gauche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Top centre"
 msgstr "En haut au centre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Top right"
 msgstr "En haut à droite"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Bottom left"
 msgstr "En bas à gauche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Bottom centre"
 msgstr "En bas au centre"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Bottom right"
 msgstr "En bas à droite"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Predefined"
 msgstr "Prédéfinis"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Resize"
 msgstr "Redimensionner"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Add Stamp"
 msgstr "Ajouter un tampon"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Text..."
 msgstr "Texte…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Image..."
 msgstr "Image…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Import from PDF..."
 msgstr "Importer depuis un PDF…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Stamp with date and time"
 msgstr "Tamponner avec la date et l'heure"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "New Text Stamp"
 msgstr "Nouveau tampon texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/textpalette.py
+#: sheaf/textpalette.py
 msgid "Justify"
 msgstr "Justifier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/textpalette.py
+#: sheaf/textpalette.py
 #, python-format
 msgid "%s (missing)"
 msgstr "%s (manquante)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Pointer"
 msgstr "Pointeur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Text markup"
 msgstr "Annotation de texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Drawing"
 msgstr "Dessin"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Select"
 msgstr "Sélectionner"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Pan"
 msgstr "Déplacer"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py pdfarranger_qt/toolstrip.py
+#: sheaf/tools.py sheaf/toolstrip.py
 msgid "Add a comment"
 msgstr "Ajouter un commentaire"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Add a scalable comment"
 msgstr "Ajouter un commentaire redimensionnable"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Replace selected text"
 msgstr "Remplacer le texte sélectionné"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Insert text"
 msgstr "Insérer du texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Add text comment"
 msgstr "Ajouter une zone de texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Attach file"
 msgstr "Joindre un fichier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Draw"
 msgstr "Dessiner"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Arrow"
 msgstr "Flèche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Text callout"
 msgstr "Légende de texte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Cloud"
 msgstr "Nuage"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Connected lines"
 msgstr "Lignes connectées"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Stamps palette"
 msgstr "Palette de tampons"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "Line Thickness"
 msgstr "Épaisseur du trait"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "No Colour"
 msgstr "Aucune couleur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "Swatches"
 msgstr "Nuancier"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "More Colours"
 msgstr "Plus de couleurs"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "Done"
 msgstr "Terminé"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 #, python-format
 msgid "The colour in use, %s, is not one of these swatches."
 msgstr "La couleur utilisée, %s, ne fait pas partie de ce nuancier."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Viewer default"
 msgstr "Réglage du lecteur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "No side panel"
 msgstr "Aucun panneau latéral"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Bookmarks panel"
 msgstr "Panneau des signets"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Page thumbnails"
 msgstr "Vignettes des pages"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Continuous scroll"
 msgstr "Défilement continu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Two pages, odd on the left"
 msgstr "Deux pages, impaires à gauche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Two pages, odd on the right"
 msgstr "Deux pages, impaires à droite"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Facing pages, odd on the left"
 msgstr "Pages en vis-à-vis, impaires à gauche"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Facing pages, odd on the right"
 msgstr "Pages en vis-à-vis, impaires à droite"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Hide the viewer's toolbar"
 msgstr "Masquer la barre d'outils du lecteur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Hide the viewer's menu bar"
 msgstr "Masquer la barre de menus du lecteur"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Centre the window on screen"
 msgstr "Centrer la fenêtre à l'écran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Show the title rather than the filename"
 msgstr "Afficher le titre plutôt que le nom du fichier"
 

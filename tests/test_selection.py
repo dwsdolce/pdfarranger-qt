@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -31,7 +31,7 @@ import unittest
 
 from support import FIXTURES, settle
 
-from pdfarranger_qt import markup
+from sheaf import markup
 
 PDF = os.path.join(FIXTURES, "markup.pdf")
 
@@ -54,7 +54,7 @@ class SelectionCase(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -196,7 +196,7 @@ class TestWhatAClickDoes(SelectionCase):
     def test_a_text_tool_picks_a_mark_up_rather_than_starting_another(self):
         """Pressing on a highlight with the highlighter armed means *that
         highlight*, not the beginning of a second one over the top of it."""
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         _mark, where = self.a_mark()
         self.canvas.set_tool(PageCanvas.HIGHLIGHT)
@@ -215,8 +215,8 @@ class TestWhatAClickDoes(SelectionCase):
         family has no requirements written yet. Asserting either way here
         would settle a question nobody has asked.
         """
-        from pdfarranger_qt import markup
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf import markup
+        from sheaf.canvas import PageCanvas
 
         for mark, _mine in self.canvas.marks_on(0):
             if getattr(mark, "subtype", None) == markup.TEXT:
@@ -294,7 +294,7 @@ class TestAMarkIsHitByItsInk(SelectionCase):
             0, QPointF((box[0] + box[2]) / 2, height - y)))
 
     def test_a_stroke_is_taken_on_its_line_and_not_beside_it(self):
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         for subtype in ("/Underline", "/StrikeOut"):
             with self.subTest(subtype=subtype):
@@ -331,7 +331,7 @@ class TestAMarkIsHitByItsInk(SelectionCase):
         from PySide6.QtCore import Qt
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         for subtype, wanted in (("/Highlight", Qt.ArrowCursor),
                                 ("/StrikeOut", Qt.IBeamCursor),
@@ -349,7 +349,7 @@ class TestAMarkIsHitByItsInk(SelectionCase):
         """So a mark does not get harder to grab the further out you zoom.
         In points the slack would shrink with the zoom, which is backwards.
         """
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         mark, box = self.a_mark_of("/StrikeOut")
         ink = markup.ink_box("/StrikeOut", box)
@@ -447,7 +447,7 @@ class TestTheOutlineUnderThePointer(SelectionCase):
     def test_the_pointer_notices_a_mark_under_every_tool(self):
         from PySide6.QtGui import QMouseEvent
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         _mark, where = self.a_mark()
         for tool in (PageCanvas.SELECT, PageCanvas.HIGHLIGHT,
@@ -481,7 +481,7 @@ class TestTheOutlineUnderThePointer(SelectionCase):
         from PySide6.QtCore import Qt
         from PySide6.QtGui import QImage, QMouseEvent, QPainter
 
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         # **A mark with nothing written about it.** Hovering one that has a
         # note draws the panel that says what it says, and selecting one
@@ -1271,7 +1271,7 @@ class TestTheMenuOnAMark(SelectionCase):
         self.assertLessEqual(len(lines), quads)
 
     def test_a_mark_over_no_text_offers_no_copy(self):
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         drawn = markup.Annotation(markup.TEXT, 0, (10.0, 10.0, 30.0, 30.0))
         menu = self.canvas.mark_menu(0, drawn)
@@ -1312,7 +1312,7 @@ class TestTheMenuOnAMark(SelectionCase):
                              "it outlasted the selection it allowed")
 
     def test_making_it_the_default_arms_what_the_next_mark_gets(self):
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         mark = self.a_mark_on(0)
         self.win.armed_colour = None
@@ -1578,7 +1578,7 @@ class TestTheNoteOnAMark(SelectionCase):
         from PySide6.QtCore import QPointF
         from PySide6.QtGui import QImage
 
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         mark = self.a_noted_mark()
         # The item the panel speaks for, which is the latest reply on a
@@ -1697,7 +1697,7 @@ class TestSettingTheStatus(SelectionCase):
                     if a.text() == "Set status")
 
     def test_it_offers_the_five_readers_offers(self):
-        from pdfarranger_qt import markup
+        from sheaf import markup
 
         entries = [a.text() for a in self.submenu(self.a_mark()).actions()]
         self.assertEqual(entries, list(markup.STATUSES))
@@ -1970,7 +1970,7 @@ class TestALockedMarkInTheWindow(SelectionCase):
         self.assertTrue(entry[0].isEnabled())
 
     def test_the_form_writes_the_three_keys_and_the_flag(self):
-        from pdfarranger_qt.properties import MarkProperties
+        from sheaf.properties import MarkProperties
 
         mark = self.a_locked_mark()
         original = MarkProperties.exec

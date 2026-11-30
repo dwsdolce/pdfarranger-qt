@@ -10,9 +10,9 @@ this file — see [README.md](README.md) for what is where.
 > and is not added to; work since then is tracked as an Issue with a document of
 > its own.
 
-- **Run:** `python -m pdfarranger_qt [files...]`
+- **Run:** `python -m sheaf [files...]`
 - **Test:** `pytest tests`
-- **Code:** `pdfarranger_qt/` — the whole application. The GTK `pdfarranger/`
+- **Code:** `sheaf/` — the whole application. The GTK `pdfarranger/`
   package was removed in phase 5; `git log` has it if it is ever needed again.
 - **Translations:** `python tools/build_mo.py` before running, to compile `po/`
 
@@ -291,7 +291,7 @@ that does exist.
 - [x] **Translations wired up.** `tools/build_mo.py` compiles all 33 catalogues
       (6,583 messages) with Babel — no `msgfmt` binary needed, which matters on
       Windows. `app.py` calls `i18n.setup()` *before* building any widget
-- [x] PyInstaller spec at `packaging/pdfarranger-qt.spec`, bundling the compiled
+- [x] PyInstaller spec at `packaging/sheaf.spec`, bundling the compiled
       catalogues into `share/locale`
 - [x] **Installers for all three platforms** (D6, deferred until GTK was gone):
       `packaging/build_win` + `.bat` (Inno Setup), `build_mac` (dmg/pkg),
@@ -301,7 +301,7 @@ that does exist.
       `doc/`, `.prospector.yaml`, and the GTK-only CI workflows
 
 **Salvaged rather than deleted:** `tests/test_exporter_outlines.py` — 1,063 lines
-covering outline rebuilding, repointed at `pdfarranger_qt.exporter_outlines`,
+covering outline rebuilding, repointed at `sheaf.exporter_outlines`,
 which `diff` confirms is byte-for-byte upstream's. `tests/test_core.py` was
 retired because its `Page` tests target the `zoom` argument this port removed,
 but its doctests now run from `tests/test_core.py`.
@@ -327,7 +327,7 @@ a different central widget. Arrange stays the default.
 
 **Build**
 
-- [x] `pdfarranger_qt/reader.py` — `ReaderView`: a `QPdfView` beside a
+- [x] `sheaf/reader.py` — `ReaderView`: a `QPdfView` beside a
       `QTreeView` on `QPdfBookmarkModel`, in a `QSplitter`, with Qt's own
       `QPdfPageSelector` on the toolbar. That widget rather than a spin box
       because it understands page *labels*: a book numbered i, ii, iii, 1, 2
@@ -464,9 +464,9 @@ David's own decision, not blocked.
 They stay **open** rather than closed, as issues, because a decision not to do
 something can change and closing it is how the item would be lost:
 
-- [Issue #10](https://github.com/dwsdolce/pdfarranger-qt/issues/10) — split view with full-page preview
-- [Issue #11](https://github.com/dwsdolce/pdfarranger-qt/issues/11) — dual-pane merging
-- [Issue #12](https://github.com/dwsdolce/pdfarranger-qt/issues/12) — visible undo history
+- [Issue #10](https://github.com/dwsdolce/sheaf/issues/10) — split view with full-page preview
+- [Issue #11](https://github.com/dwsdolce/sheaf/issues/11) — dual-pane merging
+- [Issue #12](https://github.com/dwsdolce/sheaf/issues/12) — visible undo history
 - [x] **Own the reader's view, on the engine we already have.** Cost about
       what was predicted --
       comparable in size to phase 6. Every reader limitation met until then

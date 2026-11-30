@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -21,8 +21,8 @@ import os
 import pikepdf
 from support import QtDocumentTestCase
 
-from pdfarranger_qt.core import Dims, Page
-from pdfarranger_qt.export import export
+from sheaf.core import Dims, Page
+from sheaf.export import export
 
 
 class TestLayers(QtDocumentTestCase):
@@ -34,13 +34,13 @@ class TestLayers(QtDocumentTestCase):
         return os.path.join(tempfile.mkdtemp(), name)
 
     def entry(self, page):
-        from pdfarranger_qt.layers import entry_from_page
+        from sheaf.layers import entry_from_page
 
         return entry_from_page(page)
 
     def test_pasting_a_page_adds_one_layer(self):
-        from pdfarranger_qt.core import OVERLAY
-        from pdfarranger_qt.layers import layer_stacks_from_entries, paste_as_layer
+        from sheaf.core import OVERLAY
+        from sheaf.layers import layer_stacks_from_entries, paste_as_layer
 
         dest, src = self.model.pages[0], self.model.pages[1]
         stacks = layer_stacks_from_entries([self.entry(src)], OVERLAY, self.docs)
@@ -49,8 +49,8 @@ class TestLayers(QtDocumentTestCase):
         self.assertEqual(dest.layerpages[0].laypos, OVERLAY)
 
     def test_same_size_paste_covers_the_page(self):
-        from pdfarranger_qt.core import OVERLAY
-        from pdfarranger_qt.layers import layer_stacks_from_entries, paste_as_layer
+        from sheaf.core import OVERLAY
+        from sheaf.layers import layer_stacks_from_entries, paste_as_layer
 
         dest, src = self.model.pages[0], self.model.pages[1]
         stacks = layer_stacks_from_entries([self.entry(src)], OVERLAY, self.docs)
@@ -61,8 +61,8 @@ class TestLayers(QtDocumentTestCase):
                                    msg=f"equal sizes should sit flush: {offset}")
 
     def test_offset_places_the_layer_left_or_right(self):
-        from pdfarranger_qt.core import OVERLAY
-        from pdfarranger_qt.layers import layer_stacks_from_entries, paste_as_layer
+        from sheaf.core import OVERLAY
+        from sheaf.layers import layer_stacks_from_entries, paste_as_layer
 
         src = self.model.pages[0]
         wide = Dims(src.size_in_points().width * 2, src.size_in_points().height)
@@ -81,8 +81,8 @@ class TestLayers(QtDocumentTestCase):
 
     def test_nested_layers_are_carried_across(self):
         """A page that already has a layer keeps it when pasted onto another."""
-        from pdfarranger_qt.core import OVERLAY
-        from pdfarranger_qt.layers import layer_stacks_from_entries, paste_as_layer
+        from sheaf.core import OVERLAY
+        from sheaf.layers import layer_stacks_from_entries, paste_as_layer
 
         a, b, = self.model.pages[0], self.model.pages[1]
         stacks = layer_stacks_from_entries([self.entry(b)], OVERLAY, self.docs)
@@ -96,8 +96,8 @@ class TestLayers(QtDocumentTestCase):
         self.assertEqual(len(target.layerpages), 2, "nested layer was lost")
 
     def test_composited_page_exports(self):
-        from pdfarranger_qt.core import OVERLAY
-        from pdfarranger_qt.layers import layer_stacks_from_entries, paste_as_layer
+        from sheaf.core import OVERLAY
+        from sheaf.layers import layer_stacks_from_entries, paste_as_layer
 
         dest, src = self.model.pages[0], self.model.pages[1]
         stacks = layer_stacks_from_entries([self.entry(src)], OVERLAY, self.docs)
@@ -109,7 +109,7 @@ class TestLayers(QtDocumentTestCase):
             self.assertEqual(len(pdf.pages), 1, "the layer must not become a page")
 
     def test_center_on_blank_pages_adds_margins(self):
-        from pdfarranger_qt.layers import center_on_blank_pages
+        from sheaf.layers import center_on_blank_pages
 
         bigger = Dims(842, 1191)  # A3-ish, larger than the test page
         out = center_on_blank_pages([self.model.pages[0]], bigger, self.docs)
@@ -120,7 +120,7 @@ class TestLayers(QtDocumentTestCase):
         self.assertAlmostEqual(offset.top, offset.bottom, places=6, msg="not centred")
 
     def test_center_leaves_matching_sizes_alone(self):
-        from pdfarranger_qt.layers import center_on_blank_pages
+        from sheaf.layers import center_on_blank_pages
 
         page = self.model.pages[0]
         out = center_on_blank_pages([page], page.size_in_points(), self.docs)

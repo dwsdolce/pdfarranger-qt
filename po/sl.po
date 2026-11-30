@@ -17,296 +17,296 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: pdfarranger-qt tools/merge_translations.py\n"
+"X-Generator: sheaf tools/merge_translations.py\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: pdfarranger_qt/app.py pdfarranger_qt/mainwindow.py
+#: sheaf/app.py sheaf/mainwindow.py
 msgid "_Save"
 msgstr "_Shrani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/reader.py
+#: sheaf/canvas.py sheaf/reader.py
 #, python-brace-format
 msgid "Page {}"
 msgstr "Stran {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Empty note"
 msgstr "Prazna opomba"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
-#: pdfarranger_qt/notepanel.py
+#: sheaf/canvas.py sheaf/mainwindow.py
+#: sheaf/notepanel.py
 msgid "Cancel"
 msgstr "Prekliči"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Remove Last Stroke"
 msgstr "Odstrani zadnjo potezo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Complete"
 msgstr "Dokončaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py
+#: sheaf/toolstrip.py
 msgid "Properties..."
 msgstr "Lastnosti..."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Remove Last Point"
 msgstr "Odstrani zadnjo točko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Open Link"
 msgstr "Odpri povezavo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Copy Link Address"
 msgstr "Kopiraj naslov povezave"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-brace-format
 msgid "Go to {}"
 msgstr "Pojdi na {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Follow Link"
 msgstr "Sledi povezavi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Copy"
 msgstr "Kopiraj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Highlight text"
 msgstr "Poudari besedilo"
 
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Underline text"
 msgstr "Podčrtaj besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Strikethrough text"
 msgstr "Prečrtaj besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Add note to text"
 msgstr "Dodaj opombo k besedilu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Add a comment to replace text"
 msgstr "Dodaj komentar za zamenjavo besedila"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Select All"
 msgstr "Izberi vse"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Open Pop-Up Note"
 msgstr "Odpri pojavno opombo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Save Embedded File to Disk..."
 msgstr "Shrani vdelano datoteko …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Reply"
 msgstr "Odgovori"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Delete Thread"
 msgstr "Izbriši nit"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py pdfarranger_qt/reader.py
-#: pdfarranger_qt/stamppalette.py pdfarranger_qt/toolstrip.py
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py
+#: sheaf/stamppalette.py sheaf/toolstrip.py
 msgid "Delete"
 msgstr "Izbriši"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Set status"
 msgstr "Nastavi stanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/mainwindow.py
+#: sheaf/canvas.py sheaf/mainwindow.py
 msgid "Copy Text"
 msgstr "Kopiraj besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Enable Text Selection"
 msgstr "Omogoči izbiranje besedila"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Make current properties default"
 msgstr "Nastavi trenutne lastnosti kot privzete"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Flip Line"
 msgstr "Obrni črto"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-format
 msgid "%d Reply"
 msgstr "%d odgovor"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-format
 msgid "%d Replies"
 msgstr "%d odgovorov"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 #, python-format
 msgid "%d Status"
 msgstr "%d stanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/notepanel.py
+#: sheaf/canvas.py sheaf/notepanel.py
 msgid "Status"
 msgstr "Stanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Attached file"
 msgstr "Priložena datoteka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Remove Vertex"
 msgstr "Odstrani oglišče"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py
+#: sheaf/canvas.py
 msgid "Insert Vertex"
 msgstr "Vstavi oglišče"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/canvas.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/textpalette.py pdfarranger_qt/tools.py
+#: sheaf/canvas.py sheaf/properties.py
+#: sheaf/textpalette.py sheaf/tools.py
 msgid "Strikethrough"
 msgstr "Prečrtano"
 
-#: pdfarranger_qt/core.py pdfarranger_qt/mainwindow.py
+#: sheaf/core.py sheaf/mainwindow.py
 msgid "Image files are only supported with img2pdf"
 msgstr "Slikovne datoteke so podprte le za img2pdf"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "File not found"
 msgstr "Datoteke ni mogoče najti"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Invalid file format"
 msgstr "Neveljavna oblika datoteke"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Data not yet available"
 msgstr "Podatki še niso na voljo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Unsupported security scheme"
 msgstr "Nepodprta varnostna shema"
 
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Unknown file format"
 msgstr "Neznan datotečni zapis"
 
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Image format is not supported by img2pdf"
 msgstr "img2pdf ne podpira zapisa slike"
 
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "File is neither pdf nor image"
 msgstr "Datoteka ni niti PDF, niti slika"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/core.py
+#: sheaf/core.py
 msgid "Cannot open document"
 msgstr "Dokumenta ni mogoče odpreti"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Paper size"
 msgstr "Velikost papirja"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Custom"
 msgstr "Po meri"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "mm"
 msgstr "mm"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Width"
 msgstr "Širina"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Height"
 msgstr "Višina"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Keep aspect ratio"
 msgstr "Ohrani razmerje stranic"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Portrait"
 msgstr "Pokončno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Landscape"
 msgstr "Ležeče"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Orientation"
 msgstr "Usmerjenost"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Range Select"
 msgstr "Izbor obsega"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Select range of pages: "
 msgstr "Izberi obseg strani: "
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Use a comma to separate page numbers, a dash to select a range of pages. \n"
 "e.g. : \"1,3,5-7,9\""
@@ -314,275 +314,275 @@ msgstr ""
 "Številke strani loči z vejico, obseg strani pa izberi s pomišljajem. \n"
 "npr.: \"1,3,5-7,9\""
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Insert Blank Page"
 msgstr "Vstavi prazno stran"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Page size"
 msgstr "Velikost strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Fit to paper"
 msgstr "Prilagodi papirju"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Relative"
 msgstr "Odnosno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale"
 msgstr "Umeri"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale & Add margins"
 msgstr "Umeri in dodaj robove"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Crop & Add margins"
 msgstr "Obreži in dodaj robove"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Fit mode"
 msgstr "Način prilagoditve"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale factor"
 msgstr "Povečava"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Hide Margins"
 msgstr "Skrij robove"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Crop Margins"
 msgstr "Obreži robove"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Left"
 msgstr "Levo"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Right"
 msgstr "Desno"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Top"
 msgstr "Zgoraj"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Bottom"
 msgstr "Spodaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Margins"
 msgstr "Robovi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Same for all sides"
 msgstr "Enako na vseh straneh"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Split Pages"
 msgstr "Razdeli strani"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Vertical Splits"
 msgstr "Navpična delitev"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Horizontal Splits"
 msgstr "Vodoravne delitve"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Pages per Sheet"
 msgstr "Strani na list"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Automatic"
 msgstr "Samodejno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Automatic turns the sheet sideways when that lets the pages come out larger."
 msgstr "Samodejno obrne list počez, kadar strani tako izidejo večje."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Empty space left around each page."
 msgstr "Prazen prostor okoli vsake strani."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Layout"
 msgstr "Postavitev"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Columns"
 msgstr "Stolpci"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Rows"
 msgstr "Vrstice"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Sheet"
 msgstr "List"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Gap"
 msgstr "Razmik"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/properties.py
+#: sheaf/dialogs.py sheaf/properties.py
 msgid "Appearance"
 msgstr "Videz"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/notepanel.py pdfarranger_qt/reader.py
-#: pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
+#: sheaf/textpalette.py
 msgid "Bold"
 msgstr "Krepko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/notepanel.py pdfarranger_qt/reader.py
-#: pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py
+#: sheaf/textpalette.py
 msgid "Italic"
 msgstr "Ležeče"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Font"
 msgstr "Pisava"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/textpalette.py
 msgid "Size"
 msgstr "Velikost"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
-#: pdfarranger_qt/properties.py pdfarranger_qt/stamppalette.py
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
+#: sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
 msgid "Colour"
 msgstr "Barva"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/dialogs.py sheaf/properties.py
+#: sheaf/toolstrip.py
 msgid "Opacity"
 msgstr "Prekrivnost"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Position"
 msgstr "Položaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Angle"
 msgstr "Kot"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Add Page Numbers"
 msgstr "Dodaj številke strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid "%s is replaced by the page number, %s by the number of pages."
 msgstr "%s se nadomesti s številko strani, %s s številom strani."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Leave the first page unnumbered"
 msgstr "Pusti prvo stran neoštevilčeno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "It is still counted; a title page just does not carry a number."
 msgstr "Še vedno se šteje; naslovnica preprosto ne nosi številke."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Format"
 msgstr "Oblika"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Start at"
 msgstr "Začni pri"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Numbering"
 msgstr "Oštevilčenje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Add Watermark"
 msgstr "Dodaj vodni žig"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "DRAFT"
 msgstr "OSNUTEK"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/stamppalette.py
+#: sheaf/dialogs.py sheaf/stamppalette.py
 msgid "Text"
 msgstr "Besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Watermark"
 msgstr "Vodni žig"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Compress Images"
 msgstr "Stisni slike"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid "%(count)d images, %(size)s"
 msgstr "%(count)d slik, %(size)s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Screen"
 msgstr "Zaslon"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Balanced"
 msgstr "Uravnoteženo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Print"
 msgstr "Tisk"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Unchanged"
 msgstr "Nespremenjeno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid ""
 "Images painted at a higher resolution than this are shrunk to it. Leaving it"
@@ -594,7 +594,7 @@ msgstr ""
 "40 % in ne stane ostrine."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Images below this are left exactly as they are. Without it a logo at its "
 "natural size would be made larger and blurrier."
@@ -603,129 +603,129 @@ msgstr ""
 "logotip v svoji naravni velikosti povečan in bolj zabrisan."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Lower loses more detail. Below about 60 the losses start to show on text."
 msgstr ""
 "Nižja izgubi več podrobnosti. Pod približno 60 se izgube začnejo poznati na "
 "besedilu."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Convert to greyscale"
 msgstr "Pretvori v sivine"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Level"
 msgstr "Raven"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Resolution"
 msgstr "Ločljivost"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Only images above"
 msgstr "Samo slike nad"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Quality"
 msgstr "Kakovost"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "This cannot be undone by saving — undo it in the document."
 msgstr "Tega ne razveljavite s tem, da ne shranite – razveljavite v dokumentu."
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Merge Pages"
 msgstr "Združi strani"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Overlay"
 msgstr "Naplastitev"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Underlay"
 msgstr "Podloži"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/stamp.py pdfarranger_qt/textpalette.py
+#: sheaf/dialogs.py sheaf/stamp.py sheaf/textpalette.py
 msgid "Centre"
 msgstr "Sredinsko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Middle"
 msgstr "Na sredini"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Horizontal"
 msgstr "Vodoravno"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Vertical"
 msgstr "Pokončno"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Edit properties"
 msgstr "Uredi lastnosti"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "System"
 msgstr "Sistem"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Light"
 msgstr "Svetla"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Dark"
 msgstr "Temna"
 
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Preferences"
 msgstr "Prednastavitve"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "System setting"
 msgstr "Sistemske nastavitve"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Language"
 msgstr "Jezik"
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Theme"
 msgstr "Tema"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/properties.py
+#: sheaf/dialogs.py sheaf/properties.py
 msgid "General"
 msgstr "Splošno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Fit to page"
 msgstr "Prilagodi strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Actual size"
 msgstr "Dejanska velikost"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Auto Rotate"
 msgstr "Samodejno zasukaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Pages are rasterised at this resolution before being sent to the printer. "
 "Lower it if printing is slow: the printer driver has less to process."
@@ -734,42 +734,42 @@ msgstr ""
 "Znižaj jo, če je tiskanje počasno: gonilnik tiskalnika ima tedaj manj dela."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Scale mode"
 msgstr "Način umerjanja"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Pixels/inch:"
 msgstr "Slikovnih pik/palec:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Printing"
 msgstr "Tiskanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Preserve document information from the first file opened"
 msgstr "Ohrani podatke o dokumentu iz prve odprte datoteke"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "When checked: use document properties from the first file opened."
 msgstr "Ko je označeno: uporabi lastnosti dokumenta iz prve odprte datoteke."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "When unchecked: merge bookmarks from all documents."
 msgstr "Ko ni označeno: združi zaznamke iz vseh dokumentov."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Optimize for the web (linearize)"
 msgstr "Optimiraj za splet (lineariziraj)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Lay the file out so a browser can show page one before the rest has "
 "downloaded."
@@ -778,17 +778,17 @@ msgstr ""
 "prenese ostalo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Recompress streams and pack objects"
 msgstr "Znova stisni tokove in zapakiraj predmete"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Recompress the file's streams and pack its objects together."
 msgstr "Znova stisni tokove datoteke in stlači njene predmete skupaj."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "This does not touch the images. To make a file of scans smaller, use Page ▸ "
 "Compress Images."
@@ -797,116 +797,116 @@ msgstr ""
 "uporabite Stran ▸ Stisni slike."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Saving/exporting to single file"
 msgstr "Shranjevanje/izvoz v eno datoteko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Greyscale"
 msgstr "Sivine"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Image Export"
 msgstr "Izvoz slik"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Keyboard shortcuts"
 msgstr "Tipkovne bližnjice"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Viewer Preferences"
 msgstr "Nastavitve pregledovalnika"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Open showing:"
 msgstr "Odpri s prikazom:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Page layout:"
 msgstr "Postavitev strani:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "On opening"
 msgstr "Ob odpiranju"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Window"
 msgstr "Okno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Readers are free to ignore all of this."
 msgstr "Bralniki lahko vse to prezrejo."
 
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Password"
 msgstr "Geslo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Confirm password"
 msgstr "Potrdi geslo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Enter a password, or cancel to leave the document unencrypted."
 msgstr "Vnesi geslo ali prekliči, da dokument ostane nešifriran."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "The passwords do not match."
 msgstr "Gesli se ne ujemata."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Reset"
 msgstr "Ponastavi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Find"
 msgstr "Najdi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Find:"
 msgstr "Najdi:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Case sensitive"
 msgstr "Razlikuj velike in male črke"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Whole words only"
 msgstr "Samo cele besede"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Regular expression"
 msgstr "Regularni izraz"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Wrap around"
 msgstr "Nadaljuj z začetka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Carry on from the other end of the document when the last match is passed."
 msgstr "Po zadnjem zadetku nadaljevati z drugega konca dokumenta."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Interpret the text as a regular expression, so that \"tap(s|ping)\" matches "
 "either word."
@@ -915,33 +915,33 @@ msgstr ""
 "besedi."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Page"
 msgstr "Stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Previous"
 msgstr "Prejšnji"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Next"
 msgstr "Naslednji"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 #, python-format
 msgid "Not a valid pattern: %s"
 msgstr "Neveljaven vzorec: %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "No matches"
 msgstr "Ni zadetkov"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 #, python-format
 msgid "%d match"
 msgid_plural "%d matches"
@@ -951,40 +951,40 @@ msgstr[2] "%d zadetki"
 msgstr[3] "%d zadetkov"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 #, python-format
 msgid "%(number)d of %(total)d"
 msgstr "%(number)d od %(total)d"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-format
 msgid "(first %d listed)"
 msgstr "(prikazanih prvih %d)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "A regular expression states its own word boundaries, with \\b."
 msgstr "Regularni izraz sam določa svoje besedne meje, z \\b."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Description"
 msgstr "Opis"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
-"PDF Arranger merges, splits, rearranges, rotates and crops PDF documents. "
+"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
 "Everything happens in memory against the pages you can see; nothing is "
 "written until you save."
 msgstr ""
-"PDF Arranger združuje, deli, prerazporeja, suka in obrezuje dokumente PDF. "
+"Sheaf združuje, deli, prerazporeja, suka in obrezuje dokumente PDF. "
 "Vse se dogaja v pomnilniku, na straneh, ki jih vidiš; nič se ne zapiše, "
 "dokler ne shraniš."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "It is a front end for pikepdf. Page content is never rewritten — only page "
 "order, geometry and composition."
@@ -993,12 +993,12 @@ msgstr ""
 "red strani, geometrija in sestava."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Command line"
 msgstr "Ukazna vrstica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Files given on the command line are opened as one document. "
 "<code>--version</code> prints the version and exits."
@@ -1007,12 +1007,12 @@ msgstr ""
 "<code>--version</code> izpiše različico in konča."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Reading"
 msgstr "Branje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The application opens in <b>read mode</b>: a continuous page view for "
 "reading the document rather than rearranging it. <b>View ▸ Arrange Mode</b> "
@@ -1023,7 +1023,7 @@ msgstr ""
 "razporejanja</b> (Ctrl+E) preklopi na mrežo sličic in nazaj."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Reading shows the document <i>as edited</i>: rotations, crops, deletions and"
 " reordering are all applied, so what you read is what you would get if you "
@@ -1036,7 +1036,7 @@ msgstr ""
 " izjema so zaznamki, ki se urejajo tu in nikjer drugje."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The page you are on follows you between the two modes. Switching to read "
 "mode opens at the page selected in the grid, the first of them if several "
@@ -1052,7 +1052,7 @@ msgstr ""
 "dokumentu se med obiski zapomni."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The toolbar shows which page you are on and how many there are; type a "
 "number into it to jump there, or use <b>Ctrl+G</b>."
@@ -1061,7 +1061,7 @@ msgstr ""
 "številko, da skočiš tja, ali uporabi <b>Ctrl+G</b>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>View ▸ Continuous Scroll</b> is on by default; turning it off shows one "
 "page at a time. <b>View ▸ Facing Pages</b> puts two pages side by side, the "
@@ -1072,12 +1072,12 @@ msgstr ""
 "drugo ob drugo, tako kot se odpre knjiga. Obe nastavitvi se zapomnita."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Moving around a document"
 msgstr "Premikanje po dokumentu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "One rule for the arrow keys: <b>the modifier decides what moves</b>. Nothing"
 " scrolls the view, Option (Alt) moves the text cursor, Shift extends the "
@@ -1092,77 +1092,77 @@ msgstr ""
 "slučajno besedilna kazalka."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Keys"
 msgstr "Tipke"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Continuous"
 msgstr "Zvezno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/viewer.py
+#: sheaf/dialogs.py sheaf/viewer.py
 msgid "One page at a time"
 msgstr "Ena stran naenkrat"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "scroll one line"
 msgstr "pomakni za eno vrstico"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "top of the previous / next page"
 msgstr "vrh prejšnje / naslednje strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "previous / next page"
 msgstr "prejšnja / naslednja stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "scroll one screen"
 msgstr "pomakni za en zaslon"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "start / end of the document"
 msgstr "začetek / konec dokumenta"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "move the text cursor, by character or line"
 msgstr "premakni besedilno kazalko, po znaku ali vrstici"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "extend the selection, by character or line"
 msgstr "razširi izbor, po znaku ali vrstici"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "move the text cursor one word"
 msgstr "premakni besedilno kazalko za eno besedo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "extend the selection one word"
 msgstr "razširi izbor za eno besedo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "cursor to the start / end of the line"
 msgstr "kazalka na začetek / konec vrstice"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "cursor to the start / end of the document"
 msgstr "kazalka na začetek / konec dokumenta"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Add Shift to a Command or Option combination to extend the selection instead"
 " of moving — <b>Shift+Command+→</b> selects to the end of the line. Adding "
@@ -1175,12 +1175,12 @@ msgstr ""
 "Command kot Ctrl in Option kot Alt; razpredelnica je povsod enaka."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Selecting and copying text"
 msgstr "Izbiranje in kopiranje besedila"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag across the page to select text, across page boundaries if you keep "
 "going. <b>Double-click</b> selects a word. <b>Ctrl/Cmd+C</b> copies, "
@@ -1193,7 +1193,7 @@ msgstr ""
 "ukazi so v meniju desnega klika."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Shift+click</b> extends an existing selection to where you clicked. The "
 "end you are moving grows out to a whole word, because a single click is an "
@@ -1208,7 +1208,7 @@ msgstr ""
 " ustaviš, kjer želiš."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Clicking on text leaves a blinking <b>text cursor</b>. That is what "
 "Shift+arrow extends from, and what the Option and Command combinations above"
@@ -1222,12 +1222,12 @@ msgstr ""
 "odpreš drugega dokumenta."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Following links"
 msgstr "Sledenje povezavam"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Click a link to follow it. Links to a page in the same document jump there; "
 "links to the web open in your browser. Hovering over one shows where it "
@@ -1243,7 +1243,7 @@ msgstr ""
 "pravijo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Only ordinary web and mail links are handed to the system — http, https, "
 "mailto and ftp. A document is a file that arrived from somewhere, and "
@@ -1254,19 +1254,19 @@ msgstr ""
 "kar želi odpreti, se zavrne in sporoči, namesto da bi se izvedlo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Right-clicking a link offers <b>Open Link</b> and <b>Copy Link Address</b>."
 msgstr ""
 "Desni klik na povezavo ponudi <b>Odpri povezavo</b> in <b>Kopiraj naslov "
 "povezave</b>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Bookmarks"
 msgstr "Zaznamki"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>View ▸ Bookmarks</b> (F4), and the button on the reading toolbar, show "
 "and hide the panel. It appears by itself for a document that has bookmarks "
@@ -1281,7 +1281,7 @@ msgstr ""
 "zapomni."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The sidebar shows the document's bookmarks. Click one to jump to it. "
 "Everything below is on the sidebar's right-click menu, and every command can"
@@ -1292,7 +1292,7 @@ msgstr ""
 "razveljaviti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Add Bookmark Here</b> makes one pointing at the page you are reading, "
 "named after whatever text you have selected — so select a heading, then add."
@@ -1305,7 +1305,7 @@ msgstr ""
 "sem</b> stori isto, ugnezdeno pod vnosom, na katerega si kliknil."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Rename</b> edits the title in place. <b>Re-home to This Page</b> points "
 "an existing bookmark at the page you are on, keeping its title. "
@@ -1318,7 +1318,7 @@ msgstr ""
 "njegovo mesto; <b>Izbriši s podrejenimi</b> odstrani celotno vejo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag entries within the sidebar to re-nest or reorder them. <b>Expand All "
 "Children</b> and <b>Collapse All Children</b> open or shut a whole branch at"
@@ -1329,14 +1329,14 @@ msgstr ""
 "naenkrat odpreta ali zapreta celotno vejo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Style</b> sets a bookmark bold or italic, or gives it a colour, as the "
 "tree shows."
 msgstr "<b>Slog</b> naredi zaznamek krepek ali ležeč ali mu da barvo, kot kaže drevo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "A bookmark whose page has been deleted is <b>greyed out</b> rather than "
 "removed: its title may still be worth keeping, and you can point it "
@@ -1351,7 +1351,7 @@ msgstr ""
 "kaže nikamor, kar je povsem legitimen način pisanja naslova."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Bookmark edits are part of the document and are written when you save, along"
 " with each entry's colour and style and which branches are left open. The "
@@ -1366,12 +1366,12 @@ msgstr ""
 "nedotaknjenim imenom."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Razporejanje strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag pages to reorder them. Hold <b>Ctrl</b> while dropping to copy instead "
 "of move."
@@ -1380,7 +1380,7 @@ msgstr ""
 " da kopiraš namesto premakneš."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Drag pages onto another window of the application to copy them there, or use"
 " ordinary copy and paste."
@@ -1389,7 +1389,7 @@ msgstr ""
 "običajno kopiraj in prilepi."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Paste As Odd/Even Pages</b> interleaves the clipboard with the document —"
 " this is how two single-sided scans of a double-sided original are "
@@ -1402,7 +1402,7 @@ msgstr ""
 "vrstnem redu; nanj najprej uporabi <b>Razporedi ▸ Obrni vrstni red</b>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "To move pages a long way, use <b>Move to Start</b>, <b>Move to End</b> or "
 "<b>Move to Page…</b> rather than dragging — in a long document the far end "
@@ -1417,7 +1417,7 @@ msgstr ""
 "<i>postane</i>."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Prefer these to cut and paste for moving. A pasted page is a <i>new</i> page"
 " as far as the document is concerned, so any bookmarks pointing at the "
@@ -1430,12 +1430,12 @@ msgstr ""
 "pa gredo z njo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Stamping and tiling"
 msgstr "Žigosanje in zlaganje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Page ▸ Add Page Numbers…</b> and <b>Page ▸ Add Watermark…</b> draw text "
 "onto the selected pages. Both add a <i>layer</i> rather than rewriting the "
@@ -1447,7 +1447,7 @@ msgstr ""
 "datoteke, ki si jo odprl."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 #, python-brace-format
 msgid ""
 "Page numbers follow the arrangement, not the source document: they are "
@@ -1461,7 +1461,7 @@ msgstr ""
 " od {total}</code> stori to, kar je videti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Arrange ▸ Pages per Sheet…</b> tiles several pages onto one, in reading "
 "order — the printer's <i>N-up</i>. The sheet turns sideways when that lets "
@@ -1473,12 +1473,12 @@ msgstr ""
 " izidejo večje, in zato dve na list dasta ležeč list, štiri na list pa ne."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Saving a document"
 msgstr "Shranjevanje dokumenta"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Optimize for the web</b> in Preferences lays the saved file out so a "
 "browser can show the first page before the rest has arrived. <b>Compress</b>"
@@ -1491,7 +1491,7 @@ msgstr ""
 "izključno od datoteke, datoteka, polna fotografij, pa se komaj premakne."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Remove All Metadata</b> is a switch, like Password: turn it on and"
 " the next save writes a document with no title, no author and no record of "
@@ -1504,7 +1504,7 @@ msgstr ""
 "dokler je vklopljeno, ker tedaj ne bi bilo česa urejati."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Viewer Preferences…</b> is how the saved document asks a reader to"
 " open it — with the bookmarks showing, two pages at a time, and so on. "
@@ -1518,7 +1518,7 @@ msgstr ""
 " obdrži."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Repair Document…</b> rebuilds a damaged PDF. It works on a file "
 "you pick rather than the one on screen, because the file worth repairing is "
@@ -1531,32 +1531,32 @@ msgstr ""
 " Preden karkoli zapiše, sporoči, kaj je našel."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Mouse"
 msgstr "Miška"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Ctrl + scroll</b> — zoom"
 msgstr "<b>Ctrl + drsenje</b> — povečava"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Shift + scroll</b> — scroll sideways"
 msgstr "<b>Shift + drsenje</b> — drsenje vstran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Alt + scroll</b> — scroll exactly one row"
 msgstr "<b>Alt + drsenje</b> — drsenje natanko za eno vrsto"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "<b>Double-click</b> — fit the page to the window, and back"
 msgstr "<b>Dvoklik</b> — prilagodi stran oknu, in nazaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Click and drag</b> on empty space — rubber-band select; keep scrolling to"
 " extend it"
@@ -1565,12 +1565,12 @@ msgstr ""
 "naprej, da ga razširiš"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Moving around the grid"
 msgstr "Premikanje po mreži"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Arrow keys</b> move between pages, <b>Page Up</b> and <b>Page Down</b> "
 "move a screenful at a time, and <b>Home</b> and <b>End</b> jump to the first"
@@ -1581,7 +1581,7 @@ msgstr ""
 "zadnjo stran. Ob katerikoli od njih drži <b>Shift</b>, da razširiš izbor."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Fit One Page</b> (F) scales so a whole page fits in the window and shows "
 "one page per row — use it to work on a single page at a time. <b>Fit "
@@ -1598,19 +1598,19 @@ msgstr ""
 "a višja od okna. Dvoklik po mreži vklopi in izklopi Prilagodi eno stran."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "With pages selected, all three fit the selection rather than the whole "
 "document."
 msgstr "Ko so strani izbrane, vse tri prilagodijo izbor namesto celotnega dokumenta."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Finding text"
 msgstr "Iskanje besedila"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>Edit ▸ Find</b> (Ctrl+F) opens a panel that stays open while you work, so"
 " you can walk through the results without closing it. It lists every match "
@@ -1625,7 +1625,7 @@ msgstr ""
 "tudi pri zaprtem pultu."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The counter beside the field says which match you are on and how many there "
 "are, counting individual matches rather than pages: a phrase can occur "
@@ -1636,7 +1636,7 @@ msgstr ""
 "večkrat."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Three options change what counts as a match. <b>Case sensitive</b> "
 "distinguishes \"Tap\" from \"tap\". <b>Whole words only</b> ignores a match "
@@ -1656,7 +1656,7 @@ msgstr ""
 " po zadnjem zadetku nadaljuje z začetka dokumenta."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "While reading, Next scrolls to the match and picks it out from the others on"
 " the page. While arranging, it selects the page the match is on and boxes "
@@ -1671,7 +1671,7 @@ msgstr ""
 "ohrani vaše mesto."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "The boxes clear as soon as you change the document, since the pages they "
 "were drawn for may have moved. The phrase and the options survive — Next "
@@ -1682,7 +1682,7 @@ msgstr ""
 "poišče znova in nadaljuje."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Text is searched as the document will be <i>saved</i>, not as it sits in the"
 " original file, so a page you have cropped is searched cropped. A page that "
@@ -1695,7 +1695,7 @@ msgstr ""
 " ne najde."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Every shortcut can be changed in <b>Edit ▸ Preferences ▸ Keyboard "
 "shortcuts</b>, where they are listed under the menu each one belongs to."
@@ -1704,12 +1704,12 @@ msgstr ""
 "bližnjice</b>, kjer so navedene pod menijem, ki mu vsaka pripada."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Passwords"
 msgstr "Gesla"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Opening an encrypted document asks for its password, which is remembered "
 "until the document is closed."
@@ -1718,7 +1718,7 @@ msgstr ""
 " dokumenta ne zapreš."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Password</b> encrypts the document when it is next saved. It is a "
 "switch: turn it on and you are asked for a password, turn it off and the "
@@ -1732,7 +1732,7 @@ msgstr ""
 "zato velja le za to sejo — in če ga pozabiš, datoteke ni mogoče obnoviti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "<b>File ▸ Unlock</b> goes the other way: open the document with its "
 "password, choose Unlock, and the next save writes it without one. It is only"
@@ -1743,530 +1743,530 @@ msgstr ""
 "le, kadar je šifriranje, ki ga je mogoče odstraniti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Files"
 msgstr "Datoteke"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
 "Settings are stored by Qt in the per-user location for this platform; on "
 "Windows that is the registry under "
-"<code>HKEY_CURRENT_USER\\Software\\pdfarranger</code>. There is no "
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no "
 "configuration file to edit by hand."
 msgstr ""
 "Nastavitve Qt shrani na mesto, namenjeno posameznemu uporabniku na tem "
 "sistemu; v sistemu Windows je to register pod "
-"<code>HKEY_CURRENT_USER\\Software\\pdfarranger</code>. Nastavitvene "
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. Nastavitvene "
 "datoteke, ki bi jo urejal na roko, ni."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Credits"
 msgstr "Zahvale"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid ""
-"PDF Arranger Qt is a PySide6 port of PDF Arranger, which is itself derived "
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived "
 "from PDF-Shuffler. It is a separate project and not affiliated with either."
 msgstr ""
-"PDF Arranger Qt je predelava PDF Arrangerja v PySide6, ta pa sam izhaja iz "
+"Sheaf je predelava PDF Arrangerja v PySide6, ta pa sam izhaja iz "
 "PDF-Shufflerja. To je ločen projekt in ni povezan z nobenim od njiju."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Original authors: Konstantinos Poulios, Jerome Robert."
 msgstr "Izvirni avtorji: Konstantinos Poulios, Jerome Robert."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py
+#: sheaf/dialogs.py
 msgid "Licensed under the GNU General Public License version 3 or later."
 msgstr "Izdano pod GNU General Public License različice 3 ali novejše."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/dialogs.py pdfarranger_qt/mainwindow.py
+#: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "User Guide"
 msgstr "Uporabniški priročnik"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/export.py
+#: sheaf/export.py
 msgid "Merged form fields share a name, so they will share a value: "
 msgstr "Združena polja obrazca si delijo ime, zato si bodo delila vrednost: "
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Insert pages from another PDF or an image"
 msgstr "Vstavi strani iz drugega dokumenta PDF ali iz slike"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Needs pages copied from a document"
 msgstr "Zahteva strani, kopirane iz dokumenta"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_New Window"
 msgstr "_Novo okno"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Open"
 msgstr "_Odpri"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Import"
 msgstr "_Uvozi"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save _As…"
 msgstr "Shr_ani kot …"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "E_xport Selection to a Single File…"
 msgstr "Iz_vozi izbrano v eno datoteko …"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Close"
 msgstr "_Zapri"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Quit"
 msgstr "_Izhod"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Undo"
 msgstr "Razvel_javi"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Redo"
 msgstr "_Ponovi"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _All"
 msgstr "Izberi _vse"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Invert Selection"
 msgstr "_Obrni izbor"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Delete"
 msgstr "Iz_briši"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Duplicate"
 msgstr "Podvo_ji"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Rotate _Left"
 msgstr "Zasukaj _levo"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Rotate Right"
 msgstr "Zasukaj _desno"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Zoom _In"
 msgstr "Pr_ibližaj"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Zoom _Out"
 msgstr "_Oddalji"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Reset Zoom"
 msgstr "Pona_stavi povečavo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Project on GitHub"
 msgstr "Projekt na GitHubu"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_About"
 msgstr "_O programu"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Cu_t"
 msgstr "Iz_reži"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Copy"
 msgstr "_Kopiraj"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste _After"
 msgstr "Prilepi _za"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste _Before"
 msgstr "Prilepi _pred"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As _Odd Pages"
 msgstr "Prilepi kot _lihe strani"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As _Even Pages"
 msgstr "Prilepi kot _sode strani"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Deselect All"
 msgstr "O_dizberi vse"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _Odd Pages"
 msgstr "Izberi _lihe strani"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _Even Pages"
 msgstr "Izberi _sode strani"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "All From _Same File"
 msgstr "V_se iz iste datoteke"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Same Page _Format"
 msgstr "Enaka _oblika strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to Start"
 msgstr "Premakni na začetek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to End"
 msgstr "Premakni na konec"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to Page…"
 msgstr "Premakni na stran…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Reverse Order"
 msgstr "Obrni vrstni red"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Swap Odd/Even"
 msgstr "Zamenjaj lihe/sode"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Split (unimposition)"
 msgstr "_Razdeli (razlaganje)"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export _All Pages to Individual Files…"
 msgstr "Izvozi v_se strani v ločene datoteke …"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _Individual Files…"
 msgstr "Izvozi izbrano v _ločene datoteke …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Crop Margins…"
 msgstr "Obreži _robove…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Hide Margins…"
 msgstr "S_krij robove"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Page Size…"
 msgstr "_Velikost strani"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Insert Blan_k Page…"
 msgstr "Vstavi pra_zno stran …"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Split Pages…"
 msgstr "_Razcepi strani …"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Merge Pages…"
 msgstr "_Združi strani …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Generate (imposition)"
 msgstr "_Ustvari (zlaganje)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Pages per S_heet…"
 msgstr "Strani na _list…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Add Page N_umbers…"
 msgstr "Dodaj _številke strani…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Add _Watermark…"
 msgstr "Dodaj vodni ži_g…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Compress _Images…"
 msgstr "Stisni _slike…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Pass_word"
 msgstr "_Geslo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Unlock"
 msgstr "Od_kleni"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Edit _Properties"
 msgstr "Uredi _lastnosti"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Viewer Preferences…"
 msgstr "Nastavitve pregle_dovalnika…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Remove All _Metadata"
 msgstr "Odstrani vse _metapodatke"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Repair Document…"
 msgstr "Po_pravi dokument…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Crop White Borders"
 msgstr "Obreži bele robove"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _PNG Images…"
 msgstr "Izvozi izbor v slike _PNG…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _JPG Images…"
 msgstr "Izvozi izbor v slike _JPG…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (png)…"
 msgstr "Izvozi izbor v _rastrski PDF (png)…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (jpg)…"
 msgstr "Izvozi izbor v rastrski PD_F (jpg)…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Copy _Image"
 msgstr "Kop_iraj sliko"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Explode into Images"
 msgstr "Raztreli na slike"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Print…"
 msgstr "Na_tisni …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Find…"
 msgstr "_Najdi…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Find Next"
 msgstr "Najdi naslednje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Find Previous"
 msgstr "Najdi prejšnje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Find All"
 msgstr "Najdi vse"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Markup _Tools"
 msgstr "O_rodja za označevanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Select _Range"
 msgstr "Izberi obse_g"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As O_verlay…"
 msgstr "Prilepi _v ospredje …"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste As _Underlay…"
 msgstr "Prilepi v oza_dje …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fit _One Page"
 msgstr "Prilagodi _eno stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fit _Multiple Pages"
 msgstr "Prilagodi _več strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fit Width"
 msgstr "Prilagodi širini"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Arrange Mode"
 msgstr "Način razporejanja"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Facing Pages"
 msgstr "Dvojna stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Show or hide the bookmarks panel"
 msgstr "Pokaži ali skrij ploščo zaznamkov"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Continuous Scroll"
 msgstr "Zvezno drsenje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Next Page"
 msgstr "Naslednja stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Previous Page"
 msgstr "Prejšnja stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "First Page"
 msgstr "Prva stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Last Page"
 msgstr "Zadnja stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Go to Page…"
 msgstr "Pojdi na stran…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fullscreen"
 msgstr "Celozaslonsko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Add Mark"
 msgstr "Dodaj oznako"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%s Colour"
 msgstr "Barva: %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Change Mark"
 msgstr "Spremeni oznako"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Resize Mark"
 msgstr "Spremeni velikost oznake"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Reshape Mark"
 msgstr "Preoblikuj oznako"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Edit Text"
 msgstr "Uredi besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "by %(author)s, %(when)s"
 msgstr "%(author)s, %(when)s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Image"
 msgstr "Slika"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/stamppalette.py
+#: sheaf/mainwindow.py sheaf/stamppalette.py
 msgid "Images"
 msgstr "Slike"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "That file could not be read as a picture."
 msgstr "Datoteke ni bilo mogoče prebrati kot sliko."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/stamppalette.py
+#: sheaf/mainwindow.py sheaf/stamppalette.py
 msgid "Import from PDF"
 msgstr "Uvozi iz PDF"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "PDF files"
 msgstr "Datoteke PDF"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "That file could not be read as a PDF."
 msgstr "Datoteke ni bilo mogoče prebrati kot PDF."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "Delete the stamp “%s”? It cannot be had back."
 msgstr "Želite izbrisati žig »%s«? Ni ga mogoče obnoviti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/stamppalette.py
+#: sheaf/mainwindow.py sheaf/stamppalette.py
 msgid "Delete Category"
 msgstr "Izbriši kategorijo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid ""
 "Delete the category “%(name)s” and its %(count)d stamp? It cannot be had "
@@ -2288,12 +2288,12 @@ msgstr[3] ""
 "mogoče obnoviti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Attach File"
 msgstr "Priloži datoteko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid ""
 "This file is %s. The PDF will grow by that much and may be too large to send"
@@ -2303,237 +2303,237 @@ msgstr ""
 "pošiljanje po e-pošti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Attach"
 msgstr "Priloži"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save Embedded File to Disk"
 msgstr "Shrani vdelano datoteko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The attached file could not be read."
 msgstr "Priložene datoteke ni bilo mogoče prebrati."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move Mark"
 msgstr "Premakni oznako"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Set Status"
 msgstr "Nastavi stanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-brace-format
 msgid "{state} set by {author}"
 msgstr "{state} – {author}"
 
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/properties.py
+#: sheaf/mainwindow.py sheaf/properties.py
 msgid "Mark Properties"
 msgstr "Lastnosti oznake"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Straight"
 msgstr "Ravna"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Squiggly"
 msgstr "Valovita"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Check"
 msgstr "Kljukica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Checkmark"
 msgstr "Oznaka kljukice"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Circle"
 msgstr "Krog"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/tools.py
+#: sheaf/mainwindow.py sheaf/properties.py
+#: sheaf/tools.py
 msgid "Comment"
 msgstr "Komentar"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/markup.py
+#: sheaf/mainwindow.py sheaf/markup.py
 msgid "Cross"
 msgstr "Križec"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Cross Hairs"
 msgstr "Nitni križ"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Help"
 msgstr "Pomoč"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py pdfarranger_qt/properties.py
+#: sheaf/mainwindow.py sheaf/properties.py
 msgid "Insert Text"
 msgstr "Vstavi besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Key"
 msgstr "Ključ"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "New Paragraph"
 msgstr "Nov odstavek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Text Note"
 msgstr "Besedilna opomba"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paragraph"
 msgstr "Odstavek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Right Arrow"
 msgstr "Puščica desno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Right Pointer"
 msgstr "Kazalec desno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Star"
 msgstr "Zvezda"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Up Arrow"
 msgstr "Puščica gor"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Up-Left Arrow"
 msgstr "Puščica levo gor"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Edit Note"
 msgstr "Uredi opombo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Delete Mark"
 msgstr "Izbriši oznako"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This mark has replies."
 msgstr "Ta oznaka ima odgovore."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Deleting this mark will also delete any replies to it."
 msgstr "Z izbrisom te oznake bodo izbrisani tudi vsi odgovori nanjo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_File"
 msgstr "_Datoteka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Open Recent"
 msgstr "Odpri nedavno"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "E_xport"
 msgstr "Iz_vozi"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Edit"
 msgstr "Ur_edi"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Past_e Special"
 msgstr "Pos_ebno lepljenje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Page"
 msgstr "_Stran"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Extract"
 msgstr "Izvleci"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Arrange"
 msgstr "Razporedi"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Select"
 msgstr "_Izberi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Booklet"
 msgstr "_Knjižica"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_View"
 msgstr "_Pogled"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "_Help"
 msgstr "Po_moč"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Read"
 msgstr "Beri"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "_Undo %s"
 msgstr "Razvel_javi %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "_Redo %s"
 msgstr "_Ponovi %s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Signed — read only"
 msgstr "Podpisano — samo za branje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Text is marked one page at a time."
 msgstr "Besedilo se označuje po eno stran naenkrat."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d page selected"
 msgid_plural "%d pages selected"
@@ -2543,75 +2543,75 @@ msgstr[2] "Izbrane %d strani"
 msgstr[3] "Izbranih %d strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Untitled"
 msgstr "Brez naslova"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Password required"
 msgstr "Potrebno je geslo"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-brace-format
 msgid "The document “{}” is locked and requires a password before it can be opened."
 msgstr "Dokument „{}” je zaklenjen. Za odprtje morate vpisati geslo."
 
-#: pdfarranger_qt/mainwindow.py
-msgid "The password will be remembered until you close PDF Arranger."
+#: sheaf/mainwindow.py
+msgid "The password will be remembered until you close Sheaf."
 msgstr "Geslo bo pomnjeno do zaprtja PDF urejevalnika Arranger."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "Opening %s…"
 msgstr "Odpiranje %s…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Importing…"
 msgstr "Uvažanje…"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Import"
 msgstr "Uvozi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "No recent files"
 msgstr "Ni nedavnih datotek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Clear Menu"
 msgstr "Počisti meni"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This file is no longer there:"
 msgstr "Te datoteke ni več tam:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document cannot be read."
 msgstr "Tega dokumenta ni mogoče prebrati."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Go to Page"
 msgstr "Pojdi na stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Page number:"
 msgstr "Številka strani:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Ni dokumenta"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d page"
 msgid_plural "%d pages"
@@ -2621,37 +2621,37 @@ msgstr[2] "%d strani"
 msgstr[3] "%d strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-brace-format
 msgid "of {}"
 msgstr "od {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The document will not be encrypted."
 msgstr "Dokument ne bo šifriran."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The document will be encrypted when it is saved."
 msgstr "Dokument bo šifriran ob shranjevanju."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The password will be removed when the document is saved."
 msgstr "Geslo bo odstranjeno ob shranjevanju dokumenta."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Could not open a new window."
 msgstr "Novega okna ni bilo mogoče odpreti."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Open"
 msgstr "Odpri"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid ""
 "%s is signed. A signed document is read only and cannot be combined with "
@@ -2661,14 +2661,14 @@ msgstr ""
 " z drugim, zato ga odprite samostojno."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document is signed, so it is read only and nothing can be added to it."
 msgstr ""
 "Ta dokument je podpisan, zato je samo za branje in vanj ni mogoče ničesar "
 "dodati."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid ""
 "This document is signed. Saving over it would leave a broken signature in "
 "its place, so save it under another name."
@@ -2676,126 +2676,126 @@ msgstr ""
 "Ta dokument je podpisan. Shranjevanje čezenj bi na njegovem mestu pustilo "
 "pokvarjen podpis, zato ga shranite pod drugim imenom."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save As…"
 msgstr "Shrani kot …"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Export…"
 msgstr "Izvozi …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "There is nothing to save."
 msgstr "Ni ničesar za shraniti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Could not save:"
 msgstr "Ni bilo mogoče shraniti:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Saved"
 msgstr "Shranjeno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid ""
 "The signature has not been carried over. Only the original file is signed; "
 "this is a new document."
 msgstr "Podpis ni bil prenesen. Podpisana je le izvirna datoteka; to je nov dokument."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document has unsaved changes."
 msgstr "Ta dokument ima neshranjene spremembe."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save before continuing?"
 msgstr "Shranim pred nadaljevanjem?"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Cut"
 msgstr "Izreži"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Paste"
 msgstr "Prilepi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move to Page"
 msgstr "Premakni na stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Move"
 msgstr "Premakni"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page selection is not contiguous. Cannot unimpose."
 msgstr "Izbor strani ni strnjen. Razlaganje ni mogoče."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "All pages must have the same size."
 msgstr "Vse strani morajo biti enako velike."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Split Booklet"
 msgstr "Razdeli knjižico"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Overwrite existing files?"
 msgstr "Prepišem obstoječe datoteke?"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Blank page"
 msgstr "Prazna stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Copy the pages you want to merge in first."
 msgstr "Najprej kopiraj strani, ki jih želiš združiti."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Generate Booklet"
 msgstr "Ustvari knjižico"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page selection is not contiguous."
 msgstr "Izbor strani ni strnjen."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The selected pages contain no images to compress."
 msgstr "Izbrane strani ne vsebujejo slik za stiskanje."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Compressing…"
 msgstr "Stiskanje…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Measuring the images…"
 msgstr "Merjenje slik…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Writing the compressed document…"
 msgstr "Zapisovanje stisnjenega dokumenta…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d image re-encoded"
 msgid_plural "%d images re-encoded"
@@ -2805,18 +2805,18 @@ msgstr[2] "%d slike prekodirane"
 msgstr[3] "%d slik prekodiranih"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%(before)s → %(after)s (%(percent)d%% smaller)"
 msgstr "%(before)s → %(after)s (%(percent)d%% manj)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Nothing was worth re-encoding."
 msgstr "Nič ni bilo vredno prekodiranja."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d image was left as it was"
 msgid_plural "%d images were left as they were"
@@ -2826,57 +2826,57 @@ msgstr[2] "%d slike so ostale nespremenjene"
 msgstr[3] "%d slik je ostalo nespremenjenih"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "images"
 msgstr "slike"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "drawings and text"
 msgstr "risbe in besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "fonts"
 msgstr "pisave"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "everything else"
 msgstr "vse ostalo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Where the bytes are now:"
 msgstr "Kje so zdaj bajti:"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "All metadata will be removed when the document is saved."
 msgstr "Vsi metapodatki bodo odstranjeni ob shranjevanju dokumenta."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Metadata will be kept."
 msgstr "Metapodatki bodo ohranjeni."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Repair Document…"
 msgstr "Popravi dokument…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Write a rebuilt copy?"
 msgstr "Zapišem obnovljeno kopijo?"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Save Repaired Document"
 msgstr "Shrani popravljeni dokument"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d image written"
 msgid_plural "%d images written"
@@ -2886,45 +2886,45 @@ msgstr[2] "Zapisane %d slike"
 msgstr[3] "Zapisanih %d slik"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page has no text."
 msgstr "Stran nima besedila."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Copied"
 msgstr "Kopirano"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page has no image."
 msgstr "Stran nima slike."
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The page has several images. Use \"Explode into Images\" first.\""
 msgstr "Na strani je več slik. Uporabite najprej \"Raztreli na slike\". "
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Explode into Images"
 msgstr "Razstavi v slike"
 
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Printing…"
 msgstr "Tiskanje …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Finishing…"
 msgstr "Zaključevanje…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "The printer driver is processing the job."
 msgstr "Gonilnik tiskalnika obdeluje posel."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%d page printed"
 msgid_plural "%d pages printed"
@@ -2934,969 +2934,969 @@ msgstr[2] "Natisnjene %d strani"
 msgstr[3] "Natisnjenih %d strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "This document is signed. Filling a field would break the signature."
 msgstr "Ta dokument je podpisan. Izpolnjevanje polja bi pokvarilo podpis."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Fill Field"
 msgstr "Izpolni polje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 #, python-format
 msgid "%(matches)s on %(pages)s"
 msgstr "%(matches)s na %(pages)s"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Last match"
 msgstr "Zadnji zadetek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "First match"
 msgstr "Prvi zadetek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Duplicate"
 msgstr "Podvoji"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/mainwindow.py
+#: sheaf/mainwindow.py
 msgid "Rotate"
 msgstr "Zasukaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Graph"
 msgstr "Graf"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Paperclip"
 msgstr "Sponka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Attachment"
 msgstr "Priloga"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Tag"
 msgstr "Oznaka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Approved"
 msgstr "Odobreno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Not Approved"
 msgstr "Ni odobreno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Draft"
 msgstr "Osnutek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Final"
 msgstr "Končno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Experimental"
 msgstr "Preizkusno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Confidential"
 msgstr "Zaupno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Top Secret"
 msgstr "Strogo zaupno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "For Comment"
 msgstr "Za pripombe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "For Public Release"
 msgstr "Za javno objavo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Not For Public Release"
 msgstr "Ni za javno objavo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "As Is"
 msgstr "Kakršno je"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Expired"
 msgstr "Poteklo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Departmental"
 msgstr "Oddelčno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Sold"
 msgstr "Prodano"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Sign Here"
 msgstr "Podpišite tukaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Initial Here"
 msgstr "Parafirajte tukaj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Witness"
 msgstr "Priča"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Check Mark"
 msgstr "Kljukica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py pdfarranger_qt/properties.py
+#: sheaf/markup.py sheaf/properties.py
 msgid "None"
 msgstr "Brez"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Accepted"
 msgstr "Sprejeto"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Cancelled"
 msgstr "Preklicano"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Completed"
 msgstr "Dokončano"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Rejected"
 msgstr "Zavrnjeno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Blue"
 msgstr "Modra"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Green"
 msgstr "Zelena"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Yellow"
 msgstr "Rumena"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Orange"
 msgstr "Oranžna"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Red"
 msgstr "Rdeča"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Fuchsia"
 msgstr "Fuksija"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Purple"
 msgstr "Vijolična"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Blue"
 msgstr "Svetlo modra"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Green"
 msgstr "Svetlo zelena"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Yellow"
 msgstr "Svetlo rumena"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Orange"
 msgstr "Svetlo oranžna"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Red"
 msgstr "Svetlo rdeča"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Fuchsia"
 msgstr "Svetla fuksija"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Purple"
 msgstr "Svetlo vijolična"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "White"
 msgstr "Bela"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Pale Grey"
 msgstr "Bledo siva"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Light Grey"
 msgstr "Svetlo siva"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Medium Grey"
 msgstr "Srednje siva"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Dark Grey"
 msgstr "Temno siva"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Darker Grey"
 msgstr "Temnejša siva"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/markup.py
+#: sheaf/markup.py
 msgid "Black"
 msgstr "Črna"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Title"
 msgstr "Naslov"
 
-#: pdfarranger_qt/metadata.py pdfarranger_qt/properties.py
+#: sheaf/metadata.py sheaf/properties.py
 msgid "Subject"
 msgstr "Predmet"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Keywords"
 msgstr "Ključniki"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Producer"
 msgstr "Narejen v programu"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Creator"
 msgstr "Ustvarjalec"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Creator tool"
 msgstr "Orodje ustvarjalca"
 
-#: pdfarranger_qt/metadata.py pdfarranger_qt/properties.py
+#: sheaf/metadata.py sheaf/properties.py
 msgid "Created"
 msgstr "Ustvarjeno"
 
-#: pdfarranger_qt/metadata.py
+#: sheaf/metadata.py
 msgid "Modified"
 msgstr "Spremenjeno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/properties.py
-#: pdfarranger_qt/textpalette.py pdfarranger_qt/tools.py
+#: sheaf/notepanel.py sheaf/properties.py
+#: sheaf/textpalette.py sheaf/tools.py
 msgid "Underline"
 msgstr "Podčrtano"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/textpalette.py
+#: sheaf/notepanel.py sheaf/textpalette.py
 msgid "Superscript"
 msgstr "Nadpisano"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/textpalette.py
+#: sheaf/notepanel.py sheaf/textpalette.py
 msgid "Subscript"
 msgstr "Podpisano"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/toolstrip.py
+#: sheaf/notepanel.py sheaf/toolstrip.py
 msgid "Text Style"
 msgstr "Slog besedila"
 
-#: pdfarranger_qt/notepanel.py pdfarranger_qt/textpalette.py
+#: sheaf/notepanel.py sheaf/textpalette.py
 msgid "Text Colour"
 msgstr "Barva besedila"
 
-#: pdfarranger_qt/notepanel.py
+#: sheaf/notepanel.py
 msgid "Clear Formatting"
 msgstr "Počisti oblikovanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/notepanel.py
+#: sheaf/notepanel.py
 msgid "Add a reply"
 msgstr "Dodaj odgovor"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/notepanel.py
+#: sheaf/notepanel.py
 msgid "Post"
 msgstr "Objavi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "2 pages per sheet"
 msgstr "2 strani na list"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "4 pages per sheet"
 msgstr "4 strani na list"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "6 pages per sheet"
 msgstr "6 strani na list"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "8 pages per sheet"
 msgstr "8 strani na list"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "9 pages per sheet"
 msgstr "9 strani na list"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/nup.py
+#: sheaf/nup.py
 msgid "16 pages per sheet"
 msgstr "16 strani na list"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Highlight"
 msgstr "Poudari"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Scalable Comment"
 msgstr "Prilagodljiv komentar"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Replace Selected Text"
 msgstr "Zamenjaj izbrano besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Text Box"
 msgstr "Polje z besedilom"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Rectangle/Square"
 msgstr "Pravokotnik/kvadrat"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Oval/Circle"
 msgstr "Oval/krog"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Line"
 msgstr "Črta"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/tools.py
+#: sheaf/properties.py sheaf/tools.py
 msgid "Polygon"
 msgstr "Mnogokotnik"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Polyline"
 msgstr "Lomljenka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Pencil"
 msgstr "Svinčnik"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Callout"
 msgstr "Oblaček"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Stamp"
 msgstr "Žig"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "File Attachment"
 msgstr "Datotečna priloga"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Review History"
 msgstr "Zgodovina pregleda"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Locked"
 msgstr "Zaklenjeno"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Make Properties Default"
 msgstr "Nastavi lastnosti kot privzete"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Icon"
 msgstr "Ikona"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/reader.py
+#: sheaf/properties.py sheaf/reader.py
 msgid "Style"
 msgstr "Slog"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "No Border"
 msgstr "Brez obrobe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Border Colour"
 msgstr "Barva obrobe"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Thickness"
 msgstr "Debelina"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Fill Colour"
 msgstr "Barva polnila"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Open Arrow"
 msgstr "Odprta puščica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Closed Arrow"
 msgstr "Zaprta puščica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Open Arrow (Reverse)"
 msgstr "Odprta puščica (obrnjena)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Closed Arrow (Reverse)"
 msgstr "Zaprta puščica (obrnjena)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Butt"
 msgstr "Prečna črta"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Diamond"
 msgstr "Romb"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Round"
 msgstr "Okroglo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Square"
 msgstr "Kvadrat"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Slash"
 msgstr "Poševnica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Start"
 msgstr "Začetek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "End"
 msgstr "Konec"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Line Ending"
 msgstr "Konec črte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Line Colour"
 msgstr "Barva črte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py pdfarranger_qt/toolstrip.py
+#: sheaf/properties.py sheaf/toolstrip.py
 msgid "Hairline"
 msgstr "Lasnica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 #, python-format
 msgid "%s Properties"
 msgstr "Lastnosti – %s"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Author"
 msgstr "Avtor"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "Date modified"
 msgstr "Datum spremembe"
 
-#: pdfarranger_qt/properties.py
+#: sheaf/properties.py
 msgid "The Review History lists any change of status for this comment."
 msgstr "Zgodovina pregleda navaja vsako spremembo stanja tega komentarja."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Bookmark Colour"
 msgstr "Barva zaznamka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Bookmark Here"
 msgstr "Dodaj zaznamek sem"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Child Bookmark Here"
 msgstr "Dodaj podrejeni zaznamek sem"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Re-home to This Page"
 msgstr "Preusmeri na to stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Rename"
 msgstr "Preimenuj"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Colour…"
 msgstr "Barva…"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Default Colour"
 msgstr "Privzeta barva"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Expand All Children"
 msgstr "Razširi vse podrejene"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Collapse All Children"
 msgstr "Strni vse podrejene"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete with Children"
 msgstr "Izbriši s podrejenimi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete Dangling Bookmarks"
 msgstr "Izbriši viseče zaznamke"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Nothing to read."
 msgstr "Ni ničesar za branje."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 #, python-brace-format
 msgid "Page {} of {}"
 msgstr "Stran {} od {}"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Move Bookmark"
 msgstr "Premakni zaznamek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "This bookmark's page is no longer in the document"
 msgstr "Strani tega zaznamka ni več v dokumentu"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "This bookmark does not point at a page"
 msgstr "Ta zaznamek ne kaže na nobeno stran"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Rename Bookmark"
 msgstr "Preimenuj zaznamek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Child Bookmark"
 msgstr "Dodaj podrejeni zaznamek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Add Bookmark"
 msgstr "Dodaj zaznamek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Bookmark Style"
 msgstr "Slog zaznamka"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Re-home Bookmark"
 msgstr "Preusmeri zaznamek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete Bookmark"
 msgstr "Izbriši zaznamek"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/reader.py
+#: sheaf/reader.py
 msgid "Delete Bookmark and Children"
 msgstr "Izbriši zaznamek in podrejene"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "This file cannot be read, even with recovery."
 msgstr "Te datoteke ni mogoče prebrati, niti z obnovitvijo."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "No damage found; the file reads cleanly."
 msgstr "Poškodb ni; datoteka se bere brez težav."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "Damaged, and recoverable."
 msgstr "Poškodovana, in jo je mogoče obnoviti."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/repair.py
+#: sheaf/repair.py
 msgid "The file cannot be read."
 msgstr "Datoteke ni mogoče prebrati."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Top left"
 msgstr "Zgoraj levo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Top centre"
 msgstr "Zgoraj na sredini"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Top right"
 msgstr "Zgoraj desno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Bottom left"
 msgstr "Spodaj levo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Bottom centre"
 msgstr "Spodaj na sredini"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamp.py
+#: sheaf/stamp.py
 msgid "Bottom right"
 msgstr "Spodaj desno"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Predefined"
 msgstr "Vnaprej določeni"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Resize"
 msgstr "Spremeni velikost"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Add Stamp"
 msgstr "Dodaj žig"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Text..."
 msgstr "Besedilo …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Image..."
 msgstr "Slika …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Import from PDF..."
 msgstr "Uvozi iz PDF …"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "Stamp with date and time"
 msgstr "Žig z datumom in uro"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/stamppalette.py
+#: sheaf/stamppalette.py
 msgid "New Text Stamp"
 msgstr "Nov besedilni žig"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/textpalette.py
+#: sheaf/textpalette.py
 msgid "Justify"
 msgstr "Obojestranska poravnava"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/textpalette.py
+#: sheaf/textpalette.py
 #, python-format
 msgid "%s (missing)"
 msgstr "%s (manjka)"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Pointer"
 msgstr "Kazalec"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Text markup"
 msgstr "Označevanje besedila"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Drawing"
 msgstr "Risanje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Select"
 msgstr "Izberi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Pan"
 msgstr "Premakni"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py pdfarranger_qt/toolstrip.py
+#: sheaf/tools.py sheaf/toolstrip.py
 msgid "Add a comment"
 msgstr "Dodaj komentar"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Add a scalable comment"
 msgstr "Dodaj prilagodljiv komentar"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Replace selected text"
 msgstr "Zamenjaj izbrano besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Insert text"
 msgstr "Vstavi besedilo"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Add text comment"
 msgstr "Dodaj besedilno polje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Attach file"
 msgstr "Pripni datoteko"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Draw"
 msgstr "Riši"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Arrow"
 msgstr "Puščica"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Text callout"
 msgstr "Besedilni oblaček"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Cloud"
 msgstr "Oblak"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Connected lines"
 msgstr "Povezane črte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/tools.py
+#: sheaf/tools.py
 msgid "Stamps palette"
 msgstr "Paleta žigov"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "Line Thickness"
 msgstr "Debelina črte"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "No Colour"
 msgstr "Brez barve"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "Swatches"
 msgstr "Vzorci"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "More Colours"
 msgstr "Več barv"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 msgid "Done"
 msgstr "Končano"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/toolstrip.py
+#: sheaf/toolstrip.py
 #, python-format
 msgid "The colour in use, %s, is not one of these swatches."
 msgstr "Uporabljena barva, %s, ni noben od teh vzorcev."
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Viewer default"
 msgstr "Privzeto v pregledovalniku"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "No side panel"
 msgstr "Brez stranskega pulta"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Bookmarks panel"
 msgstr "Pult zaznamkov"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Page thumbnails"
 msgstr "Sličice strani"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Continuous scroll"
 msgstr "Zvezno drsenje"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Two pages, odd on the left"
 msgstr "Dve strani, lihe na levi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Two pages, odd on the right"
 msgstr "Dve strani, lihe na desni"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Facing pages, odd on the left"
 msgstr "Dvojna stran, lihe na levi"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Facing pages, odd on the right"
 msgstr "Dvojna stran, lihe na desni"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Hide the viewer's toolbar"
 msgstr "Skrij orodno vrstico pregledovalnika"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Hide the viewer's menu bar"
 msgstr "Skrij menijsko vrstico pregledovalnika"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Centre the window on screen"
 msgstr "Postavi okno na sredino zaslona"
 
 # machine translation, unreviewed
-#: pdfarranger_qt/viewer.py
+#: sheaf/viewer.py
 msgid "Show the title rather than the filename"
 msgstr "Pokaži naslov namesto imena datoteke"
 

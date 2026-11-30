@@ -23,16 +23,16 @@
 # else could link against a bundled Qt anyway. The FHS blesses /opt for exactly
 # this: self-contained add-on packages.
 #
-# The desktop entry says Exec=pdfarranger-qt, which resolves through PATH to the
+# The desktop entry says Exec=sheaf, which resolves through PATH to the
 # wrapper, so it is installed unchanged. Its MimeType= line needs no scriptlet:
 # desktop-file-utils registers a trigger on /usr/share/applications on both
 # Debian- and RPM-derived systems, so the association is picked up on install.
 #
 # Usage:
-#   make_linux_package --name pdfarranger-qt --stem pdfarranger-qt \
-#                      --version 0.1.0.42 --payload dist/pdfarranger-qt \
-#                      --binary pdfarranger-qt \
-#                      --desktop packaging/pdfarranger-qt.desktop \
+#   make_linux_package --name sheaf --stem sheaf \
+#                      --version 0.1.0.42 --payload dist/sheaf \
+#                      --binary sheaf \
+#                      --desktop packaging/sheaf.desktop \
 #                      --icon data/icons/.../pdfarranger.png --icon-size 256x256 \
 #                      --summary "One line" --description "Longer prose." \
 #                      --copyright COPYING \
@@ -52,7 +52,7 @@ SUMMARY= DESCRIPTION= OUTDIR= FORMATS=deb,rpm COPYRIGHT=
 ICON_SIZE=512x512
 MAINTAINER="David Smith <dws@dolcesfogato.com>"
 LICENSE="GPL-3.0-or-later"
-URL="https://github.com/dwsdolce/pdfarranger-qt"
+URL="https://github.com/dwsdolce/sheaf"
 ENVS=()
 
 while [ $# -gt 0 ]; do
@@ -162,10 +162,10 @@ if [ -n "$COPYRIGHT" ]; then
     cp "$COPYRIGHT" "$STAGE/usr/share/doc/$NAME/copyright"
 else
     cat > "$STAGE/usr/share/doc/$NAME/copyright" <<EOF
-Upstream-Name: PDF Arranger Qt
+Upstream-Name: Sheaf
 Source: $URL
 
-Copyright (C) 2026 pdfarranger-qt contributors.
+Copyright (C) 2026 Sheaf contributors.
 License: $LICENSE
 EOF
 fi

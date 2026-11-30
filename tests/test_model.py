@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -21,8 +21,8 @@ import os
 import pikepdf
 from support import TEST_PDF, QtDocumentTestCase
 
-from pdfarranger_qt.core import Dims, Sides
-from pdfarranger_qt.export import export
+from sheaf.core import Dims, Sides
+from sheaf.export import export
 
 
 class TestUndo(QtDocumentTestCase):
@@ -163,8 +163,8 @@ class TestPageOperations(QtDocumentTestCase):
         self.assertGreaterEqual(min(size), 72 - 0.001)
 
     def test_scale_moves_layers_with_the_page(self):
-        from pdfarranger_qt.core import OVERLAY
-        from pdfarranger_qt.layers import entry_from_page, layer_stacks_from_entries, paste_as_layer
+        from sheaf.core import OVERLAY
+        from sheaf.layers import entry_from_page, layer_stacks_from_entries, paste_as_layer
 
         dest, src = self.model.pages[0], self.model.pages[1]
         stacks = layer_stacks_from_entries([entry_from_page(src)], OVERLAY, self.docs)

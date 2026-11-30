@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -267,7 +267,7 @@ def signature_widgets_export_rewrites(pdf):
     otherwise goes, which is what all four signed documents in the validation
     corpus do: an invisible signature has no mark to keep.
     """
-    from pdfarranger_qt.export import _field_kind, _has_drawing, _is_signed_field
+    from sheaf.export import _field_kind, _has_drawing, _is_signed_field
 
     stamps = gone = 0
     for page in pdf.pages:
@@ -286,8 +286,8 @@ def signature_widgets_export_rewrites(pdf):
 
 def exported(path):
     """Run one document through the real export and reopen the result."""
-    from pdfarranger_qt.core import DocumentSet
-    from pdfarranger_qt.export import get_in_memory_pdf
+    from sheaf.core import DocumentSet
+    from sheaf.export import get_in_memory_pdf
 
     docs = DocumentSet()
     try:
@@ -393,7 +393,7 @@ class TestAnUnsignedSignatureFieldIsLeftAlone(unittest.TestCase):
     path = os.path.join(FIXTURES, "markup.pdf")
 
     def widgets(self, pdf):
-        from pdfarranger_qt.export import _field_kind
+        from sheaf.export import _field_kind
 
         return [(index, annot)
                 for index, page in enumerate(pdf.pages)
@@ -436,7 +436,7 @@ class TestAnUnsignedSignatureFieldIsLeftAlone(unittest.TestCase):
 
     def test_the_fields_are_still_in_the_form(self):
         """A widget whose field is missing from /Fields is not fillable."""
-        from pdfarranger_qt.export import _root_field
+        from sheaf.export import _root_field
 
         with exported(self.path) as out:
             surviving = {
@@ -447,7 +447,7 @@ class TestAnUnsignedSignatureFieldIsLeftAlone(unittest.TestCase):
 
     def test_the_document_is_still_not_signed(self):
         """Keeping the placeholder must not amount to claiming a signature."""
-        from pdfarranger_qt import forms
+        from sheaf import forms
 
         with exported(self.path) as out:
             self.assertEqual(forms.signatures_in(out), [])

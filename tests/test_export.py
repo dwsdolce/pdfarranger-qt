@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -22,8 +22,8 @@ import unittest
 import pikepdf
 from support import QtDocumentTestCase, temp_path
 
-from pdfarranger_qt.core import Dims, Sides
-from pdfarranger_qt.export import export
+from sheaf.core import Dims, Sides
+from sheaf.export import export
 
 
 class TestExport(QtDocumentTestCase):
@@ -121,8 +121,8 @@ class TestHideAtExport(QtDocumentTestCase):
 
 class TestInMemoryPdf(QtDocumentTestCase):
     def test_round_trips_through_a_qpdfdocument(self):
-        from pdfarranger_qt.export import get_in_memory_pdf
-        from pdfarranger_qt.render import MemoryDocument
+        from sheaf.export import get_in_memory_pdf
+        from sheaf.render import MemoryDocument
 
         data = get_in_memory_pdf(self.model.pages, self.docs.files_for_export())
         self.assertTrue(data.startswith(b"%PDF"))
@@ -132,8 +132,8 @@ class TestInMemoryPdf(QtDocumentTestCase):
 
     def test_reflects_edits_not_the_source(self):
         """The point of the helper: it renders the edited document."""
-        from pdfarranger_qt.export import get_in_memory_pdf
-        from pdfarranger_qt.render import MemoryDocument
+        from sheaf.export import get_in_memory_pdf
+        from sheaf.render import MemoryDocument
 
         self.model.rotate([0], 90)
         data = get_in_memory_pdf(self.model.pages[:1], self.docs.files_for_export())
@@ -142,7 +142,7 @@ class TestInMemoryPdf(QtDocumentTestCase):
             self.assertGreater(size.width(), size.height(), "rotation not applied")
 
     def test_only_opens_referenced_documents(self):
-        from pdfarranger_qt.export import get_in_memory_pdf
+        from sheaf.export import get_in_memory_pdf
 
         self.docs.get_blank_doc(Dims(200, 200))  # a second, unreferenced document
         data = get_in_memory_pdf(self.model.pages, self.docs.files_for_export())
@@ -155,7 +155,7 @@ class TestExportJobPath(QtDocumentTestCase):
         return os.path.join(tempfile.mkdtemp(), name)
 
     def test_job_path_produces_the_same_page_count(self):
-        from pdfarranger_qt.export import HAS_PIKEPDF8
+        from sheaf.export import HAS_PIKEPDF8
 
         if not HAS_PIKEPDF8:
             self.skipTest("pikepdf < 8")
@@ -166,7 +166,7 @@ class TestExportJobPath(QtDocumentTestCase):
             self.assertEqual(len(pdf.pages), 2)
 
     def test_job_path_applies_rotation(self):
-        from pdfarranger_qt.export import HAS_PIKEPDF8
+        from sheaf.export import HAS_PIKEPDF8
 
         if not HAS_PIKEPDF8:
             self.skipTest("pikepdf < 8")
@@ -178,7 +178,7 @@ class TestExportJobPath(QtDocumentTestCase):
             self.assertEqual(int(pdf.pages[0].obj.get("/Rotate", 0)), 90)
 
     def test_both_paths_agree_on_page_count(self):
-        from pdfarranger_qt.export import HAS_PIKEPDF8
+        from sheaf.export import HAS_PIKEPDF8
 
         if not HAS_PIKEPDF8:
             self.skipTest("pikepdf < 8")
@@ -224,7 +224,7 @@ class TestThePageTreeIsBalanced(unittest.TestCase):
         return pdf
 
     def test_a_long_document_gets_a_tree(self):
-        from pdfarranger_qt.export import balance_page_tree
+        from sheaf.export import balance_page_tree
 
         pdf = self.document()
         self.assertEqual(self.shape(pdf)["widest"], 95, "qpdf starts flat")
@@ -236,7 +236,7 @@ class TestThePageTreeIsBalanced(unittest.TestCase):
 
     def test_the_pages_stay_in_order(self):
         """The one thing a tree rewrite must not get wrong."""
-        from pdfarranger_qt.export import balance_page_tree
+        from sheaf.export import balance_page_tree
 
         pdf = self.document(pages=0)
         for number in range(40):
@@ -247,7 +247,7 @@ class TestThePageTreeIsBalanced(unittest.TestCase):
                          list(range(40)))
 
     def test_every_node_counts_the_leaves_below_it(self):
-        from pdfarranger_qt.export import balance_page_tree
+        from sheaf.export import balance_page_tree
 
         pdf = self.document()
         balance_page_tree(pdf)
@@ -263,7 +263,7 @@ class TestThePageTreeIsBalanced(unittest.TestCase):
         self.assertEqual(check(pdf.Root.Pages), 95)
 
     def test_every_page_knows_its_parent(self):
-        from pdfarranger_qt.export import balance_page_tree
+        from sheaf.export import balance_page_tree
 
         pdf = self.document()
         balance_page_tree(pdf)
@@ -271,7 +271,7 @@ class TestThePageTreeIsBalanced(unittest.TestCase):
             self.assertIn("/Parent", page.obj)
 
     def test_a_short_document_is_left_alone(self):
-        from pdfarranger_qt.export import balance_page_tree
+        from sheaf.export import balance_page_tree
 
         pdf = self.document(pages=6)
         balance_page_tree(pdf)
@@ -279,7 +279,7 @@ class TestThePageTreeIsBalanced(unittest.TestCase):
 
     def test_it_survives_the_write(self):
         """qpdf flattens the tree it builds; it keeps one that is given to it."""
-        from pdfarranger_qt.export import balance_page_tree
+        from sheaf.export import balance_page_tree
 
         pdf = self.document()
         balance_page_tree(pdf)
@@ -292,7 +292,7 @@ class TestThePageTreeIsBalanced(unittest.TestCase):
 
     def test_inherited_attributes_still_resolve(self):
         """The new nodes define none, so inheritance passes through them."""
-        from pdfarranger_qt.export import balance_page_tree
+        from sheaf.export import balance_page_tree
 
         pdf = self.document()
         for page in pdf.pages:

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -30,7 +30,7 @@ import unittest
 import pikepdf
 from support import FIXTURES, settle
 
-from pdfarranger_qt import markup
+from sheaf import markup
 
 PDF = os.path.join(FIXTURES, "markup.pdf")
 #: A highlight over a run of thirteen lines, made in Acrobat. `markup.pdf`
@@ -277,7 +277,7 @@ class TestADeletedMarkLeavesTheFile(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         self.docs = DocumentSet()
         self.pages = self.docs.add_file(RUN)
@@ -285,7 +285,7 @@ class TestADeletedMarkLeavesTheFile(unittest.TestCase):
             self.marks = [m for m in markup.marks_in(pdf) if m.page == 1]
 
     def written(self, going):
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         edits = markup.MarkEdits()
         for mark in going:
@@ -478,7 +478,7 @@ class TestItReachesTheSavedFile(unittest.TestCase):
     """Export rewrites three keys and leaves the rest of the dictionary."""
 
     def setUp(self):
-        from pdfarranger_qt.core import DocumentSet
+        from sheaf.core import DocumentSet
 
         self.docs = DocumentSet()
         self.pages = self.docs.add_file(PDF)
@@ -487,7 +487,7 @@ class TestItReachesTheSavedFile(unittest.TestCase):
                 m for m in markup.marks_in(pdf) if m.page == 1)
 
     def saved(self, edits):
-        from pdfarranger_qt.export import export
+        from sheaf.export import export
 
         out = io.BytesIO()
         export(self.docs.files_for_export(), list(self.pages), {}, [out],
@@ -557,7 +557,7 @@ class ColourCase(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 800)
@@ -620,7 +620,7 @@ class TestTheSwatchInTheTail(ColourCase):
                         "a selected mark has attributes to show")
 
     def test_with_nothing_selected_it_arms_the_next_mark(self):
-        from pdfarranger_qt import markup as m
+        from sheaf import markup as m
 
         self.strip.arm("highlight")
         self.canvas.select_mark(None)
@@ -816,8 +816,8 @@ class TestEachToolKeepsItsOwnColour(ColourCase):
                                  tuple(round(v, 4) for v in made))
 
     def test_each_starts_in_what_its_declaration_names(self):
-        from pdfarranger_qt import markup as m
-        from pdfarranger_qt import tools
+        from sheaf import markup as m
+        from sheaf import tools
 
         for tool in ("highlight", "underline", "strikethrough"):
             with self.subTest(tool=tool):

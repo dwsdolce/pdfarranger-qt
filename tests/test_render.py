@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -20,8 +20,8 @@ import unittest
 
 from support import QtDocumentTestCase
 
-from pdfarranger_qt.core import Sides
-from pdfarranger_qt.render import ThumbnailCache
+from sheaf.core import Sides
+from sheaf.render import ThumbnailCache
 
 
 class TestCache(unittest.TestCase):
@@ -127,7 +127,7 @@ class TestCompositedThumbnails(QtDocumentTestCase):
         self.assertEqual(self.colours(image), {"red"})
 
     def test_an_nup_sheet_shows_the_pages_tiled_onto_it(self):
-        from pdfarranger_qt import nup
+        from sheaf import nup
 
         sheets = nup.generate(self.model.pages, 2, 1, self.docs)
         self.assertEqual(len(sheets), 1)
@@ -136,21 +136,21 @@ class TestCompositedThumbnails(QtDocumentTestCase):
                          "the tiled pages are missing from the thumbnail")
 
     def test_a_four_up_sheet_shows_all_four(self):
-        from pdfarranger_qt import nup
+        from sheaf import nup
 
         image = self.thumbnail(nup.generate(self.four_pages(), 2, 2, self.docs))
         self.assertEqual(self.colours(image), {"red", "green"})
 
     def test_a_booklet_sheet_is_not_blank_either(self):
         """Pre-existing: imposition has produced layer-only sheets since phase 2."""
-        from pdfarranger_qt import booklet
+        from sheaf import booklet
 
         image = self.thumbnail(booklet.generate(self.model.pages, self.docs))
         self.assertTrue(self.colours(image), "the booklet sheet drew as blank")
 
     def test_the_key_changes_when_a_layer_is_added(self):
         """Otherwise the cache keeps answering with the pre-layer bitmap."""
-        from pdfarranger_qt import stamp
+        from sheaf import stamp
 
         page = self.model.pages[0]
         before = page.render_key(120)
@@ -159,7 +159,7 @@ class TestCompositedThumbnails(QtDocumentTestCase):
 
     def test_the_key_is_still_hashable(self):
         """It is a dict key in the cache; an unhashable member breaks every lookup."""
-        from pdfarranger_qt import nup
+        from sheaf import nup
 
         sheet = nup.generate(self.model.pages, 2, 1, self.docs)[0]
         self.assertIsInstance(hash(sheet.render_key(120)), int)
@@ -186,20 +186,20 @@ class TestTheExitNet(unittest.TestCase):
     """
 
     def renderer(self):
-        from pdfarranger_qt.render import Renderer
+        from sheaf.render import Renderer
 
         made = Renderer(name="test-exit-net")
         self.addCleanup(made.shutdown)
         return made
 
     def test_a_live_renderer_is_known_to_the_net(self):
-        from pdfarranger_qt import render
+        from sheaf import render
 
         made = self.renderer()
         self.assertIn(made, render._live)
 
     def test_shutting_down_takes_it_off_the_list(self):
-        from pdfarranger_qt import render
+        from sheaf import render
 
         made = self.renderer()
         made.shutdown()
@@ -213,7 +213,7 @@ class TestTheExitNet(unittest.TestCase):
         made.shutdown()          # must not block on a thread that has gone
 
     def test_the_net_joins_a_thread_nobody_stopped(self):
-        from pdfarranger_qt import render
+        from sheaf import render
 
         made = self.renderer()
         self.assertTrue(made._thread.isRunning())
@@ -232,7 +232,7 @@ class TestTheExitNet(unittest.TestCase):
         """
         import atexit
 
-        from pdfarranger_qt import render
+        from sheaf import render
 
         self.addCleanup(atexit.register, render._stop_stragglers)
         before = atexit._ncallbacks()
@@ -252,13 +252,13 @@ class TestTheExitNet(unittest.TestCase):
         program = (
             "import os, sys\n"
             "os.environ['QT_QPA_PLATFORM'] = 'offscreen'\n"
-            "os.environ['PDFARRANGER_QT_TEST_SETTINGS'] = '1'\n"
+            "os.environ['SHEAF_TEST_SETTINGS'] = '1'\n"
             "os.environ['PYTEST_CURRENT_TEST'] = 'exit-net'\n"
             f"sys.path.insert(0, {HERE!r})\n"
             "from PySide6.QtWidgets import QApplication\n"
             "app = QApplication([])\n"
             "from support import settle\n"
-            "from pdfarranger_qt.mainwindow import MainWindow\n"
+            "from sheaf.mainwindow import MainWindow\n"
             "win = MainWindow()\n"
             "win.show()\n"
             f"win.open_paths([{TEXT_PDF!r}])\n"

@@ -8,8 +8,8 @@
 #   packaging/build_mac --allow-drift   # build despite catalogue drift
 #
 # Produces:
-#   dist/PDF Arranger Qt.app
-#   PDF_Arranger_Qt_V<version>.dmg   (or .pkg)
+#   dist/Sheaf.app
+#   Sheaf_V<version>.dmg   (or .pkg)
 #
 # Signing and notarisation are opt-in, because an unsigned build is perfectly
 # usable locally and this repository is public - no Developer ID is baked in.
@@ -19,7 +19,7 @@
 #   export INSTALLER_IDENTITY="Developer ID Installer: Your Name (TEAMID)"
 #   export NOTARY_PROFILE="notarytool-profile"
 #
-# CODESIGN_IDENTITY is also read by packaging/pdfarranger-qt.spec, so the app
+# CODESIGN_IDENTITY is also read by packaging/sheaf.spec, so the app
 # inside the image is signed as well as the image itself.
 #
 # Requires create-dmg for the dmg format (brew install create-dmg) and a venv
@@ -123,7 +123,7 @@ fi
 #===============================================
 # Generate version_build from the git commit count
 #===============================================
-# Writes pdfarranger_qt/version_build, which the spec bundles so the
+# Writes sheaf/version_build, which the spec bundles so the
 # frozen app can report a build number without git.
 python tools/gen_version_build.py
 if [ $? -ne 0 ]; then
@@ -142,7 +142,7 @@ echo "Creating installer for version ${VERSION}"
 #===============================================
 # Run pyinstaller
 #===============================================
-pyinstaller -y packaging/pdfarranger-qt.spec
+pyinstaller -y packaging/sheaf.spec
 if [ $? -ne 0 ]; then
     echo "Running pyinstaller failed"
     exit 1
@@ -150,28 +150,28 @@ fi
 
 # COLLECT leaves the plain bundle directory next to the .app; only the .app
 # should end up in the image.
-echo "Removing dist/pdfarranger-qt"
-rm -rf dist/pdfarranger-qt
+echo "Removing dist/sheaf"
+rm -rf dist/sheaf
 
 #===============================================
 # Create the format.
 #===============================================
 echo "Creating the ${format}"
-installer_name="PDF_Arranger_Qt_V${VERSION}.${format}"
+installer_name="Sheaf_V${VERSION}.${format}"
 test -f $installer_name && rm $installer_name
 
 if [[ $format == "dmg" ]]
 then
     create-dmg \
-        --volname "PDF Arranger Qt $VERSION Install" \
+        --volname "Sheaf $VERSION Install" \
         --window-pos 1 1 \
         --window-size 640 400 \
         --icon-size 110 \
-        --icon "PDF Arranger Qt.app" 160 180 \
+        --icon "Sheaf.app" 160 180 \
         --app-drop-link 460 180 \
-        --hide-extension "PDF Arranger Qt.app" \
+        --hide-extension "Sheaf.app" \
         --format ULFO \
-        --volicon "build/pdfarranger-qt.icns" \
+        --volicon "build/sheaf.icns" \
         $installer_name \
         "dist/"
 else
@@ -183,12 +183,12 @@ else
     rm -rf packages
     mkdir packages
     pkgbuild --root ./dist \
-        --identifier "com.dolcesfogato.pdfarranger-qt" \
+        --identifier "com.dolcesfogato.sheaf" \
         --version "${VERSION}" \
         --install-location "/Applications" \
-        packages/PdfArrangerQt.pkg
+        packages/Sheaf.pkg
     productbuild --package-path ./packages \
-        --package packages/PdfArrangerQt.pkg \
+        --package packages/Sheaf.pkg \
         --sign "$INSTALLER_IDENTITY" \
         $installer_name
 fi

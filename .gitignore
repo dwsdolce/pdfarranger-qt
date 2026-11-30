@@ -23,7 +23,7 @@ installer/
 
 # Stamped from the git commit count at build time by tools/gen_version_build.py.
 # Generated rather than committed, so it can never disagree with the checkout.
-pdfarranger_qt/version_build
+sheaf/version_build
 
 # Test and tool caches
 .pytest_cache/

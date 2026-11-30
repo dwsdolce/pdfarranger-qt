@@ -18,7 +18,7 @@ from unittest.mock import patch
 import pikepdf
 import pytest
 
-from pdfarranger_qt.exporter_outlines import rebuild_outlines, write_named_dests
+from sheaf.exporter_outlines import rebuild_outlines, write_named_dests
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -695,7 +695,7 @@ class TestEdgeCases:
         pages = [Row(1, 1)]
 
         with patch(
-            "pdfarranger_qt.exporter_outlines.OutlineCopier.copy_item",
+            "sheaf.exporter_outlines.OutlineCopier.copy_item",
             side_effect=pikepdf.PdfError("Corrupted Tree!"),
         ):
             with pytest.warns(

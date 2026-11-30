@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -290,8 +290,8 @@ class TestMnemonicsAreUniqueInAMenu(CatalogueTestCase):
 
         from PySide6.QtWidgets import QMenu
 
-        from pdfarranger_qt import i18n
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf import i18n
+        from sheaf.mainwindow import MainWindow
 
         # "xx" has no catalogue, so it is how the untranslated msgids are asked
         # for -- the English baseline.
@@ -366,7 +366,7 @@ class TestEveryCatalogueCompiles(CatalogueTestCase):
             self.skipTest("catalogues not compiled (run tools/build_mo.py)")
         missing = [lang for lang in self.languages
                    if not os.path.isfile(os.path.join(
-                       built, lang, "LC_MESSAGES", "pdfarranger.mo"))]
+                       built, lang, "LC_MESSAGES", "sheaf.mo"))]
         self.assertEqual(missing, [], "these have no compiled catalogue")
 
 
@@ -386,7 +386,7 @@ class TestTheCompiledTreeIsCurrent(CatalogueTestCase):
         stale = []
         for language in self.languages:
             source = os.path.join(PO, f"{language}.po")
-            compiled = os.path.join(built, language, "LC_MESSAGES", "pdfarranger.mo")
+            compiled = os.path.join(built, language, "LC_MESSAGES", "sheaf.mo")
             if (os.path.isfile(compiled)
                     and os.path.getmtime(source) > os.path.getmtime(compiled) + 1):
                 stale.append(language)
@@ -414,7 +414,7 @@ class TestThePreferenceOffersWhatExists(CatalogueTestCase):
     """
 
     def offered(self):
-        from pdfarranger_qt.dialogs import languages
+        from sheaf.dialogs import languages
 
         return languages()
 
@@ -469,7 +469,7 @@ class TestThePreferenceOffersWhatExists(CatalogueTestCase):
         """
         from PySide6.QtCore import QLocale
 
-        from pdfarranger_qt.dialogs import _NAME_OVERRIDES
+        from sheaf.dialogs import _NAME_OVERRIDES
 
         pointless = {}
         for code, name in _NAME_OVERRIDES.items():
@@ -486,7 +486,7 @@ class TestThePreferenceOffersWhatExists(CatalogueTestCase):
         """
         if not os.path.isdir(os.path.join(ROOT, "build", "mo")):
             self.skipTest("catalogues not compiled (run tools/build_mo.py)")
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         try:
             for code, _name in self.offered():
@@ -676,8 +676,8 @@ class TestTheGuideReadsTheRightWay(CatalogueTestCase):
         from PySide6.QtCore import Qt
         from PySide6.QtWidgets import QApplication
 
-        from pdfarranger_qt import app as appmod
-        from pdfarranger_qt import dialogs, i18n
+        from sheaf import app as appmod
+        from sheaf import dialogs, i18n
 
         application = QApplication.instance()
         rtl = set(self.rtl_languages())
@@ -706,7 +706,7 @@ class TestTheGuideReadsTheRightWay(CatalogueTestCase):
         the first version of this read the source and failed on the *comment*
         explaining why the attribute had been removed.
         """
-        from pdfarranger_qt import dialogs
+        from sheaf import dialogs
 
         self.assertNotIn("align=", dialogs.HelpDialog._html(),
                          "a hardcoded alignment in the guide will read wrong "

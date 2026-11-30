@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -46,14 +46,14 @@ class TestPackaging(unittest.TestCase):
 
     def test_entry_point_resolves(self):
         data = self.pyproject()
-        target = data["project"]["gui-scripts"]["pdfarranger-qt"]
+        target = data["project"]["gui-scripts"]["sheaf"]
         module, _sep, function = target.partition(":")
         imported = __import__(module, fromlist=[function])
         self.assertTrue(callable(getattr(imported, function)))
 
     def test_version_matches_the_package(self):
         """Two places declare the version; they must not drift apart."""
-        from pdfarranger_qt import __version__
+        from sheaf import __version__
 
         self.assertEqual(self.pyproject()["project"]["version"], __version__)
 
@@ -77,16 +77,16 @@ class TestPackaging(unittest.TestCase):
         "Notepad". It once held "Merge, split, rearrange, rotate and crop PDF
         documents", which is what the "Open with" menu then offered.
         """
-        from pdfarranger_qt import APP_NAME
+        from sheaf import APP_NAME
 
-        spec = self.packaging_file("pdfarranger-qt.spec")
+        spec = self.packaging_file("sheaf.spec")
         self.assertIn(f'StringStruct("FileDescription", "{APP_NAME}")', spec)
 
     def test_the_open_with_entry_is_named_too(self):
         """Explorer prefers FriendlyAppName, and falls back to the exe's."""
-        from pdfarranger_qt import APP_NAME
+        from sheaf import APP_NAME
 
-        setup = self.packaging_file("pdfarranger-qt.iss")
+        setup = self.packaging_file("sheaf.iss")
         self.assertIn(f'#define MyAppName "{APP_NAME}"', setup)
         self.assertEqual(setup.count('ValueName: "FriendlyAppName"'), 2,
                          "both the ProgId and the exe need naming")
@@ -98,7 +98,7 @@ class TestPackaging(unittest.TestCase):
 
     def test_project_url_matches_the_package(self):
         """Help > Project on GitHub and pyproject must point at one place."""
-        from pdfarranger_qt import PROJECT_URL
+        from sheaf import PROJECT_URL
 
         self.assertEqual(self.pyproject()["project"]["urls"]["Homepage"], PROJECT_URL)
 
@@ -136,4 +136,4 @@ class TestPackaging(unittest.TestCase):
         """The GTK package must not be swept into the wheel."""
         data = self.pyproject()
         include = data["tool"]["setuptools"]["packages"]["find"]["include"]
-        self.assertEqual(include, ["pdfarranger_qt*"])
+        self.assertEqual(include, ["sheaf*"])

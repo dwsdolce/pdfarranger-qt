@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -32,7 +32,7 @@ class TestDragReorder(unittest.TestCase):
     def setUp(self):
         from PySide6.QtCore import QPointF
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.QPointF = QPointF
         self.win = MainWindow()
@@ -174,7 +174,7 @@ class TestRubberBandScroll(unittest.TestCase):
     """Scrolling with the button held keeps extending the rubber band."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(700, 500)
@@ -246,7 +246,7 @@ class TestLayout(unittest.TestCase):
     """Cell geometry has to follow the pages when a page changes shape."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1100, 760)
@@ -331,9 +331,9 @@ class TestRenderingFollowsTheScreen(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.core import Dims, Page
-        from pdfarranger_qt.model import PageListModel
-        from pdfarranger_qt.render import Renderer
+        from sheaf.core import Dims, Page
+        from sheaf.model import PageListModel
+        from sheaf.render import Renderer
 
         self.renderer = Renderer()
         self.addCleanup(self.renderer.shutdown)
@@ -368,7 +368,7 @@ class TestRenderingFollowsTheScreen(unittest.TestCase):
         self.assertEqual(self.model.device_ratio, 1.0)
 
     def test_the_view_follows_the_screen_it_is_on(self):
-        from pdfarranger_qt.view import PageView
+        from sheaf.view import PageView
 
         class Scaled(PageView):
             def devicePixelRatioF(self):
@@ -384,7 +384,7 @@ class TestTheReaderRendersInDevicePixels(unittest.TestCase):
     def test_the_page_size_asked_for_is_scaled(self):
         from PySide6.QtCore import QRectF
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         rect = QRectF(0, 0, 790, 1022)
         self.assertEqual(PageCanvas._device_size(rect, 1.0).width(), 790)
@@ -394,7 +394,7 @@ class TestTheReaderRendersInDevicePixels(unittest.TestCase):
     def test_a_degenerate_rectangle_still_asks_for_a_pixel(self):
         from PySide6.QtCore import QRectF
 
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         size = PageCanvas._device_size(QRectF(0, 0, 0, 0), 1.5)
         self.assertEqual((size.width(), size.height()), (1, 1))

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -15,11 +15,11 @@
 # with this program; if not, write to the Free Software Foundation, Inc.,
 # 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
 
-"""Write the git commit count to ``pdfarranger_qt/version_build``.
+"""Write the git commit count to ``sheaf/version_build``.
 
 The build number is `git rev-list --count HEAD` -- monotonic, needs nothing
 typed by hand, and identifies the exact commit an installer was cut from.
-Combined with the base version in ``pdfarranger_qt/__init__.py`` it gives the
+Combined with the base version in ``sheaf/__init__.py`` it gives the
 four-part version Windows wants: 0.1.0.37.
 
 The generated file is deliberately not committed. In a source checkout the
@@ -44,9 +44,9 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 #: Just the build number. Bundled into the frozen app and read back at runtime.
-TARGET = ROOT / "pdfarranger_qt" / "version_build"
+TARGET = ROOT / "sheaf" / "version_build"
 
-#: The full four-part version, read by packaging/pdfarranger-qt.iss.
+#: The full four-part version, read by packaging/sheaf.iss.
 #: A file rather than an ISCC /D argument because Git Bash rewrites anything
 #: that looks like a Unix path, so /DMyAppVersion=... arrives mangled there
 #: while the // escape that fixes it is passed through literally by Cygwin.
@@ -70,10 +70,10 @@ def commit_count() -> str:
 
 def base_version() -> str:
     """The version from the package, which is its single source."""
-    source = (ROOT / "pdfarranger_qt" / "__init__.py").read_text(encoding="utf-8")
+    source = (ROOT / "sheaf" / "__init__.py").read_text(encoding="utf-8")
     match = re.search(r'^__version__ = "([^"]+)"', source, re.M)
     if not match:
-        sys.exit("gen_version_build: no __version__ in pdfarranger_qt/__init__.py")
+        sys.exit("gen_version_build: no __version__ in sheaf/__init__.py")
     return match.group(1)
 
 

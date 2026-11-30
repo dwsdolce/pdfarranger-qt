@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Update translation files, after updating pdfarranger.pot
+# Update translation files, after updating sheaf.pot
 #   - all translation files if no argument is passed
 #   - $1.po if an argument is passed (for example `updatepo.sh fr` for french locale)
 
@@ -27,11 +27,11 @@
 cd "$(dirname "$0")/.."
 
 updatepo() {
-  msgmerge --backup none -U "$1" po/pdfarranger.pot
+  msgmerge --backup none -U "$1" po/sheaf.pot
   msgattrib --no-obsolete --clear-fuzzy --empty -o "$1" "$1"
 }
 
-# Make sure pdfarranger.pot is up-to-date
+# Make sure sheaf.pot is up-to-date
 po/genpot.sh
 
 if [[ "$1" = "" ]]; then
@@ -55,7 +55,7 @@ else
     read -r -p "Would you like to create new translation locale $1? [y/N] " response
     case "$response" in
       [yY][eE][sS]|[yY]) 
-        cp po/pdfarranger.pot "po/$1.po"
+        cp po/sheaf.pot "po/$1.po"
         ;;
       *)
         echo "Unknown translation: $1"
@@ -63,6 +63,6 @@ else
         ;;
     esac
   fi
-  # changes to pdfarranger.pot shall only be commited if regenerating for all locales
-  git restore po/pdfarranger.pot
+  # changes to sheaf.pot shall only be commited if regenerating for all locales
+  git restore po/sheaf.pot
 fi

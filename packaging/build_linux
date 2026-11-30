@@ -9,10 +9,10 @@
 #   packaging/build_linux help
 #
 # Produces:
-#   dist/pdfarranger-qt/                              the PyInstaller bundle
-#   dist/pdfarranger-qt-<version>-<arch>.AppImage
-#   dist/pdfarranger-qt-<version>-<arch>.deb
-#   dist/pdfarranger-qt-<version>-<arch>.rpm
+#   dist/sheaf/                              the PyInstaller bundle
+#   dist/sheaf-<version>-<arch>.AppImage
+#   dist/sheaf-<version>-<arch>.deb
+#   dist/sheaf-<version>-<arch>.rpm
 #
 # The .deb and .rpm install the PyInstaller bundle under /opt - see
 # packaging/make_linux_package. They need dpkg-deb and rpmbuild respectively;
@@ -28,7 +28,7 @@ cd "$(dirname "$0")/.."
 
 usage() {
     echo "build_linux [app|appimage|deb|rpm] [--allow-drift]"
-    echo "  app  build only, runnable from dist/pdfarranger-qt/pdfarranger-qt"
+    echo "  app  build only, runnable from dist/sheaf/sheaf"
     echo "  the rest are package formats, comma-separated;"
     echo "  the default is appimage,deb,rpm"
 }
@@ -104,7 +104,7 @@ fi
 #===============================================
 # Generate version_build from the git commit count
 #===============================================
-# Writes pdfarranger_qt/version_build, which the spec bundles so the
+# Writes sheaf/version_build, which the spec bundles so the
 # frozen app can report a build number without git.
 python tools/gen_version_build.py
 if [ $? -ne 0 ]; then
@@ -123,7 +123,7 @@ echo "Building version ${VERSION}"
 #===============================================
 # Run pyinstaller
 #===============================================
-pyinstaller -y packaging/pdfarranger-qt.spec
+pyinstaller -y packaging/sheaf.spec
 if [ $? -ne 0 ]; then
     echo "Running pyinstaller failed"
     exit 1
@@ -149,7 +149,7 @@ fi
 # the image is a PDF, and QtPdf renders it. So *.tif in the file dialog is
 # Pillow's promise to keep, on every platform, and it does; the Qt plugin was
 # only ever dead weight that the .deb's dependency scan had to step around.
-QT_PLUGINS=dist/pdfarranger-qt/_internal/PySide6/Qt/plugins
+QT_PLUGINS=dist/sheaf/_internal/PySide6/Qt/plugins
 for dead in imageformats/libqtiff.so; do
     if [ -e "$QT_PLUGINS/$dead" ]; then
         echo "  dropping unloadable $dead"
@@ -158,12 +158,12 @@ for dead in imageformats/libqtiff.so; do
 done
 
 if [ "$mode" = "app" ]; then
-    echo "Built dist/pdfarranger-qt - run dist/pdfarranger-qt/pdfarranger-qt"
+    echo "Built dist/sheaf - run dist/sheaf/sheaf"
     exit 0
 fi
 
 ARCH=$(uname -m)
-ICON=data/icons/hicolor/256x256/apps/com.github.jeromerobert.pdfarranger.png
+ICON=data/icons/hicolor/256x256/apps/sheaf.png
 
 #===============================================
 # Assemble AppDir and build the AppImage
@@ -179,17 +179,17 @@ if want appimage; then
              "$APPDIR/usr/share/icons/hicolor/256x256/apps"
 
     # Payload: the PyInstaller bundle directory.
-    cp -r dist/pdfarranger-qt "$APPDIR/usr/bin/"
+    cp -r dist/sheaf "$APPDIR/usr/bin/"
 
     # Desktop entry - appimagetool requires it at both the AppDir root and
     # usr/share/applications.
-    cp packaging/pdfarranger-qt.desktop "$APPDIR/"
-    cp packaging/pdfarranger-qt.desktop "$APPDIR/usr/share/applications/"
+    cp packaging/sheaf.desktop "$APPDIR/"
+    cp packaging/sheaf.desktop "$APPDIR/usr/share/applications/"
 
     # Icon - 256x256 PNG at the AppDir root under the name the desktop entry's
     # Icon= field uses, and again in the hicolor theme.
-    cp "$ICON" "$APPDIR/pdfarranger-qt.png"
-    cp "$ICON" "$APPDIR/usr/share/icons/hicolor/256x256/apps/pdfarranger-qt.png"
+    cp "$ICON" "$APPDIR/sheaf.png"
+    cp "$ICON" "$APPDIR/usr/share/icons/hicolor/256x256/apps/sheaf.png"
 
     # AppRun launcher.
     cp packaging/AppRun "$APPDIR/AppRun"
@@ -203,7 +203,7 @@ if want appimage; then
         exit 1
     fi
 
-    OUT="dist/pdfarranger-qt-${VERSION}-${ARCH}.AppImage"
+    OUT="dist/sheaf-${VERSION}-${ARCH}.AppImage"
     ARCH=$ARCH "$APPIMAGETOOL" "$APPDIR" "$OUT"
     if [ $? -ne 0 ]; then
         echo "appimagetool failed"
@@ -226,17 +226,17 @@ want rpm && pkg_formats="${pkg_formats:+$pkg_formats,}rpm"
 
 if [ -n "$pkg_formats" ]; then
     packaging/make_linux_package \
-        --name pdfarranger-qt \
-        --stem pdfarranger-qt \
+        --name sheaf \
+        --stem sheaf \
         --version "$VERSION" \
-        --payload dist/pdfarranger-qt \
-        --binary pdfarranger-qt \
-        --desktop packaging/pdfarranger-qt.desktop \
+        --payload dist/sheaf \
+        --binary sheaf \
+        --desktop packaging/sheaf.desktop \
         --icon "$ICON" \
         --icon-size 256x256 \
         --copyright COPYING \
-        --summary "Merge, split, rearrange, rotate and crop PDF documents" \
-        --description "PDF Arranger Qt is a small application for rearranging PDF pages: merge documents, split them, reorder, rotate, crop and export a selection. This is a Qt port of PDF Arranger, which was itself a fork of PDF-Shuffler." \
+        --summary "Read, mark up, fill in and arrange PDF documents" \
+        --description "Sheaf is a simple application for reading PDF documents, marking them up and filling in their forms, and for putting their pages in order: merge, split, reorder, rotate and crop. This is a Qt port of PDF Arranger, which was itself a fork of PDF-Shuffler." \
         --outdir dist \
         --formats "$pkg_formats"
     if [ $? -ne 0 ]; then

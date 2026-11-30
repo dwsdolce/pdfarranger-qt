@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -24,7 +24,7 @@ import unittest
 import pikepdf
 from support import FIXTURES, TEST_PDF, temp_path
 
-from pdfarranger_qt import repair
+from sheaf import repair
 
 #: A file with a proper cross-reference table, unlike TEST_PDF.
 HEALTHY = os.path.join(FIXTURES, "test_metadata1.pdf")

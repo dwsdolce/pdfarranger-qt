@@ -5,8 +5,8 @@
 #   packaging/build_win
 #
 # Produces:
-#   dist/pdfarranger-qt/          the PyInstaller bundle
-#   installer/PDF_Arranger_Qt_V<version>.exe
+#   dist/sheaf/          the PyInstaller bundle
+#   installer/Sheaf_V<version>.exe
 #
 # Runs under Cygwin or Git Bash. Requires Inno Setup 6
 # (https://jrsoftware.org/isdl.php) and a venv with the dev extra installed:
@@ -77,7 +77,7 @@ fi
 #===============================================
 # Generate version_build from the git commit count
 #===============================================
-# Writes pdfarranger_qt/version_build for the frozen app, and
+# Writes sheaf/version_build for the frozen app, and
 # build/installer_version for the Inno Setup script.
 "$PYTHON" tools/gen_version_build.py
 if [ $? -ne 0 ]; then
@@ -96,7 +96,7 @@ echo "Creating installer for version ${version}"
 #===============================================
 # Run pyinstaller
 #===============================================
-"$PYINSTALLER" -y packaging/pdfarranger-qt.spec
+"$PYINSTALLER" -y packaging/sheaf.spec
 if [ $? -ne 0 ]; then
     echo "Running pyinstaller failed"
     exit 1
@@ -107,7 +107,7 @@ fi
 #===============================================
 # ISCC is a native Windows program, so it needs a Windows path. cygpath is
 # present in both Cygwin and Git Bash.
-installer_file=$(cygpath -w "$(pwd)/packaging/pdfarranger-qt.iss")
+installer_file=$(cygpath -w "$(pwd)/packaging/sheaf.iss")
 ISCC_PATH="C:/Program Files (x86)/Inno Setup 6/ISCC.exe"
 
 if [ ! -f "$ISCC_PATH" ]; then
@@ -128,4 +128,4 @@ if [ $? -ne 0 ]; then
     exit 1
 fi
 
-echo "Installer created successfully: installer/PDF_Arranger_Qt_V${version}.exe"
+echo "Installer created successfully: installer/Sheaf_V${version}.exe"

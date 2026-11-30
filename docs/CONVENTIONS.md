@@ -61,7 +61,7 @@ not be read off the page.
 
 **An unticked box never appears in a document.** `- [ ]` is a to-do nobody is
 assigned to and nothing closes; open work is an
-[Issue](https://github.com/dwsdolce/pdfarranger-qt/issues). So a checkbox in
+[Issue](https://github.com/dwsdolce/sheaf/issues). So a checkbox in
 `docs/` is a record of something finished, and the documents describe the
 approach while GitHub holds the status. `tools/check_docs.py` enforces it.
 
@@ -138,14 +138,14 @@ catalogues, stamp the build number, run PyInstaller, wrap the result. README.md
 has the commands and the prerequisites; what follows is only the reasoning.
 
 **The version is four parts, `0.1.0.1349`.** `0.1.0` is `__version__` in
-`pdfarranger_qt/__init__.py` — the single place it is written down, with
+`sheaf/__init__.py` — the single place it is written down, with
 `pyproject.toml` held to it by `tests/test_packaging.py`. `1349` is
 `git rev-list --count HEAD`, so nothing is typed by hand and the number
 identifies the commit an installer was cut from. This mirrors how the sibling
 `guitar_tap` project does it.
 
 `tools/gen_version_build.py` writes two generated, uncommitted files:
-`pdfarranger_qt/version_build` (bundled, so the frozen app can report a build
+`sheaf/version_build` (bundled, so the frozen app can report a build
 number with no git and no `.git`) and `build/installer_version` (read by the
 `.iss`). A source checkout needs neither — `_read_build()` asks git directly,
 anchored to the package directory rather than the process cwd, because the app
@@ -177,7 +177,7 @@ if an identity-shaped string ever lands in a tracked file.
 > **`__main__.py` must use an absolute import.** PyInstaller uses it as the entry
 > *script*, running it as a top-level module with no package context, so
 > `from .app import main` dies at startup with *"attempted relative import with
-> no known parent package"*. It passes every `python -m pdfarranger_qt` test,
+> no known parent package"*. It passes every `python -m sheaf` test,
 > because `-m` sets `__package__`, and then fails only in the installed
 > application. `tests/test_version.py::TestEntryPoint` reproduces the frozen
 > execution model exactly -- run the file directly with the project root on
@@ -191,12 +191,12 @@ if an identity-shaped string ever lands in a tracked file.
 > back rather than caught.
 
 
-> **Tests must not share the user's settings scope.** `QSettings("pdfarranger",
-> "pdfarranger_qt")` is the *installed application's* store, so a test that
+> **Tests must not share the user's settings scope.** `QSettings("Sheaf",
+> "Sheaf")` is the *installed application's* store, so a test that
 > exercises the Preferences round trip wrote `language=de` and `theme=dark`
 > straight into it, rebound Duplicate to Ctrl+Shift+K, and the recent-files
 > tests refilled a list the user had just cleared. The redirect lives in
-> `pdfarranger_qt/settings.py`, which switches to a `pdfarranger.tests`
+> `sheaf/settings.py`, which switches to a `Sheaf.tests`
 > organisation whenever `PYTEST_CURRENT_TEST` is set — the same pattern the
 > sibling `guitar_tap` project uses. It **cannot** be done from `conftest.py`:
 > `QSettings.setDefaultFormat` affects only the argument-less constructor, so
@@ -264,7 +264,7 @@ builds a `QSettings` of its own.
 sets. A script run by hand that imports the package gets the **real** store and
 writes to it on close. One did: it put a test fixture into the user's recent
 files and overwrote their saved window geometry, which looked for an afternoon
-like a bug in geometry restoring. `PDFARRANGER_QT_TEST_SETTINGS` now exists so
+like a bug in geometry restoring. `SHEAF_TEST_SETTINGS` now exists so
 such a script can opt in deliberately -- set it to anything before importing.
 
 **From each other.** The scratch store is **one file per process**, because two

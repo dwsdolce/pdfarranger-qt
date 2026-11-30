@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -39,7 +39,7 @@ from PySide6.QtPdf import QPdfLinkModel
 from PySide6.QtWidgets import QApplication
 from support import FIXTURES, TEXT_PDF, settle, temp_path
 
-from pdfarranger_qt.canvas import (
+from sheaf.canvas import (
     DEFAULT_MARGIN,
     DEFAULT_SPACING,
     ZOOM_LIMITS,
@@ -49,10 +49,10 @@ from pdfarranger_qt.canvas import (
     PageLayout,
     PageText,
 )
-from pdfarranger_qt.core import DocumentSet, Sides
-from pdfarranger_qt.export import get_in_memory_pdf
-from pdfarranger_qt.find import Query, TextSearch
-from pdfarranger_qt.render import MemoryDocument
+from sheaf.core import DocumentSet, Sides
+from sheaf.export import get_in_memory_pdf
+from sheaf.find import Query, TextSearch
+from sheaf.render import MemoryDocument
 
 OUTLINE_PDF = os.path.join(FIXTURES, "exporter", "outlines.pdf")
 LINK_PDF = os.path.join(FIXTURES, "text_and_link.pdf")
@@ -1856,7 +1856,7 @@ class TestQueuePriority(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.render import RenderTask, _RenderWorker
+        from sheaf.render import RenderTask, _RenderWorker
         self.worker = _RenderWorker()
         self.Task = RenderTask
 
@@ -2789,7 +2789,7 @@ class TestOpeningDoesNotMeasureEveryPageFirst(unittest.TestCase):
                          "every page was measured before the first was shown")
 
     def test_every_page_starts_the_size_of_the_first(self):
-        from pdfarranger_qt.canvas import provisional_sizes
+        from sheaf.canvas import provisional_sizes
 
         sizes = provisional_sizes(self.memory.document)
         self.assertEqual(len(sizes), self.memory.document.pageCount())
@@ -2868,8 +2868,8 @@ class TestClosingADocumentIsQuiet(unittest.TestCase):
         return logged
 
     def test_closing_a_document_logs_nothing(self):
-        from pdfarranger_qt.canvas import PageCanvas
-        from pdfarranger_qt.render import MemoryDocument
+        from sheaf.canvas import PageCanvas
+        from sheaf.render import MemoryDocument
 
         with open(TEXT_PDF, "rb") as handle:
             document = MemoryDocument(handle.read())
@@ -2889,8 +2889,8 @@ class TestClosingADocumentIsQuiet(unittest.TestCase):
         text_and_link.pdf has a link on page 0, so finding it proves the model
         is looking at the real document again rather than at the placeholder.
         """
-        from pdfarranger_qt.canvas import PageCanvas
-        from pdfarranger_qt.render import MemoryDocument
+        from sheaf.canvas import PageCanvas
+        from sheaf.render import MemoryDocument
 
         with open(LINK_PDF, "rb") as handle:
             document = MemoryDocument(handle.read())
@@ -2953,7 +2953,7 @@ class TestFittingTheWidthConverges(unittest.TestCase):
 
         import pikepdf
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         pdf = pikepdf.new()
         pdf.add_blank_page(page_size=(width, height))
@@ -2980,7 +2980,7 @@ class TestFittingTheWidthConverges(unittest.TestCase):
         is printed by Qt and swallowed, so the loop would continue and the
         suite would hang instead of failing.
         """
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf.canvas import PageCanvas
 
         calls = []
         real = PageCanvas._reapply_fit

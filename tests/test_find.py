@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -29,8 +29,8 @@ import unittest
 from PySide6.QtCore import QRectF
 from support import FIXTURES, TEXT_PDF
 
-from pdfarranger_qt.find import Query, TextSearch
-from pdfarranger_qt.render import MemoryDocument
+from sheaf.find import Query, TextSearch
+from sheaf.render import MemoryDocument
 
 #: Two lines of text, so context has something to collapse and elide.
 LINK_PDF = os.path.join(FIXTURES, "text_and_link.pdf")
@@ -292,7 +292,7 @@ class TestContextElision(unittest.TestCase):
             return self.text
 
     def hit(self, text, start, length):
-        from pdfarranger_qt.find import Hit
+        from sheaf.find import Hit
 
         return Hit(self.Page(text), 0, start, length)
 

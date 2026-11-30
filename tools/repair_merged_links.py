@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -23,7 +23,7 @@ those with a tool that does not repoint the links -- Acrobat and PDF24 both
 leave them alone -- and the result has a full bookmark tree in which nothing
 navigates, because the files those links name are no longer beside it.
 
-pdfarranger-qt repairs this when *it* does the merging. This repairs a merge
+sheaf repairs this when *it* does the merging. This repairs a merge
 someone else already did, without needing to redo it.
 
 It works by recovering where each original file's pages landed. Merge tools
@@ -267,7 +267,7 @@ def main():
         # re-reads the raw /Dest edits made above -- verified, not assumed,
         # given that the same context manager discarded them once already.
         if not args.keep_duplicates and not args.dry_run:
-            from pdfarranger_qt.exporter_outlines import deduplicate_outlines
+            from sheaf.exporter_outlines import deduplicate_outlines
 
             before = len(list(iter_top_level(pdf)))
             removed = deduplicate_outlines(pdf, args.collapse_similar)

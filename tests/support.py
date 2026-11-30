@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -29,9 +29,9 @@ import unittest
 from conftest import MESSAGE_BOXES, QT_APP  # noqa: F401
 from PySide6.QtCore import QEventLoop, QTimer
 
-from pdfarranger_qt.core import DocumentSet
-from pdfarranger_qt.model import PageListModel
-from pdfarranger_qt.render import Renderer
+from sheaf.core import DocumentSet
+from sheaf.model import PageListModel
+from sheaf.render import Renderer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 

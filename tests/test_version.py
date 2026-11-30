@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -32,7 +32,7 @@ class TestVersion(unittest.TestCase):
     """The build number is the git commit count, resolved without a build."""
 
     def test_build_is_the_commit_count(self):
-        from pdfarranger_qt import __build__
+        from sheaf import __build__
 
         expected = subprocess.run(
             ["git", "rev-list", "--count", "HEAD"],
@@ -43,7 +43,7 @@ class TestVersion(unittest.TestCase):
         self.assertEqual(__build__, expected.stdout.strip())
 
     def test_version_string_carries_the_build(self):
-        from pdfarranger_qt import __build__, __version__, __version_string__
+        from sheaf import __build__, __version__, __version_string__
 
         if __build__:
             self.assertEqual(__version_string__, f"{__version__} ({__build__})")
@@ -57,7 +57,7 @@ class TestVersion(unittest.TestCase):
             # Make every git invocation fail, the way an exported tarball does.
             "subprocess.run.__defaults__;"
             "sys.path.insert(0, %r);"
-            "import pdfarranger_qt as p;"
+            "import sheaf as p;"
             "print(p.__version_string__)" % ROOT
         )
         result = subprocess.run([sys.executable, "-c", script],
@@ -76,13 +76,13 @@ class TestEntryPoint(unittest.TestCase):
         top-level module with no package context, while the package itself stays
         importable. Running it directly with the project root on PYTHONPATH is
         the same situation. A relative `from .app import main` passes every
-        `python -m pdfarranger_qt` test and then dies in the installed
+        `python -m sheaf` test and then dies in the installed
         application with "attempted relative import with no known parent
         package" -- which is exactly what shipped once.
         """
         env = dict(os.environ, PYTHONPATH=ROOT)
         result = subprocess.run(
-            [sys.executable, os.path.join(ROOT, "pdfarranger_qt", "__main__.py"),
+            [sys.executable, os.path.join(ROOT, "sheaf", "__main__.py"),
              "--version"],
             capture_output=True, text=True, env=env,
             # Not the project root, so nothing is importable by accident.
@@ -92,7 +92,7 @@ class TestEntryPoint(unittest.TestCase):
         self.assertRegex(result.stdout.strip(), r"^\d+\.\d+\.\d+")
 
     def test_no_relative_imports_in_main(self):
-        source = open(os.path.join(ROOT, "pdfarranger_qt", "__main__.py"),
+        source = open(os.path.join(ROOT, "sheaf", "__main__.py"),
                       encoding="utf-8").read()
         self.assertNotRegex(source, r"^from \.", "relative import breaks the frozen app")
 
@@ -127,17 +127,17 @@ class TestBuildScripts(unittest.TestCase):
         environment variables.
         """
         real_identity = re.compile(r"Developer ID \w+: (?!Your Name)[^(\n]+\(\w{10}\)")
-        for name in ("build_mac", "pdfarranger-qt.spec"):
+        for name in ("build_mac", "sheaf.spec"):
             found = real_identity.search(self.read(name))
             self.assertIsNone(found, f"{name} contains {found.group(0) if found else ''}")
 
     def test_the_installer_script_demands_a_version(self):
         """A silent default would produce an installer named after 0.0.0."""
-        self.assertIn("#error", self.read("pdfarranger-qt.iss"))
+        self.assertIn("#error", self.read("sheaf.iss"))
 
     def test_the_appid_is_a_literal_guid(self):
         """Inno keys upgrades off this; a changed AppId orphans old installs."""
-        iss = self.read("pdfarranger-qt.iss")
+        iss = self.read("sheaf.iss")
         match = re.search(r"^AppId=\{\{([0-9A-F-]{36})\}?", iss, re.M)
         self.assertIsNotNone(match, "AppId is missing or not a literal GUID")
 
@@ -167,6 +167,6 @@ class TestBuildScripts(unittest.TestCase):
                              f"git update-index --chmod=+x {path}")
 
     def test_the_spec_bundles_the_build_number(self):
-        spec = self.read("pdfarranger-qt.spec")
+        spec = self.read("sheaf.spec")
         self.assertIn("version_build", spec)
         self.assertIn("share", spec)  # the locale tree

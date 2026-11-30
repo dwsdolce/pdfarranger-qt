@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -73,7 +73,7 @@ def recording_hints():
     """
     from unittest import mock
 
-    from pdfarranger_qt import theme
+    from sheaf import theme
 
     hints = RecordingHints()
     stand_in = mock.Mock()
@@ -86,23 +86,23 @@ class TestTheme(unittest.TestCase):
     """What `apply` asks Qt for, checked everywhere; what Qt does with it, where it can be."""
 
     def tearDown(self):
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         theme.apply(theme.SYSTEM)
 
     def test_apply_returns_the_scheme_it_set(self):
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         self.assertEqual(theme.apply(theme.DARK), theme.DARK)
         self.assertEqual(theme.apply(theme.LIGHT), theme.LIGHT)
 
     def test_unknown_name_falls_back_to_system(self):
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         self.assertEqual(theme.apply("chartreuse"), theme.SYSTEM)
 
     def test_system_hands_control_back(self):
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         theme.apply(theme.DARK)
         self.assertEqual(theme.apply(theme.SYSTEM), theme.SYSTEM)
@@ -112,7 +112,7 @@ class TestTheme(unittest.TestCase):
         from PySide6.QtCore import Qt
         from PySide6.QtGui import QGuiApplication
 
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         with recording_hints() as hints:
             self.assertEqual(theme.apply(theme.DARK), theme.DARK)
@@ -130,7 +130,7 @@ class TestTheme(unittest.TestCase):
         from PySide6.QtCore import Qt
         from PySide6.QtGui import QGuiApplication
 
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         with recording_hints() as hints:
             self.assertEqual(theme.apply(theme.LIGHT), theme.LIGHT)
@@ -149,22 +149,22 @@ class TestTheme(unittest.TestCase):
         after which Qt follows the OS on its own. Setting Light and calling it
         system would look right in every other test here.
         """
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         with recording_hints() as hints:
             self.assertEqual(theme.apply(theme.SYSTEM), theme.SYSTEM)
             self.assertEqual(hints.calls, [None])
 
     def test_an_unknown_name_also_unsets(self):
-        from pdfarranger_qt import theme
+        from sheaf import theme
 
         with recording_hints() as hints:
             self.assertEqual(theme.apply("chartreuse"), theme.SYSTEM)
             self.assertEqual(hints.calls, [None])
 
     def test_preferences_apply_the_theme_without_a_restart(self):
-        from pdfarranger_qt import dialogs, theme
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf import dialogs, theme
+        from sheaf.mainwindow import MainWindow
 
         applied = []
         original_apply = theme.apply
@@ -191,8 +191,8 @@ class TestTheme(unittest.TestCase):
         self.assertEqual(win._preference("theme"), "dark")
 
     def test_theme_is_applied_at_startup(self):
-        from pdfarranger_qt import theme
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf import theme
+        from sheaf.mainwindow import MainWindow
 
         applied = []
         original_apply = theme.apply

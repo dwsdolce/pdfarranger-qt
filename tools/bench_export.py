@@ -20,9 +20,9 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from PySide6.QtGui import QGuiApplication  # noqa: E402
 
-from pdfarranger_qt.core import DocumentSet  # noqa: E402
-from pdfarranger_qt.export import get_in_memory_pdf  # noqa: E402
-from pdfarranger_qt.render import MemoryDocument  # noqa: E402
+from sheaf.core import DocumentSet  # noqa: E402
+from sheaf.export import get_in_memory_pdf  # noqa: E402
+from sheaf.render import MemoryDocument  # noqa: E402
 
 app = QGuiApplication(sys.argv)
 path = sys.argv[1]

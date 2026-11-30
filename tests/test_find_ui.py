@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -35,7 +35,7 @@ import unittest
 
 from support import FIXTURES, settle
 
-from pdfarranger_qt.find import Query
+from sheaf.find import Query
 
 MANY_PAGES = os.path.join(FIXTURES, "exporter", "outlines.pdf")
 
@@ -46,7 +46,7 @@ class FindWindow(unittest.TestCase):
     read_mode = True
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)

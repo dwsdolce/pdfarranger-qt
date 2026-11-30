@@ -1,6 +1,6 @@
 # Project documentation
 
-**PDF Arranger Qt** — a PySide6 port of PDF Arranger. Start with
+**Sheaf** — a PySide6 port of PDF Arranger. Start with
 [PORTING-NOTES.md](PORTING-NOTES.md) for what this project is and how it got
 here.
 
@@ -40,10 +40,10 @@ number at the top and moves to `completed/` when the Issue closes.
 | File | State |
 |---|---|
 | [completed/PDF24-COMPARISON.md](completed/PDF24-COMPARISON.md) | **Complete** — every tool from PDF24's list judged worth having is built. Scored against its live menus; eight features came out of it. |
-| [completed/COMPRESSION.md](completed/COMPRESSION.md) | **Complete** — [Issue #8](https://github.com/dwsdolce/pdfarranger-qt/issues/8) is closed. What PDF24, Acrobat and Ghostscript offer, the measurements that set the defaults, and what compressing a real 1,590-page book actually did. |
-| [completed/I18N.md](completed/I18N.md) | **Complete** — the [Internationalisation milestone](https://github.com/dwsdolce/pdfarranger-qt/milestone/1) is closed. The translated interface that was not one, and what filling 33 catalogues took. |
-| [completed/MARKUP.md](completed/MARKUP.md) | **Complete** — [Issue #16](https://github.com/dwsdolce/pdfarranger-qt/issues/16) is closed. Every markup tool in the strip is built, from Highlight to Pan: making a mark, changing one that is already there, and losing nothing on the way, with the requirements, plan and as-built record for each. |
-| [completed/ANNOTATIONS.md](completed/ANNOTATIONS.md) | **Complete** — [Issue #14](https://github.com/dwsdolce/pdfarranger-qt/issues/14) is closed. A filled form that displayed blank: why nothing was drawn, why form fields need more than a render flag, what saving one costs, and the work that made forms show, fill and save. |
+| [completed/COMPRESSION.md](completed/COMPRESSION.md) | **Complete** — [Issue #8](https://github.com/dwsdolce/sheaf/issues/8) is closed. What PDF24, Acrobat and Ghostscript offer, the measurements that set the defaults, and what compressing a real 1,590-page book actually did. |
+| [completed/I18N.md](completed/I18N.md) | **Complete** — the [Internationalisation milestone](https://github.com/dwsdolce/sheaf/milestone/1) is closed. The translated interface that was not one, and what filling 33 catalogues took. |
+| [completed/MARKUP.md](completed/MARKUP.md) | **Complete** — [Issue #16](https://github.com/dwsdolce/sheaf/issues/16) is closed. Every markup tool in the strip is built, from Highlight to Pan: making a mark, changing one that is already there, and losing nothing on the way, with the requirements, plan and as-built record for each. |
+| [completed/ANNOTATIONS.md](completed/ANNOTATIONS.md) | **Complete** — [Issue #14](https://github.com/dwsdolce/sheaf/issues/14) is closed. A filled form that displayed blank: why nothing was drawn, why form fields need more than a render flag, what saving one costs, and the work that made forms show, fill and save. |
 
 ## Where to put a new thing
 
@@ -74,7 +74,7 @@ These files are the long form: the argument behind a decision, the measurements
 in full, the things that would bloat a docstring. Read them, and write them; do
 not depend on them.
 
-**Open work belongs in [Issues](https://github.com/dwsdolce/pdfarranger-qt/issues),
+**Open work belongs in [Issues](https://github.com/dwsdolce/sheaf/issues),
 not here.** A checkbox in a document is a to-do list nobody is assigned to and
 nothing closes. What these files are for is what was decided and what was
 measured — the things that stay true.

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -27,8 +27,8 @@ import unittest
 from PySide6.QtCore import QUrl
 from support import FIXTURES, HERE, MESSAGE_BOXES, TEST_PDF, TEXT_PDF, settle
 
-from pdfarranger_qt.core import DocumentSet
-from pdfarranger_qt.reader import ReaderView
+from sheaf.core import DocumentSet
+from sheaf.reader import ReaderView
 
 #: Four pages, and the only fixture with a real bookmark tree.
 OUTLINE_PDF = os.path.join(FIXTURES, "exporter", "outlines.pdf")
@@ -76,7 +76,7 @@ class TestReaderView(unittest.TestCase):
         self.assertEqual(self.reader.current_page(), 0)
 
     def test_zoom_is_bounded(self):
-        from pdfarranger_qt.reader import ZOOM_LIMITS
+        from sheaf.reader import ZOOM_LIMITS
 
         self.load(TEST_PDF)
         self.reader.set_zoom(1000)
@@ -91,7 +91,7 @@ class TestReaderView(unittest.TestCase):
         sidebar shows the same tree whether the reader is showing the source
         file or an in-memory export of an edited page list.
         """
-        from pdfarranger_qt.outline import Bookmark, Outline
+        from sheaf.outline import Bookmark, Outline
 
         self.load(OUTLINE_PDF)
         self.assertFalse(self.reader.has_outline(), "nothing handed in yet")
@@ -109,7 +109,7 @@ class TestReaderView(unittest.TestCase):
         """A bookmark names a page, so following one is a lookup."""
         from PySide6.QtCore import QModelIndex
 
-        from pdfarranger_qt.outline import Bookmark, Outline
+        from sheaf.outline import Bookmark, Outline
 
         pages = self.load(OUTLINE_PDF)
         self.reader.set_outline(Outline([Bookmark(p.description or str(i), p.uid)
@@ -123,7 +123,7 @@ class TestReaderView(unittest.TestCase):
         """Rather than jumping somewhere arbitrary. It is marked in the tree."""
         from PySide6.QtCore import QModelIndex
 
-        from pdfarranger_qt.outline import Bookmark, Outline
+        from sheaf.outline import Bookmark, Outline
 
         self.load(OUTLINE_PDF)
         self.reader.set_outline(Outline([Bookmark("gone", None, wanted_target=True)]))
@@ -154,7 +154,7 @@ class TestReaderShowsTheEdits(unittest.TestCase):
     """The reader renders the page list, not the file on disk."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -214,7 +214,7 @@ class TestReadModeSwitch(unittest.TestCase):
     """The mode itself: gating, focus, and refusing to read nothing."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -311,7 +311,7 @@ class TestReadingPosition(unittest.TestCase):
     """Where you were, per document."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -354,7 +354,7 @@ class TestModeAffordances(unittest.TestCase):
     """A mode needs to be findable, and visibly on once you are in it."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -438,7 +438,7 @@ class TestStatusPath(unittest.TestCase):
     """Where the open document is. Neither the title nor Open Recent says."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -492,7 +492,7 @@ class TestContinuousScroll(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -541,7 +541,7 @@ class TestContinuousScroll(unittest.TestCase):
         self.assertTrue(self.win.act_continuous.isEnabled())
 
     def test_the_choice_is_remembered(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win.set_continuous_scroll(False)
         other = MainWindow()
@@ -565,7 +565,7 @@ class TestPageNavigation(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -672,7 +672,7 @@ class TestPageSelector(unittest.TestCase):
     """The page box on the toolbar: where you are, and where to go."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -739,7 +739,7 @@ class TestModeChangeKeepsYourPlace(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -799,7 +799,7 @@ class TestZoomFollowsTheMode(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1100, 800)
@@ -818,13 +818,13 @@ class TestZoomFollowsTheMode(unittest.TestCase):
         return self.win.reader.canvas.fit_mode()
 
     def test_fit_one_page(self):
-        from pdfarranger_qt.canvas import FitMode
+        from sheaf.canvas import FitMode
 
         self.win.act_zoom_fit.trigger()
         self.assertEqual(self.mode(), FitMode.PAGE)
 
     def test_fit_width(self):
-        from pdfarranger_qt.canvas import FitMode
+        from sheaf.canvas import FitMode
 
         self.win.act_zoom_fit.trigger()
         self.win.act_zoom_fit_width.trigger()
@@ -981,7 +981,7 @@ class TestExternalLinkPolicy(unittest.TestCase):
         self.reader.link_refused.connect(self.refused.append)
         # Patched rather than really opened: the point of the test is precisely
         # that this call is the dangerous one.
-        import pdfarranger_qt.reader as module
+        import sheaf.reader as module
         self.real = module.QDesktopServices.openUrl
         module.QDesktopServices.openUrl = lambda url: self.opened.append(url.toString())
         self.addCleanup(setattr, module.QDesktopServices, "openUrl", self.real)
@@ -1035,7 +1035,7 @@ class TestCopyFollowsTheReader(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication as _App
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.App = _App
         MESSAGE_BOXES.clear()
@@ -1099,7 +1099,7 @@ class TestEditMenuFollowsTheMode(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication as _App
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.App = _App
         MESSAGE_BOXES.clear()
@@ -1194,7 +1194,7 @@ class TestFacingPagesCommand(unittest.TestCase):
     """View > Facing Pages: remembered, and it keeps your place."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         MESSAGE_BOXES.clear()
         self.win = MainWindow()
@@ -1248,7 +1248,7 @@ class TestFacingPagesCommand(unittest.TestCase):
         self.assertEqual(self.win.reader.current_page(), 1)
 
     def test_the_choice_is_remembered(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win.set_facing_pages(True)
         other = MainWindow()
@@ -1279,7 +1279,7 @@ class TestBookmarkPanel(unittest.TestCase):
     WITHOUT = os.path.join(FIXTURES, "test.pdf")
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.addCleanup(self.win.close)
@@ -1361,7 +1361,7 @@ class TestBookmarkPanel(unittest.TestCase):
 
     def test_the_handle_is_drawn_rather_than_invisible(self):
         """It was always draggable; nothing showed you where to grab."""
-        from pdfarranger_qt.reader import _VisibleHandle
+        from sheaf.reader import _VisibleHandle
 
         handle = self.win.reader.splitter.handle(1)
         self.assertIsInstance(handle, _VisibleHandle)
@@ -1388,7 +1388,7 @@ class TestBookmarkPanel(unittest.TestCase):
         self.assertGreaterEqual(self.win.reader.outline_width(), 300)
 
     def test_the_width_is_remembered_between_sessions(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.open(self.WITH_BOOKMARKS)
         self.win.reader.set_outline_width(288)
@@ -1419,7 +1419,7 @@ class TestAPageIsRenderedInThePaintThatAsksForIt(unittest.TestCase):
         from PySide6.QtCore import QBuffer, QByteArray, QIODevice
         from PySide6.QtPdf import QPdfDocument
 
-        from pdfarranger_qt.canvas import AsynchronousPages
+        from sheaf.canvas import AsynchronousPages
 
         data = open(TEST_PDF, "rb").read()
         document = None

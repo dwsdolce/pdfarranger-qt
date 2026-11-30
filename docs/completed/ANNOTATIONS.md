@@ -1,6 +1,6 @@
 # Annotations
 
-**Complete** — [Issue #14](https://github.com/dwsdolce/pdfarranger-qt/issues/14)
+**Complete** — [Issue #14](https://github.com/dwsdolce/sheaf/issues/14)
 is closed. A filled form shows all of what is in it, and can be filled in and
 saved -- tick boxes and text fields, with undo, in the file's tab order -- and
 a signed document is refused rather than quietly unsigned. Part 3, the markup
@@ -41,7 +41,7 @@ forbade them are superseded by this document's own — see *Decisions*, below.
 
 Reader features that came up in the same conversation — attachments, signature
 status, a thumbnail panel, view-only rotation, dark mode — are
-[Issue #15](https://github.com/dwsdolce/pdfarranger-qt/issues/15); they have
+[Issue #15](https://github.com/dwsdolce/sheaf/issues/15); they have
 nothing to do with annotations.
 
 What "complete" means for the first, concretely: a filled form that displayed
@@ -528,7 +528,7 @@ reasoning the tool inventory replaced. Part 4 continues the work.
 ### Not here
 
 **Reader features** — attachments, signature status, a thumbnail panel, view-only
-rotation, dark mode — are [Issue #15](https://github.com/dwsdolce/pdfarranger-qt/issues/15).
+rotation, dark mode — are [Issue #15](https://github.com/dwsdolce/sheaf/issues/15).
 They came up in the same conversation as this work but have nothing to do with
 annotations.
 

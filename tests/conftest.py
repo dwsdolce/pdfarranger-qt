@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -58,7 +58,7 @@ if sys.platform == "win32" and not os.environ.get("QT_QPA_FONTDIR"):
 from PySide6.QtCore import QSettings  # noqa: E402
 from PySide6.QtWidgets import QApplication, QMessageBox  # noqa: E402
 
-from pdfarranger_qt.settings import scratch_path  # noqa: E402
+from sheaf.settings import scratch_path  # noqa: E402
 
 #: The one QApplication for the whole run. Qt permits only one, and creating it
 #: lazily inside a test makes the first test that runs subtly different.
@@ -66,7 +66,7 @@ QT_APP = QApplication.instance() or QApplication(sys.argv[:1])
 
 # Every test run starts from factory defaults.
 #
-# The redirect itself is in the application, not here: pdfarranger_qt.settings
+# The redirect itself is in the application, not here: sheaf.settings
 # .app_settings() switches to a ".tests" organisation whenever
 # PYTEST_CURRENT_TEST is set. It cannot be done from a conftest, because
 # QSettings.setDefaultFormat has no effect on the
@@ -109,7 +109,7 @@ def _factory_defaults():
     relying on one surviving between tests -- and a test that did would be
     asserting something it never set up.
     """
-    from pdfarranger_qt.settings import app_settings
+    from sheaf.settings import app_settings
 
     settings = app_settings()
     settings.clear()

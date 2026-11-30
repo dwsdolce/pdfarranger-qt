@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -68,14 +68,14 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 PO = os.path.join(ROOT, "po")
-TEMPLATE = os.path.join(PO, "pdfarranger.pot")
+TEMPLATE = os.path.join(PO, "sheaf.pot")
 
 #: Marks a generated entry. Deliberately plain text: it has to survive a
 #: round trip through every .po editor anybody might open the file with.
 MARK = "machine translation, unreviewed"
 
 #: What this writes into the catalogue header.
-GENERATOR = "pdfarranger-qt tools/merge_translations.py"
+GENERATOR = "sheaf tools/merge_translations.py"
 
 #: A real format placeholder. The space flag is excluded on purpose: with it,
 #: "% of height" parses as a %o conversion. See tests/test_catalogues.py.

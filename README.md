@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="data/icons/hicolor/scalable/apps/com.github.jeromerobert.pdfarranger.svg" width="120" alt="PDF Arranger Qt icon">
+  <img src="data/icons/hicolor/scalable/apps/sheaf.svg" width="120" alt="Sheaf icon">
 </p>
 
-<h1 align="center">PDF Arranger Qt</h1>
+<h1 align="center">Sheaf</h1>
 
 <p align="center">
   <b>Open a PDF, rearrange it, and save once — merge, split, reorder, rotate, crop and impose pages against a live thumbnail grid.</b>
@@ -10,7 +10,7 @@
 
 ---
 
-PDF Arranger Qt opens one or more PDFs as a single working document and lets you edit it as a
+Sheaf opens one or more PDFs as a single working document and lets you edit it as a
 whole: drag pages into order, rotate and crop them, split a page into tiles, lay one page
 over another, build a folded booklet, then write the result out once. Every change is made
 against an in-memory model with undo — nothing touches disk until you save.
@@ -42,8 +42,8 @@ which is itself derived from PDF-Shuffler. The PDF work is done by
 
 - Install Python 3.14 or later from <https://www.python.org/>.
 - Clone the repository:
-  - `git clone https://github.com/dwsdolce/pdfarranger-qt`
-  - `cd pdfarranger-qt`
+  - `git clone https://github.com/dwsdolce/sheaf`
+  - `cd sheaf`
 
 ### 2. System dependencies
 
@@ -70,8 +70,8 @@ A build machine that never runs the tests can use the smaller `packaging` extra 
 
 ### 5. Launch
 
-- `python -m pdfarranger_qt` — or `pdfarranger-qt` once installed
-- Optionally with files: `python -m pdfarranger_qt one.pdf two.pdf`
+- `python -m sheaf` — or `sheaf` once installed
+- Optionally with files: `python -m sheaf one.pdf two.pdf`
 
 ## Testing
 
@@ -106,9 +106,9 @@ then wrap the result in the platform's installer format.
 
 | Platform | Command | Produces |
 | --- | --- | --- |
-| Windows | `packaging\build_win.bat` (cmd)<br>`packaging/build_win` (Cygwin, Git Bash) | `installer/PDF_Arranger_Qt_V<version>.exe` |
-| macOS | `packaging/build_mac [dmg\|pkg]` | `PDF_Arranger_Qt_V<version>.dmg` |
-| Linux | `packaging/build_linux [app\|appimage\|deb\|rpm]` | `dist/pdfarranger-qt-<version>-<arch>.{AppImage,deb,rpm}` |
+| Windows | `packaging\build_win.bat` (cmd)<br>`packaging/build_win` (Cygwin, Git Bash) | `installer/Sheaf_V<version>.exe` |
+| macOS | `packaging/build_mac [dmg\|pkg]` | `Sheaf_V<version>.dmg` |
+| Linux | `packaging/build_linux [app\|appimage\|deb\|rpm]` | `dist/sheaf-<version>-<arch>.{AppImage,deb,rpm}` |
 
 All three need `pip install -e ".[dev]"` first. Each also needs one native tool that is
 not a Python package:
@@ -126,13 +126,13 @@ not a Python package:
 
 `packaging/build_linux` builds all three formats by default. Name the ones you want
 instead — `packaging/build_linux deb,rpm` — or pass `app` to stop after PyInstaller and
-run the result straight out of `dist/pdfarranger-qt/`. A missing `dpkg-deb` or `rpmbuild`
+run the result straight out of `dist/sheaf/`. A missing `dpkg-deb` or `rpmbuild`
 is reported and skipped rather than failing the build; a missing `appimagetool` is an
 error, since nothing else can produce an AppImage.
 
 The `.deb` and `.rpm` are built by [packaging/make_linux_package](packaging/make_linux_package)
 from the PyInstaller bundle as it stands, with no AppDir in between. Both install it under
-`/opt/pdfarranger-qt`, with a wrapper in `/usr/bin`, the desktop entry, the 256×256 icon
+`/opt/sheaf`, with a wrapper in `/usr/bin`, the desktop entry, the 256×256 icon
 and `COPYING` in the usual places. `/opt` keeps the bundle's own layout intact — it carries
 a private Qt and finds its catalogues next to the executable, exactly as it does inside the
 AppImage — and the FHS reserves `/opt` for self-contained packages like this one. The
@@ -151,14 +151,14 @@ platform without Qt ever decoding an image file.
 
 The version is four parts, `0.1.0.1349`:
 
-- `0.1.0` is `__version__` in [pdfarranger_qt/\_\_init\_\_.py](pdfarranger_qt/__init__.py),
+- `0.1.0` is `__version__` in [sheaf/\_\_init\_\_.py](sheaf/__init__.py),
   the single place it is written down. `pyproject.toml` must agree, and
   `tests/test_packaging.py` fails if it drifts.
 - `1349` is the build number: `git rev-list --count HEAD`. Nothing is typed by hand, and
   the number identifies the exact commit an installer was cut from.
 
 [tools/gen_version_build.py](tools/gen_version_build.py) writes it to two generated,
-uncommitted files — `pdfarranger_qt/version_build`, which PyInstaller bundles so the
+uncommitted files — `sheaf/version_build`, which PyInstaller bundles so the
 frozen app can report a build number without git, and `build/installer_version`, which
 the Inno Setup script reads. Running from a source checkout needs neither: the package
 asks git directly. **Help ▸ About** shows `0.1.0 (1349)`.
@@ -198,15 +198,15 @@ gestures and where settings are kept.
 ## Configuration
 
 Settings are stored through `QSettings` in the per-user location for the platform — on
-Windows, the registry under `HKEY_CURRENT_USER\Software\pdfarranger`. That scope is
-deliberately unchanged from before the rename (decision D1): moving it would orphan
-saved window geometry, zoom and shortcuts. There is no
+Windows, the registry under `HKEY_CURRENT_USER\Software\Sheaf`. Settings kept while
+this was PDF Arranger Qt are copied across once, on the first start under the new
+name, so nothing is lost to the rename. There is no
 configuration file to edit by hand; everything, including keyboard shortcuts, is in
 **Edit ▸ Preferences**.
 
 ## License
 
-PDF Arranger Qt is free software, licensed under the GNU General Public License version 3 or
+Sheaf is free software, licensed under the GNU General Public License version 3 or
 later — see [COPYING](COPYING).
 
 Copyright © 2008–2017 Konstantinos Poulios, 2018–2025 Jerome Robert and contributors,

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -23,14 +23,14 @@ import pikepdf
 from PySide6.QtWidgets import QApplication
 from support import MESSAGE_BOXES, TEST_PDF, TEXT_PDF, settle, temp_path
 
-from pdfarranger_qt.core import Dims, Sides
+from sheaf.core import Dims, Sides
 
 
 class TestPhase1Actions(unittest.TestCase):
     """The new actions, driven through the window as the user would."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1100, 760)
@@ -183,7 +183,7 @@ class TestPhase2WindowActions(unittest.TestCase):
     """Window handlers, with the modal dialogs stubbed out."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -199,7 +199,7 @@ class TestPhase2WindowActions(unittest.TestCase):
 
     def stub(self, name, value):
         """Replace a dialog class with one whose get_value() returns ``value``."""
-        from pdfarranger_qt import dialogs
+        from sheaf import dialogs
 
         class Stub:
             MODE_SCALE = dialogs.ScaleDialog.MODE_SCALE
@@ -233,7 +233,7 @@ class TestPhase2WindowActions(unittest.TestCase):
         self.assertEqual(self.win.model.pages[0].crop, Sides())
 
     def test_page_size_relative(self):
-        from pdfarranger_qt.dialogs import ScaleDialog
+        from sheaf.dialogs import ScaleDialog
 
         self.stub("ScaleDialog", (0.5, ScaleDialog.MODE_SCALE))
         self.win.view.set_selected_rows([0])
@@ -241,7 +241,7 @@ class TestPhase2WindowActions(unittest.TestCase):
         self.assertAlmostEqual(self.win.model.pages[0].scale, 0.5, places=6)
 
     def test_page_size_crop_and_add_margins_wraps_on_a_blank_sheet(self):
-        from pdfarranger_qt.dialogs import ScaleDialog
+        from sheaf.dialogs import ScaleDialog
 
         bigger = Dims(842, 1191)
         self.stub("ScaleDialog", (bigger, ScaleDialog.MODE_CROP_MARGINS))
@@ -264,7 +264,7 @@ class TestPhase2WindowActions(unittest.TestCase):
         self.assertEqual(self.win.view.selected_rows(), [1])
 
     def test_merge_pages_composites_the_clipboard(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         self.stub("MergeDialog", ("OVERLAY", (0.5, 0.5), 1.0))
         QApplication.clipboard().setText(
@@ -311,14 +311,14 @@ class TestPhase2WindowActions(unittest.TestCase):
                 self.assertEqual(meta[title_key], "A Test Title")
 
     def test_properties_dialog_keeps_unknown_keys(self):
-        from pdfarranger_qt.dialogs import PropertiesDialog
+        from sheaf.dialogs import PropertiesDialog
 
         exotic = {"{http://example.com/}custom": "keep me"}
         d = PropertiesDialog(dict(exotic))
         self.assertEqual(d.value(), exotic)
 
     def test_properties_dialog_prefills_and_drops_blanks(self):
-        from pdfarranger_qt.dialogs import PropertiesDialog
+        from sheaf.dialogs import PropertiesDialog
 
         title_key = "{http://purl.org/dc/elements/1.1/}title"
         d = PropertiesDialog({title_key: "Hello"})
@@ -342,13 +342,13 @@ class TestPhase2WindowActions(unittest.TestCase):
 
 
 def dialogs_defaults():
-    from pdfarranger_qt import dialogs
+    from sheaf import dialogs
 
     return dict(dialogs.PREFERENCES)
 
 class TestPhase3WindowActions(unittest.TestCase):
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -421,7 +421,7 @@ class TestPhase3WindowActions(unittest.TestCase):
     def test_explode_replaces_a_scanned_page_with_its_image(self):
         import tempfile
 
-        from pdfarranger_qt import raster
+        from sheaf import raster
 
         scan = os.path.join(tempfile.mkdtemp(), "scan.pdf")
         raster.export_rasterised_pdf(self.win.model.pages[:1],
@@ -444,7 +444,7 @@ class TestPhase3WindowActions(unittest.TestCase):
         # Choosing a language now applies it, process-wide, rather than only
         # writing the setting -- so this has to put it back, or every test
         # that runs later in this process sees a German window.
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         self.addCleanup(i18n.setup, None)
         self.stub_preferences({
@@ -460,7 +460,7 @@ class TestPhase3WindowActions(unittest.TestCase):
 
     def test_choosing_a_language_applies_it_without_a_restart(self):
         """What Preferences promises, driven the way the user drives it."""
-        from pdfarranger_qt import i18n
+        from sheaf import i18n
 
         self.addCleanup(i18n.setup, None)
         self.assertEqual(self.win.act_save.text(), "&Save")
@@ -476,7 +476,7 @@ class TestPhase3WindowActions(unittest.TestCase):
         self.assertEqual(self.win.act_duplicate.shortcut().toString(), "Ctrl+Shift+K")
 
     def stub_preferences(self, value):
-        from pdfarranger_qt import dialogs
+        from sheaf import dialogs
 
         class Stub:
             def __init__(self, *a, **k):
@@ -494,7 +494,7 @@ class TestHelpMenu(unittest.TestCase):
     """The Help menu's outward links."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
 
@@ -525,7 +525,7 @@ class TestHelpMenu(unittest.TestCase):
         """Patched rather than really opened: this must not launch a browser."""
         from PySide6.QtGui import QDesktopServices
 
-        from pdfarranger_qt import PROJECT_URL, mainwindow
+        from sheaf import PROJECT_URL, mainwindow
 
         opened = []
         original = mainwindow.QDesktopServices.openUrl
@@ -537,7 +537,7 @@ class TestHelpMenu(unittest.TestCase):
         self.assertEqual(opened, [PROJECT_URL])
 
     def test_about_names_the_project_url(self):
-        from pdfarranger_qt import PROJECT_URL, UPSTREAM_URL
+        from sheaf import PROJECT_URL, UPSTREAM_URL
 
         MESSAGE_BOXES.clear()
         self.win.act_about.trigger()
@@ -562,7 +562,7 @@ class TestMenuLifetime(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
 
@@ -613,7 +613,7 @@ class TestPhase4Parity(unittest.TestCase):
     """The upstream features that were missing until phase 4."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1000, 700)
@@ -638,7 +638,7 @@ class TestPhase4Parity(unittest.TestCase):
         """
         from PySide6.QtCore import QProcess
 
-        from pdfarranger_qt import mainwindow
+        from sheaf import mainwindow
 
         calls = []
         original = mainwindow.QProcess.startDetached
@@ -652,10 +652,10 @@ class TestPhase4Parity(unittest.TestCase):
         program, args = calls[0]
         self.assertTrue(program)
         # From source, re-run the package; frozen, the exe takes no arguments.
-        self.assertIn(args, ([], ["-m", "pdfarranger_qt"]))
+        self.assertIn(args, ([], ["-m", "sheaf"]))
 
     def test_new_window_reports_a_failed_launch(self):
-        from pdfarranger_qt import mainwindow
+        from sheaf import mainwindow
 
         original = mainwindow.QProcess.startDetached
         mainwindow.QProcess.startDetached = lambda *a: (False, 0)
@@ -670,7 +670,7 @@ class TestPhase4Parity(unittest.TestCase):
         """The whole point: the file must actually be encrypted."""
         import pikepdf
 
-        from pdfarranger_qt import dialogs
+        from sheaf import dialogs
 
         class Stub:
             def __init__(self, *a, **k):
@@ -696,7 +696,7 @@ class TestPhase4Parity(unittest.TestCase):
 
     def test_cancelling_the_password_dialog_leaves_it_off(self):
         """Checked-but-empty would look encrypted and not be."""
-        from pdfarranger_qt import dialogs
+        from sheaf import dialogs
 
         class Stub:
             def __init__(self, *a, **k):
@@ -773,7 +773,7 @@ class TestPhase4Parity(unittest.TestCase):
         self.assertIn("Export Selection to Rasterized PDF (jpg)…", labels)
 
     def test_rasterised_jpg_writes_a_pdf(self):
-        from pdfarranger_qt import raster
+        from sheaf import raster
 
         out = temp_path("raster.pdf")
         ok = raster.export_rasterised_pdf(
@@ -825,7 +825,7 @@ class TestPhase4Parity(unittest.TestCase):
 class TestWindowTitle(unittest.TestCase):
     """The title follows each platform's convention, not one of them everywhere.
 
-    It used to be "*name - PDF Arranger Qt" on all three. On macOS the
+    It used to be "*name - Sheaf" on all three. On macOS the
     application's name is in the menu bar, so repeating it in every window is a
     Windows convention applied in the wrong place -- Acrobat shows the document
     and nothing else. The modified marker was a hand-rolled leading asterisk,
@@ -833,7 +833,7 @@ class TestWindowTitle(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.addCleanup(self.win.close)
@@ -843,12 +843,12 @@ class TestWindowTitle(unittest.TestCase):
     # -- the convention, checked from any platform -------------------------
 
     def test_a_document_only_title(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.assertEqual(MainWindow.title_for("book.pdf", True), "book.pdf[*]")
 
     def test_a_title_that_names_the_application(self):
-        from pdfarranger_qt.mainwindow import APP_NAME, MainWindow
+        from sheaf.mainwindow import APP_NAME, MainWindow
 
         self.assertEqual(MainWindow.title_for("book.pdf", False),
                          f"book.pdf[*] - {APP_NAME}")
@@ -856,14 +856,14 @@ class TestWindowTitle(unittest.TestCase):
     def test_macos_gets_the_document_only_form(self):
         import sys
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.assertEqual(MainWindow.DOCUMENT_ONLY_TITLE,
                          sys.platform == "darwin")
 
     def test_the_marker_is_qts_placeholder_not_a_star(self):
         """`[*]` becomes the close-button dot on macOS and a star elsewhere."""
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         for document_only in (True, False):
             title = MainWindow.title_for("book.pdf", document_only)
@@ -916,7 +916,7 @@ class TestCompressCommand(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.scan = temp_path("scan.pdf")
         _write_scan(self.scan, pages=2)
@@ -935,7 +935,7 @@ class TestCompressCommand(unittest.TestCase):
 
     def choose(self, settings):
         """Stand in for the modal dialog."""
-        from pdfarranger_qt import dialogs
+        from sheaf import dialogs
 
         original = dialogs.CompressDialog.get_value
         dialogs.CompressDialog.get_value = lambda self: settings
@@ -949,7 +949,7 @@ class TestCompressCommand(unittest.TestCase):
         self.assertTrue(self.win.act_compress.isEnabled())
 
     def test_compressing_moves_the_pages_and_marks_the_document(self):
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         before = self.win.model.pages[0].copyname
         self.choose(compress.PRESETS[compress.BALANCED])
@@ -960,7 +960,7 @@ class TestCompressCommand(unittest.TestCase):
         self.assertEqual(self.win.model.undo.undo_label(), "Compress Images")
 
     def test_the_report_gives_the_two_numbers_that_matter(self):
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         self.choose(compress.PRESETS[compress.BALANCED])
         self.win.compress_images()
@@ -971,7 +971,7 @@ class TestCompressCommand(unittest.TestCase):
 
     def test_the_report_says_where_the_bytes_are_now(self):
         """The half that says what to do next, not just what was done."""
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         self.choose(compress.PRESETS[compress.BALANCED])
         self.win.compress_images()
@@ -982,7 +982,7 @@ class TestCompressCommand(unittest.TestCase):
 
     def test_a_document_with_no_images_is_told_what_it_is_made_of(self):
         """"No images" on its own sounds like a refusal."""
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         vector = MainWindow()
         self.addCleanup(vector.close)
@@ -1009,7 +1009,7 @@ class TestCompressCommand(unittest.TestCase):
     def test_a_document_with_no_images_says_so_and_stops(self):
         """Its own window: opening a second file into this one races the
         renderer, which is a separate matter from compression."""
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         vector = MainWindow()
         self.addCleanup(vector.close)
@@ -1027,7 +1027,7 @@ class TestCompressCommand(unittest.TestCase):
         self.assertFalse(vector.model.undo.can_undo)
 
     def test_undo_puts_the_original_pages_back(self):
-        from pdfarranger_qt import compress
+        from sheaf import compress
 
         before = self.win.model.pages[0].copyname
         self.choose(compress.PRESETS[compress.BALANCED])
@@ -1058,7 +1058,7 @@ class TestClosingAWindowLeavesNothingDangling(unittest.TestCase):
     """
 
     def window(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         win = MainWindow()
         # Closed in reverse order: the flag first, then the window, so a test
@@ -1115,7 +1115,7 @@ class TestTheReadingPositionSurvivesQuitting(unittest.TestCase):
     """
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.show()

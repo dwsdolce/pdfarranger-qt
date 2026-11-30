@@ -1,6 +1,6 @@
 # Compression
 
-**Complete** — [Issue #8](https://github.com/dwsdolce/pdfarranger-qt/issues/8)
+**Complete** — [Issue #8](https://github.com/dwsdolce/sheaf/issues/8)
 is closed. This is the feature set that issue built, the numbers behind it,
 and the trade-offs that decided the defaults. Scope reasoning for the
 surrounding work is [D21](../DECISIONS.md); where a compressed page lands is
@@ -364,7 +364,7 @@ one to grey, and only then resampled.
 eight visits, one object, 23/255 of avoidable generational loss.
 
 **Rasterising the page is the wrong tool, and the issue says otherwise.**
-[Issue #8](https://github.com/dwsdolce/pdfarranger-qt/issues/8) notes that "the
+[Issue #8](https://github.com/dwsdolce/sheaf/issues/8) notes that "the
 raster machinery is already here", which is true and misleading: `raster.py`
 renders whole *pages*, so using it would convert vector text into pixels —
 turning a crisp 0.75 MB text document into a fuzzy several-megabyte one, the

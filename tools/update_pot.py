@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -15,7 +15,7 @@
 # with this program; if not, write to the Free Software Foundation, Inc.,
 # 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
 
-"""Rebuild ``po/pdfarranger.pot`` from the strings this application asks for.
+"""Rebuild ``po/sheaf.pot`` from the strings this application asks for.
 
 Run from the repository root::
 
@@ -55,8 +55,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-PACKAGE = os.path.join(ROOT, "pdfarranger_qt")
-TEMPLATE = os.path.join(ROOT, "po", "pdfarranger.pot")
+PACKAGE = os.path.join(ROOT, "sheaf")
+TEMPLATE = os.path.join(ROOT, "po", "sheaf.pot")
 
 #: What counts as a translatable call, and which arguments hold the messages.
 KEYWORDS = {
@@ -81,9 +81,9 @@ def build():
     from babel.messages.extract import extract_from_dir
 
     catalog = Catalog(
-        project="pdfarranger-qt",
-        copyright_holder="pdfarranger-qt contributors",
-        msgid_bugs_address="https://github.com/dwsdolce/pdfarranger-qt/issues",
+        project="sheaf",
+        copyright_holder="Sheaf contributors",
+        msgid_bugs_address="https://github.com/dwsdolce/sheaf/issues",
         charset="UTF-8",
         creation_date=datetime.datetime.now(datetime.timezone.utc),
     )
@@ -91,7 +91,7 @@ def build():
             PACKAGE, keywords=KEYWORDS, method_map=[("**.py", "python")]):
         # Recorded relative to the repository root, so a reference reads the
         # same as the path a developer would open.
-        where = os.path.join("pdfarranger_qt", filename).replace(os.sep, "/")
+        where = os.path.join("sheaf", filename).replace(os.sep, "/")
         catalog.add(message, locations=[(where, lineno)],
                     auto_comments=comments, context=context)
     return catalog
@@ -152,7 +152,7 @@ def main(argv=None):
         have = set()
 
     added, gone = sorted(wanted - have), sorted(have - wanted)
-    print(f"{len(wanted)} messages in pdfarranger_qt/")
+    print(f"{len(wanted)} messages in sheaf/")
     if added:
         print(f"  {len(added)} not in the template yet, first few:")
         for message in added[:5]:

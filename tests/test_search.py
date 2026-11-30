@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -20,12 +20,12 @@ import unittest
 
 from support import TEXT_PDF
 
-from pdfarranger_qt.core import DocumentSet
+from sheaf.core import DocumentSet
 
 
 class TestSearch(unittest.TestCase):
     def setUp(self):
-        from pdfarranger_qt.search import SearchIndex
+        from sheaf.search import SearchIndex
 
         self.docs = DocumentSet()
         self.pages = self.docs.add_file(TEXT_PDF)
@@ -75,7 +75,7 @@ class TestSearch(unittest.TestCase):
 
     def test_options_reach_the_engine(self):
         """The reason this engine exists: QPdfSearchModel took no options."""
-        from pdfarranger_qt.find import Query
+        from sheaf.find import Query
 
         hits = self.index.search(Query("tests", case_sensitive=True),
                                  self.pages, self.files())

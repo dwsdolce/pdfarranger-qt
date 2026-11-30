@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -28,8 +28,8 @@ from PySide6.QtGui import QImage, QPainter
 from PySide6.QtWidgets import QStyleOptionViewItem
 from support import TEST_PDF, TEXT_PDF, settle
 
-from pdfarranger_qt.core import DocumentSet, Sides
-from pdfarranger_qt.search import SearchIndex
+from sheaf.core import DocumentSet, Sides
+from sheaf.search import SearchIndex
 
 
 class TestMatchRectangles(unittest.TestCase):
@@ -113,7 +113,7 @@ class TestMatchRectangles(unittest.TestCase):
 
 class TestModelCarriesTheMatches(unittest.TestCase):
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -163,7 +163,7 @@ class TestTheDelegateDrawsThem(unittest.TestCase):
     """The point of the exercise: something appears on the thumbnail."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -52,7 +52,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TREE = os.path.join(ROOT, "d" + "ocs")
 
 #: Where source lives. Anything else in the tree is data or documentation.
-SOURCES = ("pdfarranger_qt", "tests", "tools")
+SOURCES = ("sheaf", "tests", "tools")
 
 #: A reference to one of the project's own documents, by path.
 DOCUMENT = re.compile(r"\b" + "d" + r"ocs/[A-Za-z0-9._-]+\.md\b")

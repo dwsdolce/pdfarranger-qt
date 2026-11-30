@@ -223,7 +223,7 @@ NON_UNIQUE design (see the upstream wiki notes in [PORTING-NOTES.md](PORTING-NOT
 
 **Windows and Linux are untouched by this**, and for a reason worth writing
 down: on both, a document opened from the desktop really *does* arrive as a
-command-line argument -- Linux through `Exec=pdfarranger-qt %U` with
+command-line argument -- Linux through `Exec=sheaf %U` with
 `MimeType=application/pdf` in the desktop entry, Windows through the installer's
 `"{app}\{exe}" "%1"` -- which `main()` has always handled. `QEvent.FileOpen` is
 never emitted there at all, so the new handler is inert. macOS was the odd one

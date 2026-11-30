@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -47,7 +47,7 @@ class SignedWindowCase(unittest.TestCase):
     """A window with one signed document open in it."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.path = a_signed_file()
         self.win = MainWindow()
@@ -129,7 +129,7 @@ class TestASignedDocumentIsNeverInCompany(unittest.TestCase):
     """The three routes that would put another file beside it."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.signed_path = a_signed_file("company.pdf")
         self.win = MainWindow()

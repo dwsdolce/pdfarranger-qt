@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -72,7 +72,7 @@ def tagged_form(sequence=(2, 0, 1)):
 
 
 def names(pdf):
-    from pdfarranger_qt import forms
+    from sheaf import forms
 
     fields = forms.fields_in(pdf)
     return [f.name for f in forms.tab_order(pdf, fields)]
@@ -128,7 +128,7 @@ class TestTheOrderTheFileDeclares(unittest.TestCase):
         self.assertEqual(names(pdf), ["f2", "f0", "f1"])
 
     def test_pages_never_interleave(self):
-        from pdfarranger_qt import forms
+        from sheaf import forms
 
         pdf, _annots = form_with()
         self.addCleanup(pdf.close)
@@ -151,7 +151,7 @@ class TestTabWalksTheForm(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -281,8 +281,8 @@ class TestTheReaderSeesTheSameOrderAsTheFile(unittest.TestCase):
     def test_the_order_survives_the_export(self):
         from support import temp_path
 
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import get_in_memory_pdf
+        from sheaf.core import DocumentSet
+        from sheaf.export import get_in_memory_pdf
 
         source = temp_path("tabbed.pdf")
         built = tagged_form(sequence=(2, 0, 1))
@@ -304,7 +304,7 @@ class TestTheFaultsFoundInUse(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)

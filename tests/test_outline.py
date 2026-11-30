@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -26,7 +26,7 @@ import unittest
 
 from support import FIXTURES, settle
 
-from pdfarranger_qt.outline import (
+from sheaf.outline import (
     BOLD,
     ITALIC,
     Bookmark,
@@ -254,7 +254,7 @@ class TestOutlineThroughEditing(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -416,7 +416,7 @@ class TestBookmarkCommands(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -765,7 +765,7 @@ class TestOutlineSurvivesASave(unittest.TestCase):
 
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.dir = tempfile.mkdtemp()
         self.addCleanup(__import__("shutil").rmtree, self.dir, ignore_errors=True)
@@ -787,7 +787,7 @@ class TestOutlineSurvivesASave(unittest.TestCase):
 
     def reload(self):
         """Open the saved file in a fresh window and return its outline."""
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
         second = MainWindow()
         self.addCleanup(second.close)
         second.modified = False
@@ -851,7 +851,7 @@ class TestOutlineSurvivesASave(unittest.TestCase):
         self.assertEqual(reloaded.roots[0].view[2], 700.0)
 
     def test_a_heading_comes_back_as_a_heading(self):
-        from pdfarranger_qt.outline import Bookmark
+        from sheaf.outline import Bookmark
         self.win.model.outline.roots.insert(0, Bookmark("Part One", None))
         self.save()
         reloaded = self.reload()
@@ -888,7 +888,7 @@ class TestOutlineSurvivesASave(unittest.TestCase):
         part = os.path.join(self.dir, "part.pdf")
         self.win._write([part], self.win.model.pages[:2], mark_saved=False,
                         outline=self.win.model.outline)
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
         second = MainWindow()
         self.addCleanup(second.close)
         second.modified = False
@@ -912,7 +912,7 @@ class TestDragToReNest(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -1045,7 +1045,7 @@ class TestClosingADocument(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -1099,7 +1099,7 @@ class TestMovingPagesALongWay(unittest.TestCase):
     def setUp(self):
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -1179,7 +1179,7 @@ class TestMovingPagesALongWay(unittest.TestCase):
         `copy_selected` fails and `cut_selected` never gets as far as the part
         under test. The path exercised here is the one paste actually uses.
         """
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
         original = self.win.model.pages[3]
         rebuilt = self.win.docs.pages_from_clipboard(
             clipboard.parse(clipboard.serialize([original])))
@@ -1196,7 +1196,7 @@ class TestMovingPagesALongWay(unittest.TestCase):
         duplicating them. It is simply not a move -- and on a document too long
         to scroll, a move is what you wanted.
         """
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
         original = self.win.model.pages[3]
         rebuilt = self.win.docs.pages_from_clipboard(
             clipboard.parse(clipboard.serialize([original])))
@@ -1265,7 +1265,7 @@ class TestBookmarkAppearance(unittest.TestCase):
         import pikepdf
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.dir = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.dir, ignore_errors=True)
@@ -1399,7 +1399,7 @@ class TestOutlineExpansion(unittest.TestCase):
         import pikepdf
         from PySide6.QtWidgets import QApplication  # noqa: F401
 
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.dir = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.dir, ignore_errors=True)

@@ -4,8 +4,8 @@ REM
 REM   packaging\build_win.bat
 REM
 REM Produces:
-REM   dist\pdfarranger-qt\          the PyInstaller bundle
-REM   installer\PDF_Arranger_Qt_V<version>.exe
+REM   dist\sheaf\          the PyInstaller bundle
+REM   installer\Sheaf_V<version>.exe
 REM
 REM Requires Inno Setup 6 (https://jrsoftware.org/isdl.php) and a venv with the
 REM dev extra installed: pip install -e ".[dev]"
@@ -57,7 +57,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-REM Writes pdfarranger_qt\version_build for the frozen app, and
+REM Writes sheaf\version_build for the frozen app, and
 REM build\installer_version for the Inno Setup script. The full version
 REM (e.g. 0.1.0.37) matches what the spec file produces.
 for /f %%v in ('python tools\gen_version_build.py --print') do set VERSION=%%v
@@ -70,7 +70,7 @@ echo Creating installer for version %VERSION%
 REM ===============================================
 REM Run pyinstaller
 REM ===============================================
-pyinstaller -y packaging\pdfarranger-qt.spec
+pyinstaller -y packaging\sheaf.spec
 if errorlevel 1 (
     echo Running pyinstaller failed
     exit /b 1
@@ -79,7 +79,7 @@ if errorlevel 1 (
 REM ===============================================
 REM Prepare installer path
 REM ===============================================
-set "installer_file=%cd%\packaging\pdfarranger-qt.iss"
+set "installer_file=%cd%\packaging\sheaf.iss"
 set "ISCC_PATH=C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
 
 if not exist "%ISCC_PATH%" (
@@ -99,4 +99,4 @@ if errorlevel 1 (
     exit /b 1
 )
 
-echo Installer created successfully: installer\PDF_Arranger_Qt_V%VERSION%.exe
+echo Installer created successfully: installer\Sheaf_V%VERSION%.exe

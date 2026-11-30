@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Build build/pdfarranger-qt.icns from the hicolor icon set.
+# Build build/sheaf.icns from the hicolor icon set.
 #
 #   packaging/make_icns.sh
 #
@@ -19,8 +19,8 @@ cd "$(dirname "$0")/.."
 
 SRC_DIR=data/icons/hicolor
 OUT_DIR=build
-ICONSET="$OUT_DIR/pdfarranger-qt.iconset"
-LARGEST="$SRC_DIR/256x256/apps/com.github.jeromerobert.pdfarranger.png"
+ICONSET="$OUT_DIR/sheaf.iconset"
+LARGEST="$SRC_DIR/256x256/apps/sheaf.png"
 
 if [ ! -f "$LARGEST" ]; then
     echo "make_icns: $LARGEST is missing"
@@ -34,7 +34,7 @@ mkdir -p "$ICONSET"
 # the hand-drawn PNG of that size where one exists; the rest are scaled.
 copy_or_scale() {
     local size="$1" name="$2"
-    local exact="$SRC_DIR/${size}x${size}/apps/com.github.jeromerobert.pdfarranger.png"
+    local exact="$SRC_DIR/${size}x${size}/apps/sheaf.png"
     if [ -f "$exact" ]; then
         cp "$exact" "$ICONSET/$name"
     else
@@ -53,7 +53,7 @@ copy_or_scale 512  icon_256x256@2x.png
 copy_or_scale 512  icon_512x512.png
 copy_or_scale 1024 icon_512x512@2x.png
 
-iconutil -c icns "$ICONSET" -o "$OUT_DIR/pdfarranger-qt.icns"
+iconutil -c icns "$ICONSET" -o "$OUT_DIR/sheaf.icns"
 rm -rf "$ICONSET"
 
-echo "make_icns: wrote $OUT_DIR/pdfarranger-qt.icns"
+echo "make_icns: wrote $OUT_DIR/sheaf.icns"

@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -27,8 +27,8 @@ import unittest
 import pikepdf
 from support import QtDocumentTestCase, temp_path
 
-from pdfarranger_qt import viewer
-from pdfarranger_qt.export import HAS_PIKEPDF8, SaveOptions, export
+from sheaf import viewer
+from sheaf.export import HAS_PIKEPDF8, SaveOptions, export
 
 #: Something to put in the file, so a metadata test has something to remove.
 #: XMP tags, which is what the properties dialog deals in; the Info dictionary
@@ -199,7 +199,7 @@ class TestObjectStreamsAreAlwaysWritten(unittest.TestCase):
     """
 
     def test_they_are_written_whatever_else_is_asked_for(self):
-        from pdfarranger_qt.export import SaveOptions
+        from sheaf.export import SaveOptions
 
         for options in (SaveOptions(), SaveOptions(compress=True),
                         SaveOptions(linearize=True),
@@ -211,7 +211,7 @@ class TestObjectStreamsAreAlwaysWritten(unittest.TestCase):
 
     def test_compress_still_only_means_recompressing(self):
         """The checkbox keeps its own meaning, which is now its whole meaning."""
-        from pdfarranger_qt.export import SaveOptions
+        from sheaf.export import SaveOptions
 
         plain = SaveOptions().save_kwargs()
         self.assertNotIn("compress_streams", plain)
@@ -223,7 +223,7 @@ class TestObjectStreamsAreAlwaysWritten(unittest.TestCase):
 
     def test_a_saved_document_really_has_them(self):
         """The kwargs are a claim; the file is the evidence."""
-        from pdfarranger_qt.export import SaveOptions, balance_page_tree
+        from sheaf.export import SaveOptions, balance_page_tree
 
         pdf = pikepdf.Pdf.new()
         for number in range(300):
@@ -257,13 +257,13 @@ class TestMetadataSurvivesTheSave(unittest.TestCase):
     """
 
     def test_a_bag_is_looked_inside(self):
-        from pdfarranger_qt import metadata
+        from sheaf import metadata
 
         self.assertTrue(metadata._pikepdf_meta_is_valid({"508"}))
         self.assertTrue(metadata._pikepdf_meta_is_valid({"CQF", "other"}))
 
     def test_every_container_is_looked_inside(self):
-        from pdfarranger_qt import metadata
+        from sheaf import metadata
 
         for value in (["a", "b"], ("a",), frozenset({"a"}), "plain"):
             with self.subTest(value=value):
@@ -272,7 +272,7 @@ class TestMetadataSurvivesTheSave(unittest.TestCase):
     def test_what_pikepdf_cannot_read_is_still_refused(self):
         """The guard still has its job: these raise inside `re.sub`, and
         reporting them as valid would move the failure rather than skip it."""
-        from pdfarranger_qt import metadata
+        from sheaf import metadata
 
         for value in (None, 3, [3], {3}, [None]):
             with self.subTest(value=value):
@@ -294,7 +294,7 @@ class TestMetadataSurvivesTheSave(unittest.TestCase):
         """
         import pikepdf
 
-        from pdfarranger_qt import metadata
+        from sheaf import metadata
 
         path = temp_path("bagged.pdf")
         pdf = pikepdf.Pdf.new()
@@ -329,7 +329,7 @@ class TestMetadataSurvivesTheSave(unittest.TestCase):
 
         import pikepdf
 
-        from pdfarranger_qt import metadata
+        from sheaf import metadata
 
         path = temp_path("trapped.pdf")
         pdf = pikepdf.Pdf.new()
@@ -353,7 +353,7 @@ class TestMetadataSurvivesTheSave(unittest.TestCase):
         """The filter must not become a way of losing the mappable ones."""
         import pikepdf
 
-        from pdfarranger_qt import metadata
+        from sheaf import metadata
 
         path = temp_path("mappable.pdf")
         pdf = pikepdf.Pdf.new()

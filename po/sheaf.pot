@@ -1,0 +1,3074 @@
+# Translations template for sheaf.
+# Copyright (C) 2026 Sheaf contributors
+# This file is distributed under the same license as the sheaf project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: sheaf VERSION\n"
+"Report-Msgid-Bugs-To: https://github.com/dwsdolce/sheaf/issues\n"
+"POT-Creation-Date: 2026-11-30 21:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: sheaf/app.py sheaf/mainwindow.py
+msgid "_Save"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/reader.py
+#, python-brace-format
+msgid "Page {}"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Empty note"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/notepanel.py
+msgid "Cancel"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Remove Last Stroke"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Complete"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/toolstrip.py
+msgid "Properties..."
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Remove Last Point"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Open Link"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Copy Link Address"
+msgstr ""
+
+#: sheaf/canvas.py
+#, python-brace-format
+msgid "Go to {}"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Follow Link"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/mainwindow.py
+msgid "Copy"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Highlight text"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Underline text"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Strikethrough text"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Add note to text"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Add a comment to replace text"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Select All"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Open Pop-Up Note"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/mainwindow.py
+msgid "Reply"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Delete Thread"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/mainwindow.py sheaf/reader.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
+msgid "Delete"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/mainwindow.py
+msgid "Set status"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/mainwindow.py
+msgid "Copy Text"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Enable Text Selection"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Make current properties default"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Save Embedded File to Disk..."
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Flip Line"
+msgstr ""
+
+#: sheaf/canvas.py
+#, python-format
+msgid "%d Reply"
+msgstr ""
+
+#: sheaf/canvas.py
+#, python-format
+msgid "%d Replies"
+msgstr ""
+
+#: sheaf/canvas.py
+#, python-format
+msgid "%d Status"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/notepanel.py
+msgid "Status"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Attached file"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Remove Vertex"
+msgstr ""
+
+#: sheaf/canvas.py
+msgid "Insert Vertex"
+msgstr ""
+
+#: sheaf/canvas.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
+msgid "Strikethrough"
+msgstr ""
+
+#: sheaf/core.py sheaf/mainwindow.py
+msgid "Image files are only supported with img2pdf"
+msgstr ""
+
+#: sheaf/core.py
+msgid "File not found"
+msgstr ""
+
+#: sheaf/core.py
+msgid "Invalid file format"
+msgstr ""
+
+#: sheaf/core.py
+msgid "Data not yet available"
+msgstr ""
+
+#: sheaf/core.py
+msgid "Unsupported security scheme"
+msgstr ""
+
+#: sheaf/core.py
+msgid "Unknown file format"
+msgstr ""
+
+#: sheaf/core.py
+msgid "Image format is not supported by img2pdf"
+msgstr ""
+
+#: sheaf/core.py
+msgid "File is neither pdf nor image"
+msgstr ""
+
+#: sheaf/core.py
+msgid "Cannot open document"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Paper size"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Custom"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "mm"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Width"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Height"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Keep aspect ratio"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Portrait"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Landscape"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Orientation"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Range Select"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Select range of pages: "
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Use a comma to separate page numbers, a dash to select a range of pages. \n"
+"e.g. : \"1,3,5-7,9\""
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Insert Blank Page"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Page size"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Fit to paper"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Relative"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Scale"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Scale & Add margins"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Crop & Add margins"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Fit mode"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Scale factor"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Hide Margins"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Crop Margins"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/textpalette.py
+msgid "Left"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/textpalette.py
+msgid "Right"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Top"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Bottom"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Margins"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Same for all sides"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Split Pages"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Vertical Splits"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Horizontal Splits"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Pages per Sheet"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Automatic"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Automatic turns the sheet sideways when that lets the pages come out larger."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Empty space left around each page."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Layout"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Columns"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Rows"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Sheet"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Gap"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/properties.py
+msgid "Appearance"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
+msgid "Bold"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/notepanel.py sheaf/reader.py sheaf/textpalette.py
+msgid "Italic"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/textpalette.py
+msgid "Font"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/textpalette.py
+msgid "Size"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py sheaf/properties.py sheaf/stamppalette.py
+#: sheaf/toolstrip.py
+msgid "Colour"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/properties.py sheaf/toolstrip.py
+msgid "Opacity"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Position"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Angle"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Add Page Numbers"
+msgstr ""
+
+#: sheaf/dialogs.py
+#, python-format
+msgid "%s is replaced by the page number, %s by the number of pages."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Leave the first page unnumbered"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "It is still counted; a title page just does not carry a number."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Format"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Start at"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Numbering"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Add Watermark"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "DRAFT"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/stamppalette.py
+msgid "Text"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Watermark"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Compress Images"
+msgstr ""
+
+#: sheaf/dialogs.py
+#, python-format
+msgid "%(count)d images, %(size)s"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Screen"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Balanced"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Print"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Unchanged"
+msgstr ""
+
+#: sheaf/dialogs.py
+#, python-format
+msgid ""
+"Images painted at a higher resolution than this are shrunk to it. Leaving it"
+" unchanged still re-encodes them, which is worth about 40% on a scan and "
+"costs no sharpness."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Images below this are left exactly as they are. Without it a logo at its "
+"natural size would be made larger and blurrier."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Lower loses more detail. Below about 60 the losses start to show on text."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Convert to greyscale"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Level"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Resolution"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Only images above"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Quality"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "This cannot be undone by saving — undo it in the document."
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Merge Pages"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Overlay"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Underlay"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/stamp.py sheaf/textpalette.py
+msgid "Centre"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Middle"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Horizontal"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Vertical"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Edit properties"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "System"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Light"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Dark"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Preferences"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "System setting"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Language"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Theme"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/properties.py
+msgid "General"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Fit to page"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Actual size"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Auto Rotate"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Pages are rasterised at this resolution before being sent to the printer. "
+"Lower it if printing is slow: the printer driver has less to process."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Scale mode"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Pixels/inch:"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Printing"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Preserve document information from the first file opened"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "When checked: use document properties from the first file opened."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "When unchecked: merge bookmarks from all documents."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Optimize for the web (linearize)"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Lay the file out so a browser can show page one before the rest has "
+"downloaded."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Recompress streams and pack objects"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Recompress the file's streams and pack its objects together."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"This does not touch the images. To make a file of scans smaller, use Page ▸ "
+"Compress Images."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Saving/exporting to single file"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Greyscale"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Image Export"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Keyboard shortcuts"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Viewer Preferences"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Open showing:"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Page layout:"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "On opening"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Window"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Readers are free to ignore all of this."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Password"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Confirm password"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Enter a password, or cancel to leave the document unencrypted."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "The passwords do not match."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Reset"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Find"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Find:"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Case sensitive"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Whole words only"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Regular expression"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Wrap around"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Carry on from the other end of the document when the last match is passed."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Interpret the text as a regular expression, so that \"tap(s|ping)\" matches "
+"either word."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Page"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Previous"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Next"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+#, python-format
+msgid "Not a valid pattern: %s"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "No matches"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+#, python-format
+msgid "%d match"
+msgid_plural "%d matches"
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+#, python-format
+msgid "%(number)d of %(total)d"
+msgstr ""
+
+#: sheaf/dialogs.py
+#, python-format
+msgid "(first %d listed)"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "A regular expression states its own word boundaries, with \\b."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Description"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
+"Everything happens in memory against the pages you can see; nothing is "
+"written until you save."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"It is a front end for pikepdf. Page content is never rewritten — only page "
+"order, geometry and composition."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Command line"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Files given on the command line are opened as one document. "
+"<code>--version</code> prints the version and exits."
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Reading"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"The application opens in <b>read mode</b>: a continuous page view for "
+"reading the document rather than rearranging it. <b>View ▸ Arrange Mode</b> "
+"(Ctrl+E) swaps to the thumbnail grid and back."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Reading shows the document <i>as edited</i>: rotations, crops, deletions and"
+" reordering are all applied, so what you read is what you would get if you "
+"saved. Page-editing commands are disabled while reading — bookmarks are the "
+"exception, and are edited here and nowhere else."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"The page you are on follows you between the two modes. Switching to read "
+"mode opens at the page selected in the grid, the first of them if several "
+"are selected; switching back scrolls the grid to the page you were reading, "
+"without disturbing what you had selected. With nothing selected, reading "
+"resumes where you left off — your place in each document is remembered "
+"between visits."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"The toolbar shows which page you are on and how many there are; type a "
+"number into it to jump there, or use <b>Ctrl+G</b>."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Continuous Scroll</b> is on by default; turning it off shows one "
+"page at a time. <b>View ▸ Facing Pages</b> puts two pages side by side, the "
+"way a book falls open. Both settings are remembered."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Moving around a document"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"One rule for the arrow keys: <b>the modifier decides what moves</b>. Nothing"
+" scrolls the view, Option (Alt) moves the text cursor, Shift extends the "
+"selection, Command (Ctrl) jumps to an edge, and Fn — Page Up, Page Down, "
+"Home and End — jumps further. None of it changes according to whether a text"
+" cursor happens to be on the page."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Keys"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Continuous"
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/viewer.py
+msgid "One page at a time"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "scroll one line"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "top of the previous / next page"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "previous / next page"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "scroll one screen"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "start / end of the document"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "move the text cursor, by character or line"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "extend the selection, by character or line"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "move the text cursor one word"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "extend the selection one word"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "cursor to the start / end of the line"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "cursor to the start / end of the document"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Add Shift to a Command or Option combination to extend the selection instead"
+" of moving — <b>Shift+Command+→</b> selects to the end of the line. Adding "
+"Option works by the word rather than the character. On Windows and Linux, "
+"read Command as Ctrl and Option as Alt; the table is the same everywhere."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Selecting and copying text"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Drag across the page to select text, across page boundaries if you keep "
+"going. <b>Double-click</b> selects a word. <b>Ctrl/Cmd+C</b> copies, "
+"<b>Ctrl/Cmd+A</b> selects the text of the page you are on, and <b>Esc</b> "
+"clears the selection. The same commands are on the right-click menu."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Shift+click</b> extends an existing selection to where you clicked. The "
+"end you are moving grows out to a whole word, because a single click is an "
+"imprecise way to point at one character; the end you started from stays "
+"exactly where you put it. Dragging selects by character throughout, since "
+"you can watch it and stop where you like."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Clicking on text leaves a blinking <b>text cursor</b>. That is what "
+"Shift+arrow extends from, and what the Option and Command combinations above"
+" move. It stays where you put it — scrolling, paging and clicking off the "
+"page all leave it alone — until you press Esc or open another document."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Following links"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Click a link to follow it. Links to a page in the same document jump there; "
+"links to the web open in your browser. Hovering over one shows where it "
+"goes, which is worth reading before you click: many links in a PDF are not "
+"written by its author at all but inferred from the text, so what a link "
+"points at is not always what the words appear to say."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Only ordinary web and mail links are handed to the system — http, https, "
+"mailto and ftp. A document is a file that arrived from somewhere, and "
+"anything else it asks to open is refused and reported rather than acted on."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Right-clicking a link offers <b>Open Link</b> and <b>Copy Link Address</b>."
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "Bookmarks"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Bookmarks</b> (F4), and the button on the reading toolbar, show "
+"and hide the panel. It appears by itself for a document that has bookmarks "
+"and stays out of the way for one that has none — open it there to start "
+"making some. Drag the divider beside it to make the panel wider or narrower;"
+" the width is remembered."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"The sidebar shows the document's bookmarks. Click one to jump to it. "
+"Everything below is on the sidebar's right-click menu, and every command can"
+" be undone."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Bookmark Here</b> makes one pointing at the page you are reading, "
+"named after whatever text you have selected — so select a heading, then add."
+" With nothing selected it is named after the page. <b>Add Child Bookmark "
+"Here</b> does the same, nested under the entry you clicked."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Rename</b> edits the title in place. <b>Re-home to This Page</b> points "
+"an existing bookmark at the page you are on, keeping its title. "
+"<b>Delete</b> removes an entry and <i>promotes</i> its children into its "
+"place; <b>Delete with Children</b> removes the whole branch."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Drag entries within the sidebar to re-nest or reorder them. <b>Expand All "
+"Children</b> and <b>Collapse All Children</b> open or shut a whole branch at"
+" once."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Style</b> sets a bookmark bold or italic, or gives it a colour, as the "
+"tree shows."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"A bookmark whose page has been deleted is <b>greyed out</b> rather than "
+"removed: its title may still be worth keeping, and you can point it "
+"somewhere else with Re-home. Undoing the deletion reconnects it. <b>Delete "
+"Dangling Bookmarks</b> clears them all out; it leaves alone any entry that "
+"points nowhere on purpose, which is a legitimate way to write a heading."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Bookmark edits are part of the document and are written when you save, along"
+" with each entry's colour and style and which branches are left open. The "
+"one thing that cannot be saved is a bookmark with no page: there is no way "
+"to record “points at a page that is gone”, so it comes back as a heading "
+"with its title intact."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Arranging pages"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Drag pages to reorder them. Hold <b>Ctrl</b> while dropping to copy instead "
+"of move."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Drag pages onto another window of the application to copy them there, or use"
+" ordinary copy and paste."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Paste As Odd/Even Pages</b> interleaves the clipboard with the document —"
+" this is how two single-sided scans of a double-sided original are "
+"recombined. If the second scan came off a duplex feeder it will be in "
+"reverse order; use <b>Arrange ▸ Reverse Order</b> on it first."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"To move pages a long way, use <b>Move to Start</b>, <b>Move to End</b> or "
+"<b>Move to Page…</b> rather than dragging — in a long document the far end "
+"is a great deal of scrolling away. They are on the Edit menu and on the "
+"right-click menu, and <b>Move to Page…</b> asks for the number the page "
+"should <i>become</i>."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Prefer these to cut and paste for moving. A pasted page is a <i>new</i> page"
+" as far as the document is concerned, so any bookmarks pointing at the "
+"original are left behind with nowhere to go. Moving keeps the page itself, "
+"and its bookmarks come with it."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Stamping and tiling"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Add Page Numbers…</b> and <b>Page ▸ Add Watermark…</b> draw text "
+"onto the selected pages. Both add a <i>layer</i> rather than rewriting the "
+"page, so both can be undone and neither touches the file you opened."
+msgstr ""
+
+#: sheaf/dialogs.py
+#, python-brace-format
+msgid ""
+"Page numbers follow the arrangement, not the source document: they are "
+"numbered in the order the pages are in now. <code>{n}</code> in the format "
+"is the page number and <code>{total}</code> the number of pages, so "
+"<code>Page {n} of {total}</code> does what it looks like."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Arrange ▸ Pages per Sheet…</b> tiles several pages onto one, in reading "
+"order — the printer's <i>N-up</i>. The sheet turns sideways when that lets "
+"the pages come out larger, which is why two-up gives a landscape sheet and "
+"four-up does not."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Saving a document"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Optimize for the web</b> in Preferences lays the saved file out so a "
+"browser can show the first page before the rest has arrived. <b>Compress</b>"
+" repacks its streams and objects; how much that saves depends entirely on "
+"the file, and one full of photographs will barely move."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>File ▸ Remove All Metadata</b> is a switch, like Password: turn it on and"
+" the next save writes a document with no title, no author and no record of "
+"what produced it. Edit Properties greys out while it is on, because there "
+"would be nothing to edit."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>File ▸ Viewer Preferences…</b> is how the saved document asks a reader to"
+" open it — with the bookmarks showing, two pages at a time, and so on. "
+"Readers are free to ignore all of it. The settings are read from the file "
+"you opened, so a document that already had them keeps them."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>File ▸ Repair Document…</b> rebuilds a damaged PDF. It works on a file "
+"you pick rather than the one on screen, because the file worth repairing is "
+"usually one this application cannot open properly either. It reports what it"
+" found before writing anything."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Mouse"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "<b>Ctrl + scroll</b> — zoom"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "<b>Shift + scroll</b> — scroll sideways"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "<b>Alt + scroll</b> — scroll exactly one row"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "<b>Double-click</b> — fit the page to the window, and back"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Click and drag</b> on empty space — rubber-band select; keep scrolling to"
+" extend it"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Moving around the grid"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Arrow keys</b> move between pages, <b>Page Up</b> and <b>Page Down</b> "
+"move a screenful at a time, and <b>Home</b> and <b>End</b> jump to the first"
+" and last page. Hold <b>Shift</b> with any of them to extend the selection."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Fit One Page</b> (F) scales so a whole page fits in the window and shows "
+"one page per row — use it to work on a single page at a time. <b>Fit "
+"Multiple Pages</b> (Shift+M) uses the same scale but lets as many pages sit "
+"side by side as the window takes. <b>Fit Width</b> (Shift+F) fills the "
+"window across instead, which shows the page wider but taller than the "
+"window. Double-clicking the grid toggles Fit One Page on and off."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"With pages selected, all three fit the selection rather than the whole "
+"document."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Finding text"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>Edit ▸ Find</b> (Ctrl+F) opens a panel that stays open while you work, so"
+" you can walk through the results without closing it. It lists every match "
+"with the text around it: pick one to go straight there, or use <b>Next</b> "
+"and <b>Previous</b> — F3 and Shift+F3, which keep working when the panel is "
+"closed."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"The counter beside the field says which match you are on and how many there "
+"are, counting individual matches rather than pages: a phrase can occur "
+"several times on one page."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Three options change what counts as a match. <b>Case sensitive</b> "
+"distinguishes \"Tap\" from \"tap\". <b>Whole words only</b> ignores a match "
+"inside a longer word, so \"tap\" no longer finds \"tapping\". <b>Regular "
+"expression</b> treats what you type as a pattern — \"tap(s|ping)\" matches "
+"either word, \"^Chapter\" only where it begins a line — and takes over from "
+"whole words, since a pattern states its own boundaries with \\b. <b>Wrap "
+"around</b> decides whether Next carries on from the start of the document "
+"after the last match."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"While reading, Next scrolls to the match and picks it out from the others on"
+" the page. While arranging, it selects the page the match is on and boxes "
+"every hit on the thumbnail; <b>Find All</b> selects every page that matches "
+"at once. Either way one position is shared, so switching between reading and"
+" arranging keeps your place."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"The boxes clear as soon as you change the document, since the pages they "
+"were drawn for may have moved. The phrase and the options survive — Next "
+"searches again and carries on."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Text is searched as the document will be <i>saved</i>, not as it sits in the"
+" original file, so a page you have cropped is searched cropped. A page that "
+"is a scanned image with no text layer cannot be searched at all; nothing in "
+"it will ever match."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Every shortcut can be changed in <b>Edit ▸ Preferences ▸ Keyboard "
+"shortcuts</b>, where they are listed under the menu each one belongs to."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Passwords"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Opening an encrypted document asks for its password, which is remembered "
+"until the document is closed."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>File ▸ Password</b> encrypts the document when it is next saved. It is a "
+"switch: turn it on and you are asked for a password, turn it off and the "
+"next save is unencrypted. The password is never written to your settings, so"
+" it applies to this session only — and if you forget it, the file cannot be "
+"recovered."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"<b>File ▸ Unlock</b> goes the other way: open the document with its "
+"password, choose Unlock, and the next save writes it without one. It is only"
+" available when there is encryption to remove."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Files"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Settings are stored by Qt in the per-user location for this platform; on "
+"Windows that is the registry under "
+"<code>HKEY_CURRENT_USER\\Software\\Sheaf</code>. There is no configuration "
+"file to edit by hand."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Credits"
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid ""
+"Sheaf is a PySide6 port of PDF Arranger, which is itself derived from PDF-"
+"Shuffler. It is a separate project and not affiliated with either."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Original authors: Konstantinos Poulios, Jerome Robert."
+msgstr ""
+
+#: sheaf/dialogs.py
+msgid "Licensed under the GNU General Public License version 3 or later."
+msgstr ""
+
+#: sheaf/dialogs.py sheaf/mainwindow.py
+msgid "User Guide"
+msgstr ""
+
+#: sheaf/export.py
+msgid "Merged form fields share a name, so they will share a value: "
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Insert pages from another PDF or an image"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Needs pages copied from a document"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_New Window"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Open"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Import"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Save _As…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "E_xport Selection to a Single File…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Close"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Quit"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Undo"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Redo"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Select _All"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Invert Selection"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Delete"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Duplicate"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Rotate _Left"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Rotate Right"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Zoom _In"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Zoom _Out"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Reset Zoom"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Project on GitHub"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_About"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Cu_t"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Copy"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paste _After"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paste _Before"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paste As _Odd Pages"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paste As _Even Pages"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Deselect All"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Select _Odd Pages"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Select _Even Pages"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "All From _Same File"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Same Page _Format"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Move to Start"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Move to End"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Move to Page…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Reverse Order"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Swap Odd/Even"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Split (unimposition)"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Export _All Pages to Individual Files…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Export Selection to _Individual Files…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Crop Margins…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Hide Margins…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Page Size…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Insert Blan_k Page…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Split Pages…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Merge Pages…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Generate (imposition)"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Pages per S_heet…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Add Page N_umbers…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Add _Watermark…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Compress _Images…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Pass_word"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Unlock"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Edit _Properties"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Viewer Preferences…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Remove All _Metadata"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Repair Document…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Crop White Borders"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Export Selection to _PNG Images…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Export Selection to _JPG Images…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Export Selection to _Rasterized PDF (png)…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Export Selection to _Rasterized PDF (jpg)…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Copy _Image"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Explode into Images"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Print…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Find…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Find Next"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Find Previous"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Find All"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Markup _Tools"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Select _Range"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paste As O_verlay…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paste As _Underlay…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Fit _One Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Fit _Multiple Pages"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Fit Width"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Arrange Mode"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Facing Pages"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Show or hide the bookmarks panel"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Continuous Scroll"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Next Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Previous Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "First Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Last Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Go to Page…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Fullscreen"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Add Mark"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%s Colour"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Change Mark"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Resize Mark"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Reshape Mark"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Edit Text"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "by %(author)s, %(when)s"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Image"
+msgstr ""
+
+#: sheaf/mainwindow.py sheaf/stamppalette.py
+msgid "Images"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "That file could not be read as a picture."
+msgstr ""
+
+#: sheaf/mainwindow.py sheaf/stamppalette.py
+msgid "Import from PDF"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "PDF files"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "That file could not be read as a PDF."
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "Delete the stamp “%s”? It cannot be had back."
+msgstr ""
+
+#: sheaf/mainwindow.py sheaf/stamppalette.py
+msgid "Delete Category"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid ""
+"Delete the category “%(name)s” and its %(count)d stamp? It cannot be had "
+"back."
+msgid_plural ""
+"Delete the category “%(name)s” and its %(count)d stamps? They cannot be had "
+"back."
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/mainwindow.py
+msgid "Attach File"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid ""
+"This file is %s. The PDF will grow by that much and may be too large to send"
+" by email."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Attach"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Save Embedded File to Disk"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The attached file could not be read."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Move Mark"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Set Status"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-brace-format
+msgid "{state} set by {author}"
+msgstr ""
+
+#: sheaf/mainwindow.py sheaf/properties.py
+msgid "Mark Properties"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Straight"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Squiggly"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Check"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Checkmark"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Circle"
+msgstr ""
+
+#: sheaf/mainwindow.py sheaf/properties.py sheaf/tools.py
+msgid "Comment"
+msgstr ""
+
+#: sheaf/mainwindow.py sheaf/markup.py
+msgid "Cross"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Cross Hairs"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Help"
+msgstr ""
+
+#: sheaf/mainwindow.py sheaf/properties.py
+msgid "Insert Text"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Key"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "New Paragraph"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Text Note"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paragraph"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Right Arrow"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Right Pointer"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Star"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Up Arrow"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Up-Left Arrow"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Edit Note"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Delete Mark"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "This mark has replies."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Deleting this mark will also delete any replies to it."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_File"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Open Recent"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "E_xport"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Edit"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Past_e Special"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Extract"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Arrange"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Select"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Booklet"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_View"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "_Help"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Read"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "_Undo %s"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "_Redo %s"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Signed — read only"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Text is marked one page at a time."
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%d page selected"
+msgid_plural "%d pages selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/mainwindow.py
+msgid "Untitled"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Password required"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-brace-format
+msgid "The document “{}” is locked and requires a password before it can be opened."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The password will be remembered until you close Sheaf."
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "Opening %s…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Importing…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Import"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "No recent files"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Clear Menu"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "This file is no longer there:"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "This document cannot be read."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Go to Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Page number:"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "No document"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/mainwindow.py
+#, python-brace-format
+msgid "of {}"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The document will not be encrypted."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The document will be encrypted when it is saved."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The password will be removed when the document is saved."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Could not open a new window."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Open"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid ""
+"%s is signed. A signed document is read only and cannot be combined with "
+"another, so open it on its own."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "This document is signed, so it is read only and nothing can be added to it."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid ""
+"This document is signed. Saving over it would leave a broken signature in "
+"its place, so save it under another name."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Save As…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Export…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "There is nothing to save."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Could not save:"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Saved"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid ""
+"The signature has not been carried over. Only the original file is signed; "
+"this is a new document."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "This document has unsaved changes."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Save before continuing?"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Cut"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Paste"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Move to Page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Move"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The page selection is not contiguous. Cannot unimpose."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "All pages must have the same size."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Split Booklet"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Overwrite existing files?"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Blank page"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Copy the pages you want to merge in first."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Generate Booklet"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The page selection is not contiguous."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The selected pages contain no images to compress."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Compressing…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Measuring the images…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Writing the compressed document…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%d image re-encoded"
+msgid_plural "%d images re-encoded"
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(before)s → %(after)s (%(percent)d%% smaller)"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Nothing was worth re-encoding."
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%d image was left as it was"
+msgid_plural "%d images were left as they were"
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/mainwindow.py
+msgid "images"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "drawings and text"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "fonts"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "everything else"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Where the bytes are now:"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "All metadata will be removed when the document is saved."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Metadata will be kept."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Repair Document…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Write a rebuilt copy?"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Save Repaired Document"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%d image written"
+msgid_plural "%d images written"
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/mainwindow.py
+msgid "The page has no text."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Copied"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The page has no image."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The page has several images. Use \"Explode into Images\" first.\""
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Explode into Images"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Printing…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Finishing…"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "The printer driver is processing the job."
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%d page printed"
+msgid_plural "%d pages printed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: sheaf/mainwindow.py
+msgid "This document is signed. Filling a field would break the signature."
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Fill Field"
+msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(matches)s on %(pages)s"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Last match"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "First match"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Duplicate"
+msgstr ""
+
+#: sheaf/mainwindow.py
+msgid "Rotate"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Graph"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Paperclip"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Attachment"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Tag"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Approved"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Not Approved"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Draft"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Final"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Experimental"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Confidential"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Top Secret"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "For Comment"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "For Public Release"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Not For Public Release"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "As Is"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Expired"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Departmental"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Sold"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Sign Here"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Initial Here"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Witness"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Check Mark"
+msgstr ""
+
+#: sheaf/markup.py sheaf/properties.py
+msgid "None"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Accepted"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Cancelled"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Completed"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Rejected"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Blue"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Green"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Yellow"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Orange"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Red"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Fuchsia"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Purple"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Blue"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Green"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Yellow"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Orange"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Red"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Fuchsia"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Purple"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "White"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Pale Grey"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Light Grey"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Medium Grey"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Dark Grey"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Darker Grey"
+msgstr ""
+
+#: sheaf/markup.py
+msgid "Black"
+msgstr ""
+
+#: sheaf/metadata.py
+msgid "Title"
+msgstr ""
+
+#: sheaf/metadata.py sheaf/properties.py
+msgid "Subject"
+msgstr ""
+
+#: sheaf/metadata.py
+msgid "Keywords"
+msgstr ""
+
+#: sheaf/metadata.py
+msgid "Producer"
+msgstr ""
+
+#: sheaf/metadata.py
+msgid "Creator"
+msgstr ""
+
+#: sheaf/metadata.py
+msgid "Creator tool"
+msgstr ""
+
+#: sheaf/metadata.py sheaf/properties.py
+msgid "Created"
+msgstr ""
+
+#: sheaf/metadata.py
+msgid "Modified"
+msgstr ""
+
+#: sheaf/notepanel.py sheaf/properties.py sheaf/textpalette.py sheaf/tools.py
+msgid "Underline"
+msgstr ""
+
+#: sheaf/notepanel.py sheaf/textpalette.py
+msgid "Superscript"
+msgstr ""
+
+#: sheaf/notepanel.py sheaf/textpalette.py
+msgid "Subscript"
+msgstr ""
+
+#: sheaf/notepanel.py sheaf/toolstrip.py
+msgid "Text Style"
+msgstr ""
+
+#: sheaf/notepanel.py sheaf/textpalette.py
+msgid "Text Colour"
+msgstr ""
+
+#: sheaf/notepanel.py
+msgid "Clear Formatting"
+msgstr ""
+
+#: sheaf/notepanel.py
+msgid "Add a reply"
+msgstr ""
+
+#: sheaf/notepanel.py
+msgid "Post"
+msgstr ""
+
+#: sheaf/nup.py
+msgid "2 pages per sheet"
+msgstr ""
+
+#: sheaf/nup.py
+msgid "4 pages per sheet"
+msgstr ""
+
+#: sheaf/nup.py
+msgid "6 pages per sheet"
+msgstr ""
+
+#: sheaf/nup.py
+msgid "8 pages per sheet"
+msgstr ""
+
+#: sheaf/nup.py
+msgid "9 pages per sheet"
+msgstr ""
+
+#: sheaf/nup.py
+msgid "16 pages per sheet"
+msgstr ""
+
+#: sheaf/properties.py sheaf/tools.py
+msgid "Highlight"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Scalable Comment"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Replace Selected Text"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Text Box"
+msgstr ""
+
+#: sheaf/properties.py sheaf/tools.py
+msgid "Rectangle/Square"
+msgstr ""
+
+#: sheaf/properties.py sheaf/tools.py
+msgid "Oval/Circle"
+msgstr ""
+
+#: sheaf/properties.py sheaf/tools.py
+msgid "Line"
+msgstr ""
+
+#: sheaf/properties.py sheaf/tools.py
+msgid "Polygon"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Polyline"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Pencil"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Callout"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Stamp"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "File Attachment"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Review History"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Locked"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Make Properties Default"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Icon"
+msgstr ""
+
+#: sheaf/properties.py sheaf/reader.py
+msgid "Style"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "No Border"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Border Colour"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Thickness"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Fill Colour"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Open Arrow"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Closed Arrow"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Open Arrow (Reverse)"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Closed Arrow (Reverse)"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Butt"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Diamond"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Round"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Square"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Slash"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Start"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "End"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Line Ending"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Line Colour"
+msgstr ""
+
+#: sheaf/properties.py sheaf/toolstrip.py
+msgid "Hairline"
+msgstr ""
+
+#: sheaf/properties.py
+#, python-format
+msgid "%s Properties"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Author"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "Date modified"
+msgstr ""
+
+#: sheaf/properties.py
+msgid "The Review History lists any change of status for this comment."
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Bookmark Colour"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Add Bookmark Here"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Add Child Bookmark Here"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Re-home to This Page"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Rename"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Colour…"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Default Colour"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Expand All Children"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Collapse All Children"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Delete with Children"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Delete Dangling Bookmarks"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Nothing to read."
+msgstr ""
+
+#: sheaf/reader.py
+#, python-brace-format
+msgid "Page {} of {}"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Move Bookmark"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "This bookmark's page is no longer in the document"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "This bookmark does not point at a page"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Rename Bookmark"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Add Child Bookmark"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Add Bookmark"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Bookmark Style"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Re-home Bookmark"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Delete Bookmark"
+msgstr ""
+
+#: sheaf/reader.py
+msgid "Delete Bookmark and Children"
+msgstr ""
+
+#: sheaf/repair.py
+msgid "This file cannot be read, even with recovery."
+msgstr ""
+
+#: sheaf/repair.py
+msgid "No damage found; the file reads cleanly."
+msgstr ""
+
+#: sheaf/repair.py
+msgid "Damaged, and recoverable."
+msgstr ""
+
+#: sheaf/repair.py
+msgid "The file cannot be read."
+msgstr ""
+
+#: sheaf/stamp.py
+msgid "Top left"
+msgstr ""
+
+#: sheaf/stamp.py
+msgid "Top centre"
+msgstr ""
+
+#: sheaf/stamp.py
+msgid "Top right"
+msgstr ""
+
+#: sheaf/stamp.py
+msgid "Bottom left"
+msgstr ""
+
+#: sheaf/stamp.py
+msgid "Bottom centre"
+msgstr ""
+
+#: sheaf/stamp.py
+msgid "Bottom right"
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "Predefined"
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "Resize"
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "Add Stamp"
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "Text..."
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "Image..."
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "Import from PDF..."
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "Stamp with date and time"
+msgstr ""
+
+#: sheaf/stamppalette.py
+msgid "New Text Stamp"
+msgstr ""
+
+#: sheaf/textpalette.py
+msgid "Justify"
+msgstr ""
+
+#: sheaf/textpalette.py
+#, python-format
+msgid "%s (missing)"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Pointer"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Text markup"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Drawing"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Select"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Pan"
+msgstr ""
+
+#: sheaf/tools.py sheaf/toolstrip.py
+msgid "Add a comment"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Add a scalable comment"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Replace selected text"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Insert text"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Add text comment"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Attach file"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Draw"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Arrow"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Text callout"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Cloud"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Connected lines"
+msgstr ""
+
+#: sheaf/tools.py
+msgid "Stamps palette"
+msgstr ""
+
+#: sheaf/toolstrip.py
+msgid "Line Thickness"
+msgstr ""
+
+#: sheaf/toolstrip.py
+msgid "No Colour"
+msgstr ""
+
+#: sheaf/toolstrip.py
+msgid "Swatches"
+msgstr ""
+
+#: sheaf/toolstrip.py
+msgid "More Colours"
+msgstr ""
+
+#: sheaf/toolstrip.py
+msgid "Done"
+msgstr ""
+
+#: sheaf/toolstrip.py
+#, python-format
+msgid "The colour in use, %s, is not one of these swatches."
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Viewer default"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "No side panel"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Bookmarks panel"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Page thumbnails"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Continuous scroll"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Two pages, odd on the left"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Two pages, odd on the right"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Facing pages, odd on the left"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Facing pages, odd on the right"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Hide the viewer's toolbar"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Hide the viewer's menu bar"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Centre the window on screen"
+msgstr ""
+
+#: sheaf/viewer.py
+msgid "Show the title rather than the filename"
+msgstr ""
+

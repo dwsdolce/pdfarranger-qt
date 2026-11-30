@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -37,7 +37,7 @@ class StripCase(unittest.TestCase):
     """A window with a document open and the strip showing."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(900, 700)
@@ -64,7 +64,7 @@ class StripCase(unittest.TestCase):
 class TestEveryToolIsReachable(StripCase):
 
     def test_each_family_has_a_button(self):
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.assertEqual(sorted(self.strip.buttons), sorted(tools.FAMILIES))
 
@@ -74,7 +74,7 @@ class TestEveryToolIsReachable(StripCase):
         Which is the point of declaring them once: a tool nobody wired into a
         menu is the failure this replaces.
         """
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         for tool in tools.TOOLS:
             with self.subTest(tool=tool.name):
@@ -82,7 +82,7 @@ class TestEveryToolIsReachable(StripCase):
                 self.assertIn(tool.name, button.actions_by_tool)
 
     def test_the_whole_declaration_is_offered_and_nothing_else(self):
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         offered = sorted(name for button in self.strip.buttons.values()
                          for name in button.actions_by_tool)
@@ -98,13 +98,13 @@ class TestEveryToolIsReachable(StripCase):
         which Reader does not have either but which is a tool here and not
         a gesture -- it writes a different subtype.
         """
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.assertEqual(len(tools.TOOLS), 21)
 
     def test_no_signature_tool_is_offered(self):
         """This application does not sign, so there is no such tool."""
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         names = " ".join(t.name + " " + t.label for t in tools.TOOLS).lower()
         self.assertNotIn("signature", names)
@@ -112,7 +112,7 @@ class TestEveryToolIsReachable(StripCase):
 
     def test_every_icon_resolves(self):
         """A missing glyph is a blank button, which reads as a broken one."""
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         for tool in tools.TOOLS:
             with self.subTest(tool=tool.name):
@@ -123,7 +123,7 @@ class TestEveryToolIsReachable(StripCase):
 class TestArmingIsAMode(StripCase):
 
     def test_select_is_armed_to_begin_with(self):
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.assertEqual(self.strip.armed(), tools.DEFAULT)
 
@@ -161,7 +161,7 @@ class TestArmingIsAMode(StripCase):
         self.assertEqual(armed, ["underline", "circle"])
 
     def test_disarming_returns_to_the_pointer(self):
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.strip.arm("polygon")
         self.strip.disarm()
@@ -173,7 +173,7 @@ class TestArmingIsAMode(StripCase):
             QKeyEvent.Type.KeyPress, Qt.Key_Escape, Qt.NoModifier))
 
     def test_escape_disarms(self):
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.open_strip()
         self.strip.arm("draw")
@@ -186,7 +186,7 @@ class TestArmingIsAMode(StripCase):
         Otherwise a tool stays armed with nothing on screen saying so, and
         the way out of it has gone with the panel.
         """
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.open_strip()
         self.strip.arm("draw")
@@ -308,8 +308,8 @@ class TestTheStripAndTheCanvasAgree(StripCase):
         **Whichever tool is still unbuilt**, found rather than named: the
         one named here was built each time -- Cloud, then Stamps -- and the
         test failed for a tool that now worked. Skipped once all are."""
-        from pdfarranger_qt import tools
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf import tools
+        from sheaf.canvas import PageCanvas
 
         unbuilt = next((t.name for t in tools.TOOLS
                         if t.family != tools.POINTER
@@ -323,8 +323,8 @@ class TestTheStripAndTheCanvasAgree(StripCase):
     def test_the_canvas_disarming_itself_moves_the_strip(self):
         """Escape inside a gesture is the canvas's, so the strip cannot be
         the only place the armed tool lives."""
-        from pdfarranger_qt import tools
-        from pdfarranger_qt.canvas import PageCanvas
+        from sheaf import tools
+        from sheaf.canvas import PageCanvas
 
         self.strip.arm("highlight")
         self.canvas().set_tool(PageCanvas.SELECT)
@@ -333,7 +333,7 @@ class TestTheStripAndTheCanvasAgree(StripCase):
     def test_escape_puts_an_unbuilt_tool_back_too(self):
         """The case the canvas cannot report: it was never armed, so it has
         no change to announce, and only the window can answer the key."""
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         self.strip.arm("cloud")
         self.win.keyPressEvent(QKeyEvent(QKeyEvent.Type.KeyPress,
@@ -343,7 +343,7 @@ class TestTheStripAndTheCanvasAgree(StripCase):
     def test_every_unbuilt_tool_can_be_armed_and_stays(self):
         """All sixteen of them, because the defect was in the fallback that
         every unbuilt tool shares."""
-        from pdfarranger_qt import tools
+        from sheaf import tools
 
         for tool in tools.TOOLS:
             if tool.name in self.win.CANVAS_TOOLS:

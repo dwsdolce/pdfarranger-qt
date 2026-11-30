@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # pdfarranger is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -21,14 +21,14 @@ import unittest
 
 from support import QT_APP, TEST_PDF, settle
 
-from pdfarranger_qt.core import Dims, Page, Sides
+from sheaf.core import Dims, Page, Sides
 
 
 class TestClipboardFormat(unittest.TestCase):
     """The wire format is upstream's, so both versions can interoperate."""
 
     def roundtrip(self, pages):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         text = clipboard.serialize(pages)
         return text, clipboard.parse(text)
@@ -56,7 +56,7 @@ class TestClipboardFormat(unittest.TestCase):
         self.assertEqual(layers, [])
 
     def test_round_trip_preserves_layers(self):
-        from pdfarranger_qt.core import LayerPage
+        from sheaf.core import LayerPage
 
         layer = LayerPage(1, 2, "b.pdf", 180, 1.0, Sides(0.1, 0, 0, 0),
                           Sides(0, 0.2, 0, 0), "OVERLAY", Dims(612, 792))
@@ -75,14 +75,14 @@ class TestClipboardFormat(unittest.TestCase):
         self.assertEqual([p[1] for p in parsed], [1, 2, 3])
 
     def test_foreign_text_is_rejected(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         self.assertIsNone(clipboard.parse("just some text"))
         self.assertIsNone(clipboard.parse(""))
         self.assertFalse(clipboard.is_page_data("hello"))
 
     def test_tampered_payload_is_rejected(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         page = Page(1, 1, "a.pdf", description="d", size_orig=Dims(612, 792))
         text = clipboard.serialize([page])
@@ -96,14 +96,14 @@ class TestDragPayload(unittest.TestCase):
                 for i in (1, 2)]
 
     def test_drag_payload_has_no_marker_or_hash(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         payload = clipboard.serialize_for_drag(self.pages())
         self.assertFalse(payload.startswith(clipboard.MARKER))
         self.assertTrue(payload.startswith("a.pdf///1///"))
 
     def test_drag_payload_is_the_clipboard_body(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         pages = self.pages()
         clip = clipboard.serialize(pages)
@@ -111,19 +111,19 @@ class TestDragPayload(unittest.TestCase):
         self.assertTrue(clip.endswith(drag), "drag payload should be the clipboard body")
 
     def test_parse_records_round_trip(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         entries = clipboard.parse_records(clipboard.serialize_for_drag(self.pages()))
         self.assertEqual([e[1] for e in entries], [1, 2])
 
     def test_parse_records_rejects_rubbish(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         self.assertIsNone(clipboard.parse_records(""))
         self.assertIsNone(clipboard.parse_records("nonsense"))
 
     def test_mime_name_matches_upstream_target(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         self.assertEqual(clipboard.MIME_PAGES, "MODEL_ROW_EXTERN")
 
@@ -131,7 +131,7 @@ class TestCrossInstanceDrop(unittest.TestCase):
     """Dropping a page payload onto the grid, as another instance would."""
 
     def setUp(self):
-        from pdfarranger_qt.mainwindow import MainWindow
+        from sheaf.mainwindow import MainWindow
 
         self.win = MainWindow()
         self.win.resize(1100, 760)
@@ -146,7 +146,7 @@ class TestCrossInstanceDrop(unittest.TestCase):
         self.win.close()
 
     def payload(self):
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         return clipboard.serialize_for_drag(self.win.model.pages[:1])
 
@@ -159,7 +159,7 @@ class TestCrossInstanceDrop(unittest.TestCase):
         from PySide6.QtCore import QMimeData, QPointF, Qt
         from PySide6.QtGui import QDragEnterEvent, QDragMoveEvent, QDropEvent
 
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         mime = QMimeData()
         mime.setData(clipboard.MIME_PAGES, payload.encode("utf-8"))
@@ -209,7 +209,7 @@ class TestCrossInstanceDrop(unittest.TestCase):
 
         page = Page(1, 1, foreign, description="from elsewhere",
                     size_orig=Dims(612, 792))
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         self.drop(clipboard.serialize_for_drag([page]))
         added = self.win.model.pages[-1]
@@ -307,7 +307,7 @@ class TestCrossInstanceDrop(unittest.TestCase):
     def test_view_advertises_the_page_format(self):
         from PySide6.QtCore import QMimeData
 
-        from pdfarranger_qt import clipboard
+        from sheaf import clipboard
 
         mime = QMimeData()
         mime.setData(clipboard.MIME_PAGES, b"x")

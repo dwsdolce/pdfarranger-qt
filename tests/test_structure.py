@@ -1,4 +1,4 @@
-# Copyright (C) 2026 pdfarranger-qt contributors
+# Copyright (C) 2026 Sheaf contributors
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -20,7 +20,7 @@ import unittest
 import pikepdf
 from support import temp_path
 
-from pdfarranger_qt.structure import flatten_number_tree
+from sheaf.structure import flatten_number_tree
 
 OBJR = pikepdf.Name("/OBJR")
 
@@ -117,8 +117,8 @@ def widget_order(pdf):
 class StructureCase(unittest.TestCase):
 
     def exported(self, mutate=None, second=None):
-        from pdfarranger_qt.core import DocumentSet
-        from pdfarranger_qt.export import get_in_memory_pdf
+        from sheaf.core import DocumentSet
+        from sheaf.export import get_in_memory_pdf
 
         source = temp_path("tagged.pdf")
         built = tagged_form()
@@ -235,7 +235,7 @@ class TestWhatItWillNotDoItStopsClaiming(StructureCase):
         """Row, column, article and widget order say nothing about a
         structure tree. Taking those off threw away a working declaration --
         one corpus form orders its 196 widgets by row and says so."""
-        from pdfarranger_qt.structure import _make_honest
+        from sheaf.structure import _make_honest
 
         pdf = pikepdf.new()
         pdf.add_blank_page(page_size=(400, 400))
