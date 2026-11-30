@@ -195,7 +195,9 @@ class ReaderView(QWidget):
         # geometry. The page list is the same, so the two find the same hits --
         # but they are built separately, so the window carries the cursor
         # across by position rather than by index (see TextSearch.index_of).
-        self.search_model = TextSearch(self)
+        # Gradual: it reads the document's text ahead, between events, from
+        # the moment the document is shown, so a search seldom waits for it.
+        self.search_model = TextSearch(self, gradual=True)
         self.canvas.set_search_model(self.search_model)
 
         # Ours, not QPdfBookmarkModel: that reads whatever document the reader

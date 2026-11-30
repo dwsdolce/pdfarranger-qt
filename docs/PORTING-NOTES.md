@@ -349,6 +349,9 @@ a different central widget. Arrange stays the default.
 - [x] The reader keeps **its own** `QPdfSearchModel` over its own document.
       `SearchIndex` builds a separate in-memory copy for the grid, and pointing
       `QPdfView` at that one would highlight using another document's geometry
+      — *since changed the other way round: while the reader is current the
+      grid uses the reader's search, see FINDINGS.md, "The first letter of a
+      search read the document twice"*
 - [x] Help ▸ User Guide: a Read mode section
 
 **Zoom is not persisted.** `QPdfView` starts in `FitToWidth`, which is the right

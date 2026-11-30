@@ -47,9 +47,10 @@ being scrolled to.
 """
 
 import re
+import time
 from typing import List, Optional
 
-from PySide6.QtCore import QObject, QRectF, Signal
+from PySide6.QtCore import QObject, QRectF, QTimer, Signal
 
 #: Larger than any page's character count; getSelectionAtIndex clamps. The same
 #: trick `PageText` uses, for the same reason.
@@ -185,7 +186,10 @@ class TextSearch(QObject):
     #: The hits changed. The canvas repaints; the dialog re-reads the count.
     changed = Signal()
 
-    def __init__(self, parent=None):
+    #: How long one slice of reading ahead may hold the event loop, in ms.
+    SLICE_MS = 25
+
+    def __init__(self, parent=None, gradual: bool = False):
         super().__init__(parent)
         self._document = None
         self._query = Query()
@@ -193,14 +197,40 @@ class TextSearch(QObject):
         self._by_page: dict = {}
         self._texts: dict = {}
         self._error: Optional[str] = None
+        #: **Reading ahead.** A page's text takes milliseconds -- 4 ms a page
+        #: and up to 104 ms on a 388-page set of drawings, 2.7 s in all -- so
+        #: a gradual search reads its document's pages from the start, a
+        #: slice at a time between events, as soon as it has one, and a query
+        #: covers the pages read so far and grows as the rest arrive. Without
+        #: it, the first letter typed held the window for that long. Not
+        #: gradual, a search reads every page when it runs, as callers that
+        #: want the whole answer at once need.
+        self._gradual = gradual
+        self._pattern = None
+        #: How many pages from the start have been read, and searched.
+        self._read_to = 0
+        self._searched_to = 0
+        self._reading = QTimer(self)
+        self._reading.setSingleShot(True)
+        self._reading.setInterval(0)
+        self._reading.timeout.connect(self._read_more)
 
     # -- document ----------------------------------------------------------
 
     def set_document(self, document):
-        """Point at a document, dropping everything known about the last one."""
+        """Point at a document, dropping everything known about the last one,
+        and start reading it ahead if this search is gradual."""
         self._document = document
         self._texts.clear()
+        self._read_to = 0
+        self._reading.stop()
+        if self._gradual and document is not None:
+            self._reading.start()
         self._run()
+
+    def complete(self) -> bool:
+        """Whether every page has been read and searched."""
+        return not self._gradual or self._searched_to >= self.page_count()
 
     def document(self):
         return self._document
@@ -260,9 +290,32 @@ class TextSearch(QObject):
     def _run(self):
         self._hits = []
         self._by_page = {}
-        pattern, self._error = self._query.compile()
+        self._pattern, self._error = self._query.compile()
+        # Gradual, only what has been read so far, and one slice more read
+        # now: a small document is then read before this returns, and a
+        # search of one has its hits at once. The rest comes in slices.
+        if not self._gradual:
+            upto = self.page_count()
+        elif self._pattern is not None:
+            upto = self._read_slice()
+        else:
+            upto = self._read_already()
+        self._searched_to = 0
+        self._search_pages(upto)
+        self.changed.emit()
+
+    def _read_already(self) -> int:
+        """How many pages from the start have their text, in a run."""
+        while self._read_to < self.page_count() and self._read_to in self._texts:
+            self._read_to += 1
+        return self._read_to
+
+    def _search_pages(self, upto: int) -> None:
+        """Search the pages from where the last search stopped up to
+        ``upto``, adding their hits in reading order."""
+        pattern = self._pattern
         if pattern is not None:
-            for page in range(self.page_count()):
+            for page in range(self._searched_to, upto):
                 text = self.page_text(page)
                 if not text:
                     continue
@@ -276,7 +329,30 @@ class TextSearch(QObject):
                     hit = Hit(self, page, match.start(), length)
                     self._by_page.setdefault(page, []).append(hit)
                     self._hits.append(hit)
-        self.changed.emit()
+        self._searched_to = max(self._searched_to, upto)
+
+    def _read_slice(self) -> int:
+        """Read pages in order for up to `SLICE_MS`; how far is read."""
+        total = self.page_count()
+        stop = time.perf_counter() + self.SLICE_MS / 1000.0
+        while self._read_already() < total and time.perf_counter() < stop:
+            self.page_text(self._read_to)
+        return self._read_already()
+
+    def _read_more(self) -> None:
+        """One slice of reading ahead: pages in order for up to `SLICE_MS`,
+        then the query, if there is one, carried over them, and the next
+        slice asked for between events."""
+        total = self.page_count()
+        upto = self._read_slice()
+        if self._searched_to < upto:
+            before = len(self._hits)
+            self._search_pages(upto)
+            if self._pattern is not None and (len(self._hits) != before
+                                              or upto >= total):
+                self.changed.emit()
+        if upto < total:
+            self._reading.start()
 
     # -- results -----------------------------------------------------------
 

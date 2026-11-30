@@ -54,6 +54,11 @@ class SearchIndex:
         self._doc: Optional[MemoryDocument] = None
         self._search: Optional[TextSearch] = None
         self.query = Query()
+        #: Whether `_search` is the reader's, used rather than owned.
+        self._borrowed = False
+        #: Called when the hits change after a search has returned -- a
+        #: gradual search adding the pages it reads afterwards.
+        self.on_change = None
 
     @property
     def phrase(self) -> str:
@@ -62,7 +67,13 @@ class SearchIndex:
 
     def invalidate(self):
         """Drop the index; the next search rebuilds it."""
+        if self._borrowed:
+            # The reader's own: let go of it, and leave it to the reader.
+            self._release()
+            return
         if self._search is not None:
+            # Deaf first: emptying it would otherwise report as hits gone.
+            self._release()
             self._search.set_document(None)
         if self._doc is not None:
             self._doc.close()
@@ -78,19 +89,54 @@ class SearchIndex:
             doc.close()
             return False
         self._doc = doc
-        self._search = TextSearch()
+        # Gradual, like the reader's: the export has to be waited for, the
+        # reading of its text -- twice as long again -- does not.
+        self._search = TextSearch(gradual=True)
+        self._search.changed.connect(self._changed)
         self._search.set_document(doc.document)
         return True
 
-    def search(self, query, pages, files) -> List[int]:
-        """Return the rows whose page contains a match.
+    def _release(self) -> None:
+        if self._search is not None:
+            try:
+                self._search.changed.disconnect(self._changed)
+            except (RuntimeError, TypeError):
+                pass
+        if self._borrowed:
+            self._search = None
+            self._borrowed = False
+
+    def _changed(self) -> None:
+        if self.on_change is not None:
+            self.on_change()
+
+    def search(self, query, pages, files, shown=None) -> List[int]:
+        """Return the rows whose page contains a match -- so far, when the
+        search is still reading its pages.
 
         ``query`` may be a `Query` or, for convenience at a call site that
         wants nothing but a phrase, a plain string.
+
+        **``shown``, the reader's search, is used when given** rather than
+        an index of this one's own: when the reader is current its document
+        *is* the edited one, page for page, so the same text, rectangles and
+        page numbers serve the grid -- read once, ahead of time, and with no
+        export of the whole document to make one. A 388-page set of drawings
+        spent 1.3 s exporting and 2.7 s more reading text a second time.
         """
         if isinstance(query, str):
             query = Query(query)
         self.query = query
+        if shown is not None and shown.document() is not None:
+            if self._search is not shown:
+                self.invalidate()
+                self._search = shown
+                self._borrowed = True
+                shown.changed.connect(self._changed)
+            shown.set_query(query if query else Query())
+            return shown.pages() if query else []
+        if self._borrowed:
+            self._release()
         if not query or not self._ensure(pages, files):
             if self._search is not None:
                 self._search.set_query(Query())
@@ -108,6 +154,11 @@ class SearchIndex:
     @property
     def error(self) -> Optional[str]:
         return None if self._search is None else self._search.error
+
+    def complete(self) -> bool:
+        """Whether the search has read every page -- a gradual one, the
+        reader's, may still be adding hits."""
+        return self._search is None or self._search.complete()
 
     def count(self) -> int:
         """How many individual hits, as against how many pages."""
@@ -134,9 +185,9 @@ class SearchIndex:
         Resolved on demand, and this is the call that makes it worth being lazy
         about: see `find`'s module docstring for the 700 ms it saves.
         """
-        if self._search is None or self._doc is None:
+        if self._search is None or (self._doc is None and not self._borrowed):
             return []
-        if not 0 <= row < self._doc.page_count():
+        if not 0 <= row < self._search.page_count():
             return []
         out: List["QRectF"] = []
         for hit in self._search.hits_on_page(row):

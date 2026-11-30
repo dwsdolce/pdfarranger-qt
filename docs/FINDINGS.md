@@ -950,3 +950,76 @@ The probe is worth keeping in mind if this is ever revisited: read the file on
 one thread, sample `st_blocks` on another, and look at whether the curve climbs
 or jumps. Fifteen lines, and it replaced two plausible designs with the one
 that works.
+
+## The first letter of a search read the document twice
+
+Typing the first letter into Find on a 388-page set of drawings -- 61 MB,
+1.34 million characters of text, 2,992 annotations -- held the window for
+**6.8 seconds**. Every later letter took about 20 ms, so the cost was all in
+getting the text, none in matching it:
+
+| Step | Time |
+| --- | --- |
+| Exporting the edited document for the grid's search | 1.3 s |
+| Reading that copy's text, page by page | 2.6 s |
+| Reading the reader's document's text, page by page | 2.75 s |
+| Matching, and building the results | about 30 ms |
+
+**The same text was read twice**, from two documents that held the same pages:
+the grid searched an export of its own, and the reader searched the document it
+shows, which is also an export of the edited pages. Both waited for the first
+letter to start.
+
+Three changes, and the first letter now holds the window for **3 ms**:
+
+- **The grid uses the reader's search** while the reader is current. Its
+  pages, page numbers and points are the edited ones, so its hits and
+  rectangles serve the grid unchanged; the export, and the second read, are
+  gone. A stale reader -- an edit not yet shown -- sends the grid back to its
+  own copy, as before.
+- **The reader reads its text ahead**, from the moment its document is shown,
+  in slices of 25 ms between events. PDFium is not safe to call from another
+  thread, so a worker was not an option; the slices are what keeps the window
+  answering. The slowest single page on this file took 104 ms, and that is the
+  longest the window is now held.
+- **A search covers what has been read so far**, and adds the rest as it
+  arrives. The count, the grid, and the dialog catch up as pages come in, and
+  the first hit is shown as soon as there is one. "No matches" waits until
+  every page has been read.
+
+Measured on the same file, offscreen:
+
+    search at once on opening:   13 of 388 pages read, first letter 3 ms,
+                                 the rest in 3.1 s, longest hold 114 ms
+    search 3 s after opening:    all 388 read, first letter 92 ms
+    a second letter:             21 ms
+
+The 92 ms is matching a single letter that occurs 75,000 times, not reading.
+
+**A stale reader still costs an export.** After an edit in grid mode the reader
+is not rebuilt until it is next shown, so the grid searches a copy of its own,
+and that copy has to be exported before anything can be read: 1.2 s on this
+file, the rest of the old 3.9 s being the reading. The copy now reads ahead in
+the same slices, so the first letter after an edit holds the window for
+**1.36 s**. Rebuilding the reader after every edit instead would have moved a
+1.5 s wait onto arranging, searched or not.
+
+Both searches read one slice *before* they return, as well. A small document is
+then read and searched by the time the call comes back -- no blank grid for a
+moment, and "No matches" is true when it is said -- and the large one pays
+25 ms and at most one slow page for it: its first letter is 56 ms rather than
+3 ms.
+
+**What is left is drawing, not reading.** With the grid showing, a one-letter
+search held the window for 8 s *after* the old search's 4 s, drawing the hits
+on the thumbnails in view: each hit's rectangles are a PDFium lookup of about
+2.5 ms, and a drawing page holds hundreds of letter *e*. Reading ahead spreads
+it -- the longest hold is now 4.2 s -- but does not remove it. Two letters drew
+in 330 ms.
+
+**Left to investigate.** Not tried yet, and each needs measuring before it is
+believed: resolving a page's rectangles in slices, as the text is now read, so
+the grid fills in rather than waits; drawing a thumbnail's hits from fewer
+lookups, since at thumbnail size hundreds of single letters are a smear and a
+line's worth would look the same; and capping how many hits a thumbnail
+resolves at all.

@@ -301,6 +301,10 @@ class MainWindow(QMainWindow):
         self.metadata: dict = {}
         #: Text search; rebuilt lazily whenever the document changes.
         self.search = SearchIndex()
+        self.search.on_change = self._search_grew
+        #: Whether a search is being run here, when its hits changing is
+        #: this window's own doing rather than more pages read.
+        self._searching = False
         #: The find dialog, built the first time it is asked for.
         self._find_dialog = None
         #: Which hit is current, as an index into the search index's
@@ -6137,20 +6141,43 @@ class MainWindow(QMainWindow):
         if isinstance(query, str):
             query = Query(query)
         QApplication.setOverrideCursor(Qt.WaitCursor)
+        self._searching = True
         try:
+            # **The reader's own search, when the reader is current**: its
+            # document is the edited one, so its text -- read ahead, and
+            # read once -- serves the grid too, with no export to make.
+            shown = (self.reader.search_model if not self._reader_stale
+                     else None)
             matches = self.search.search(query, self.model.pages,
-                                         self.docs.files_for_export())
+                                         self.docs.files_for_export(), shown)
+            self.model.set_match_rows(matches, self.search.rectangles)
+            self.reader.search(query)
         finally:
+            self._searching = False
             QApplication.restoreOverrideCursor()
         self._find_cursor = -1
         # The grid draws the hits itself, from rectangles in the edited page's
-        # own points, and asks for them a row at a time; the reader searches
-        # its own document, because it highlights in that document's geometry.
-        self.model.set_match_rows(matches, self.search.rectangles)
-        self.reader.search(query)
+        # own points, and asks for them a row at a time -- set above; the
+        # reader searches its document, because it highlights in that
+        # document's geometry, and when it is current that is this search.
         self._report_search(matches)
         self._refresh_find_dialog()
         return matches
+
+    def _search_grew(self) -> None:
+        """More hits, from pages the search read after it returned: the
+        grid, the dialog and the count catch up, and the first hit from
+        here is shown if none has been yet."""
+        if self._searching or not self.search.phrase:
+            return
+        matches = self.search.matches
+        self.model.set_match_rows(matches, self.search.rectangles)
+        self._report_search(matches)
+        self._refresh_find_dialog()
+        if self._find_cursor == -1 and self.search.count():
+            index = self.search.first_at_or_after(self._page_now())
+            if index >= 0:
+                self._find_go(index)
 
     def _report_search(self, matches):
         count = self.search.count()
@@ -6160,7 +6187,11 @@ class MainWindow(QMainWindow):
         elif not self.search.phrase:
             self.statusBar().clearMessage()
         elif not count:
-            self.statusBar().showMessage(_("No matches"), 5000)
+            if self.search.complete():
+                self.statusBar().showMessage(_("No matches"), 5000)
+            else:
+                # Not yet: pages are still being read, and may hold some.
+                self.statusBar().clearMessage()
         else:
             # Both numbers, because "22 pages match" was the thing that left
             # nowhere to go: it never said there were 44 places to look.

@@ -77,6 +77,11 @@ Phase 6 opened three questions; the answers, now that it is built:
   `SearchIndex` builds its own in-memory copy for the grid, and a
   `QPdfSearchModel` over that document would highlight using the wrong
   geometry.
+  *Revised:* the sharing runs the other way. While the reader is current its
+  document is the edited one, page for page, so `SearchIndex` uses the
+  reader's search rather than exporting a copy of its own; only a stale
+  reader sends it back to the copy. See [FINDINGS.md](FINDINGS.md), *The
+  first letter of a search read the document twice*.
 ## Notes on D11
 
 Upstream's accelerator model, for reference when building the editor:
