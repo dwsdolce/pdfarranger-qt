@@ -59,7 +59,7 @@ packages/
 /*.pdf
 
 # Real PDFs fetched to measure form handling against. Links and findings are in
-# docs/VALIDATION-CORPUS.md; the files themselves are public-domain federal
+# project/VALIDATION-CORPUS.md; the files themselves are public-domain federal
 # forms that there is no reason to carry in the history, and a committed binary
 # hides what it is testing.
 /corpus/

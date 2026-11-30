@@ -188,12 +188,12 @@ Windows builds are unsigned.
 **Help ▸ User Guide** inside the application covers the page operations, the mouse
 gestures and where settings are kept.
 
-[docs/](docs/) holds the project documentation — start at
-[docs/README.md](docs/README.md). The port itself is
-[docs/PORTING-NOTES.md](docs/PORTING-NOTES.md); the numbered decisions are in
-[docs/DECISIONS.md](docs/DECISIONS.md), the measured library behaviour in
-[docs/FINDINGS.md](docs/FINDINGS.md), and the reasoning behind the interface in
-[docs/DESIGN.md](docs/DESIGN.md).
+[project/](project/) holds the project documentation — start at
+[project/README.md](project/README.md). The port itself is
+[project/PORTING-NOTES.md](project/PORTING-NOTES.md); the numbered decisions are in
+[project/DECISIONS.md](project/DECISIONS.md), the measured library behaviour in
+[project/FINDINGS.md](project/FINDINGS.md), and the reasoning behind the interface in
+[project/DESIGN.md](project/DESIGN.md).
 
 ## Configuration
 

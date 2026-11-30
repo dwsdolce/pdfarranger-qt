@@ -49,13 +49,16 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TREE = os.path.join(ROOT, "d" + "ocs")
+TREE = os.path.join(ROOT, "p" + "roject")
 
 #: Where source lives. Anything else in the tree is data or documentation.
 SOURCES = ("sheaf", "tests", "tools")
 
-#: A reference to one of the project's own documents, by path.
-DOCUMENT = re.compile(r"\b" + "d" + r"ocs/[A-Za-z0-9._-]+\.md\b")
+#: A reference to one of the project's own documents, by path. `docs/` is
+#: not one of them: it holds what the application itself reads, and the
+#: code has to name those files to open them.
+DOCUMENT = re.compile(
+    r"\b" + "p" + r"roject/(?:[A-Za-z0-9._-]+/)*[A-Za-z0-9._-]+\.md\b")
 
 #: A reference to a numbered section -- the form that rotted the first time.
 #: `Section 1.1` is exempt: that is a bookmark title in the outline fixtures,
@@ -191,8 +194,12 @@ def check_the_checks():
         bad.append("NUMBERED no longer matches a section reference")
     if NUMBERED.search('title == "Section 1.1"'):
         bad.append("NUMBERED now matches a bookmark title")
-    if not DOCUMENT.search("see " + "d" + "ocs/DESIGN.md, *Something*"):
+    if not DOCUMENT.search("see " + "p" + "roject/DESIGN.md, *Something*"):
         bad.append("DOCUMENT no longer matches a document path")
+    if not DOCUMENT.search("p" + "roject/completed/MARKUP.md"):
+        bad.append("DOCUMENT no longer matches a finished document's path")
+    if DOCUMENT.search("open(" + "d" + "ocs/ReleaseNotes.md)"):
+        bad.append("DOCUMENT now matches a document the app reads")
     if not DECISION.search("the strip is generated (D10)"):
         bad.append("DECISION no longer matches a decision citation")
     if DECISION.search("the D20 of it") is None:
@@ -267,7 +274,7 @@ def check_documents_hang_together():
     top = os.path.join(ROOT, "README.md")
     if os.path.isfile(top):
         with open(top, encoding="utf-8") as handle:
-            if "d" + "ocs/README.md" not in handle.read():
+            if "p" + "roject/README.md" not in handle.read():
                 bad.append("the top-level README does not point at the index")
     return bad
 

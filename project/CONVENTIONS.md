@@ -62,7 +62,7 @@ not be read off the page.
 **An unticked box never appears in a document.** `- [ ]` is a to-do nobody is
 assigned to and nothing closes; open work is an
 [Issue](https://github.com/dwsdolce/sheaf/issues). So a checkbox in
-`docs/` is a record of something finished, and the documents describe the
+`project/` is a record of something finished, and the documents describe the
 approach while GitHub holds the status. `tools/check_docs.py` enforces it.
 
 **Documents cite each other by title, never by position.**
