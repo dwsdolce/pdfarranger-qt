@@ -3,6 +3,13 @@
 ---
 
 ## Version {{version}} · Build {{build}}
+### What's New Since 0.1.0
+
+<!-- This release's user-facing changes go here, grouped by area as below. -->
+
+---
+
+## Version 0.1.0 · Build 1557
 ### What's New Since PDF Arranger 1.14
 
 The first release of Sheaf. Sheaf is a Qt port of

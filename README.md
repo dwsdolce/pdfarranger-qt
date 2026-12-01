@@ -5,36 +5,62 @@
 <h1 align="center">Sheaf</h1>
 
 <p align="center">
-  <b>Open a PDF, rearrange it, and save once — merge, split, reorder, rotate, crop and impose pages against a live thumbnail grid.</b>
+  <b>Read, review, fill in and rearrange PDFs — and save once.</b>
 </p>
 
 ---
 
-Sheaf opens one or more PDFs as a single working document and lets you edit it as a
-whole: drag pages into order, rotate and crop them, split a page into tiles, lay one page
-over another, build a folded booklet, then write the result out once. Every change is made
-against an in-memory model with undo — nothing touches disk until you save.
+Sheaf opens one or more PDFs as a single working document. You can read it, mark it up
+with comments, highlights, drawings and stamps, carry a discussion on each mark with
+replies and a review status, fill in its forms, and rearrange its pages — then write the
+result out once. Every change is made in memory with undo; nothing touches disk until you
+save.
 
-It is a **PySide6/Qt port** of [PDF Arranger](https://github.com/pdfarranger/pdfarranger),
-which is itself derived from PDF-Shuffler. The PDF work is done by
-[pikepdf](https://github.com/pikepdf/pikepdf); page rendering uses Qt's own PDFium-based
-`QtPdf`. Page *content* is never rewritten — only page order, geometry and composition.
+It began as a **PySide6/Qt port** of [PDF Arranger](https://github.com/pdfarranger/pdfarranger)
+1.14, which is itself derived from PDF-Shuffler, and does everything PDF Arranger does:
+merge, split, reorder, rotate, crop, overlay and impose pages. The PDF work is done by
+[pikepdf](https://github.com/pikepdf/pikepdf); pages are drawn by Qt's own PDFium-based
+`QtPdf`.
+
+## Download
+
+Installers for each release are on the
+[Releases page](https://github.com/dwsdolce/sheaf/releases), with their SHA-256 checksums
+in `SHA256SUMS`:
+
+| Platform | File |
+| --- | --- |
+| macOS | `Sheaf_V<version>.dmg` — signed and notarised |
+| Windows | `Sheaf_V<version>.exe` — an installer, not yet signed |
+| Linux | `sheaf-<version>-x86_64.AppImage` — Ubuntu 22.04 and later, and distributions of that age |
+| Debian, Ubuntu, Mint | `sheaf-<version>-x86_64.deb` |
+| Fedora | `sheaf-<version>-x86_64.rpm` |
+
+**Help ▸ Release Notes** in the application lists what each release added.
 
 ## Features
 
-- **Arrange** — drag to reorder within the window or between running copies, with an
-  insertion caret; ctrl-drag to copy. Reverse a range, swap odd and even pages.
-- **Combine** — open several files as one document, import more at any point, paste pages
-  as odd or even to interleave two single-sided scans back together.
-- **Transform** — rotate, crop margins, hide margins, resize to any paper size, and trim
-  white borders automatically.
-- **Compose** — split a page into a grid, merge one page onto another as an overlay or
-  underlay, generate a folded booklet (imposition) or take one apart.
-- **Export** — save to one file or one file per page, to PNG or JPEG, or to a rasterised
-  PDF. Print, with a resolution setting. Edit document properties.
-- **Find** text across the document; extract a page's text or embedded image.
-- Asynchronous thumbnail rendering with an LRU cache, so large documents stay responsive.
-- Native light/dark theme, and every keyboard shortcut is rebindable.
+- **Read** — documents open in a continuous page view, one page at a time or two side by
+  side. Select and copy text, follow links, jump to a page, and find text with case,
+  whole-word and regular-expression options and a list of every match.
+- **Review** — a tool strip of comments, text boxes and callouts, highlight, underline
+  and strikethrough, proposed replacements and insertions, lines, shapes, clouds, freehand
+  drawing, stamps of your own, and attached files. Every mark carries a note, replies and a
+  review status, and the marks a document already had work the same way.
+- **Fill in forms** — tick boxes and text fields, in the order the form declares, with
+  undo. A signed document opens read-only rather than have its signature broken.
+- **Bookmarks** — add, rename, re-nest by dragging and style the document's outline.
+- **Arrange** — drag pages into order within a window or between windows, move them a
+  long way at once, reverse a range, swap odd and even pages, and interleave two
+  single-sided scans.
+- **Pages** — rotate, crop, trim white borders, resize to any paper size, split a page
+  into tiles, lay one page over another, build or take apart a folded booklet, put
+  several pages on one sheet, and add page numbers or a watermark.
+- **Save and export** — to one file or one per page, to PNG or JPEG, or to a rasterised
+  PDF. Compress a document's images, optimise it for the web, repair a damaged file,
+  remove its metadata, set how readers open it, or protect it with a password. Print.
+- **Everywhere** — a native interface on Windows, macOS and Linux, light or dark, in 33
+  languages that change without a restart, with every keyboard shortcut rebindable.
 
 ## Running from source
 
@@ -169,6 +195,19 @@ purpose. Git Bash rewrites any argument that looks like a Unix path, so
 escape that fixes that is passed through literally by Cygwin. A file works in both, in
 cmd, and in the Inno Setup IDE.
 
+### Releases
+
+A release is built on GitHub, not by hand: **Actions ▸ Release ▸ Run workflow**
+([.github/workflows/release.yml](.github/workflows/release.yml)). Given a tag, it builds all
+five installers — the macOS one signed and notarised with the secrets of the
+`macos-signing` environment, which waits for approval — tests each, and attaches them with
+`SHA256SUMS` to a draft release whose text is the top section of
+[docs/ReleaseNotes.md](docs/ReleaseNotes.md). Publishing the draft is what makes it public.
+
+After a release, the first commit has to bump the version and roll the release notes over:
+`sheaf/_release_guard.py` stops the application, every build script and CI until the
+version names a release not yet tagged and the notes have a section for the one that was.
+
 ### Code signing
 
 macOS signing and notarisation are opt-in and read from the environment, so no Developer
@@ -185,8 +224,10 @@ Windows builds are unsigned.
 
 ## Documentation
 
-**Help ▸ User Guide** inside the application covers the page operations, the mouse
-gestures and where settings are kept.
+**Help ▸ User Guide** inside the application covers reading, marking up, forms and
+arranging, the keyboard and mouse, and where settings are kept. **Help ▸ Release Notes**
+lists what each release added; its text is
+[docs/ReleaseNotes.md](docs/ReleaseNotes.md), the one document the application reads.
 
 [project/](project/) holds the project documentation — start at
 [project/README.md](project/README.md). The port itself is

@@ -22,7 +22,7 @@ The PDF model and pikepdf export logic derive from the original GTK
 application; the view layer is a rewrite.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 APP_NAME = "Sheaf"
 
 #: Where this port lives. Shown in Help > About and opened by Help > Project on
