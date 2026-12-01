@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDF Arranger 1.9.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2023-06-12 10:30+0300\n"
 "Last-Translator: Manussos Pulinakis "
 "<38626261+manussos@users.noreply.github.com>\n"
@@ -980,22 +980,26 @@ msgstr "Περιγραφή"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"Το Sheaf συγχωνεύει, διαχωρίζει, αναδιατάσσει, περιστρέφει και περικόπτει "
-"έγγραφα PDF. Όλα συμβαίνουν στη μνήμη, πάνω στις σελίδες που βλέπετε· τίποτα"
-" δεν γράφεται ώσπου να αποθηκεύσετε."
+"Το Sheaf διαβάζει, επισημαίνει και συμπληρώνει έγγραφα PDF, και τα "
+"συγχωνεύει, τα διαχωρίζει, τα αναδιατάσσει, τα περιστρέφει και τα "
+"περικόπτει. Όλα γίνονται στη μνήμη, πάνω στις σελίδες που βλέπετε· τίποτα "
+"δεν γράφεται μέχρι να αποθηκεύσετε."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"Είναι ένα περιβάλλον πάνω από το pikepdf. Το περιεχόμενο των σελίδων δεν "
-"ξαναγράφεται ποτέ — μόνο η σειρά των σελίδων, η γεωμετρία και η σύνθεση."
+"Είναι ένα γραφικό περιβάλλον για το pikepdf. Η τακτοποίηση σελίδων δεν "
+"ξαναγράφει ποτέ ό,τι υπάρχει πάνω τους. Οι σημάνσεις και οι καταχωρίσεις "
+"φορμών προστίθενται δίπλα στο περιεχόμενο της σελίδας, και μόνο η Συμπίεση "
+"εικόνων επανακωδικοποιεί κάτι που υπάρχει ήδη."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1389,6 +1393,362 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "Επισήμανση εγγράφου"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"Η <b>Προβολή ▸ Εργαλεία επισημάνσεων</b>, ή το κουμπί της στη γραμμή "
+"εργαλείων ανάγνωσης, εμφανίζει τη λωρίδα επισημάνσεων: μια στήλη εργαλείων "
+"που αιωρείται πάνω από τη σελίδα και που μπορείτε να τη σύρετε όπου ενοχλεί "
+"λιγότερο. Υπάρχει κατά την ανάγνωση και όχι κατά την τακτοποίηση, και το αν "
+"εμφανίζεται, και πού, απομνημονεύεται."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"Τα εργαλεία χωρίζονται σε τέσσερις οικογένειες — δείκτες, σχόλια, επισήμανση"
+" κειμένου και σχεδίαση — η καθεμία σε ένα κουμπί. Κάντε κλικ σε μια "
+"οικογένεια για να δείτε τα εργαλεία της και διαλέξτε ένα. Η οικογένεια που "
+"περιέχει το τρέχον εργαλείο γεμίζει με το χρώμα έμφασης, ώστε η λωρίδα να "
+"δείχνει πάντα τι θα κάνει ένα σύρσιμο στη σελίδα."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"Ένα εργαλείο μένει επιλεγμένο από σήμανση σε σήμανση μέχρι να επιλέξετε "
+"άλλο. Το <b>Esc</b> επιστρέφει στην <b>Επιλογή</b>, που επιλέγει κείμενο και"
+" πιάνει σημάνσεις. Η <b>Μετακίνηση</b> σέρνει τη σελίδα αντί να επιλέγει "
+"κείμενο, κάτι που ταιριάζει σε οθόνη αφής· κρατώντας πατημένο το πλήκτρο "
+"διαστήματος μετακινείτε τη σελίδα με οποιοδήποτε εργαλείο."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"Κάτω από τις οικογένειες, η λωρίδα δείχνει το χρώμα του τρέχοντος εργαλείου "
+"και, για ένα σχέδιο, το πάχος της γραμμής. Χωρίς επιλεγμένη σήμανση, ορίζουν"
+" πώς θα φαίνεται η επόμενη σήμανση· με επιλεγμένη σήμανση, αλλάζουν αυτήν τη"
+" σήμανση."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "Επισήμανση κειμένου"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"Η <b>Επισήμανση</b>, η <b>Υπογράμμιση</b> και η <b>Διακριτή διαγραφή</b> "
+"σημαδεύουν λέξεις. Επιλέξτε το εργαλείο και σύρετε πάνω από τις λέξεις, ή "
+"επιλέξτε πρώτα τις λέξεις και μετά το εργαλείο, που τις σημαδεύει αμέσως. "
+"Όσο σύρετε, η επιλογή εμφανίζεται στο χρώμα που θα έχει η σήμανση."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"Το κείμενο σημαδεύεται μία σελίδα τη φορά. Μια επιλογή που περνά από μια "
+"σελίδα στην επόμενη μπορεί να περιλάβει κεφαλίδες, υποσέλιδα και αριθμούς "
+"σελίδων που δεν βλέπετε, γι' αυτό όσο υπάρχει τέτοια επιλογή τα εργαλεία "
+"επισήμανσης είναι απενεργοποιημένα και η γραμμή κατάστασης εξηγεί τον λόγο."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"Κάντε δεξί κλικ σε επιλεγμένες λέξεις για <b>Επισήμανση κειμένου</b>, "
+"<b>Υπογράμμιση κειμένου</b>, <b>Διακριτή διαγραφή κειμένου</b>, <b>Προσθήκη "
+"σημείωσης στο κείμενο</b> και <b>Προσθήκη σχολίου αντικατάστασης "
+"κειμένου</b>. Μια επιλεγμένη σήμανση κειμένου έχει μια στρογγυλή λαβή σε "
+"κάθε άκρο: σύρετε μία για να αλλάξετε ποιες λέξεις καλύπτει."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "Σχόλια, κείμενο και σχέδια"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"Η <b>Προσθήκη σχολίου</b> καρφιτσώνει μια σημείωση στη σελίδα: κάντε κλικ "
+"για να τοποθετήσετε το εικονίδιό της, ή σύρετε πάνω από λέξεις για να τις "
+"επισημάνετε με τη σημείωση συνημμένη. Το παράθυρο της σημείωσης ανοίγει "
+"αμέσως για να γράψετε, και ένα σχόλιο που μένει κενό αφαιρείται. Η "
+"<b>Προσθήκη κλιμακούμενου σχολίου</b> τοποθετεί ένα εικονίδιο που είναι "
+"μέρος της σελίδας, μεγαλώνει και μικραίνει μαζί της και μπορεί να αλλάξει "
+"μέγεθος."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"Η <b>Αντικατάσταση επιλεγμένου κειμένου</b> διαγράφει με γραμμή τις λέξεις "
+"που επιλέγετε και ανοίγει μια σημείωση για τη διατύπωση που θα τις "
+"αντικαταστήσει. Η <b>Εισαγωγή κειμένου</b> τοποθετεί ένα σημάδι εισαγωγής "
+"ανάμεσα σε δύο χαρακτήρες, με μια σημείωση για τις λέξεις που θα εισαχθούν "
+"εκεί."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"Η <b>Προσθήκη πλαισίου κειμένου</b> δημιουργεί ένα πλαίσιο κειμένου: λέξεις "
+"γραμμένες απευθείας πάνω στη σελίδα. Κάντε κλικ για ένα πλαίσιο ύψους μίας "
+"γραμμής, ή σύρετε για να σχεδιάσετε το πλαίσιο. Ανοίγει έτοιμο για "
+"πληκτρολόγηση, και όσο πληκτρολογείτε η λωρίδα γίνεται παλέτα κειμένου για "
+"τη γραμματοσειρά, το μέγεθος, το στυλ, τη στοίχιση και το χρώμα των λέξεων. "
+"Η <b>Επεξήγηση κειμένου</b> είναι ένα πλαίσιο κειμένου με μια γραμμή προς "
+"αυτό που δείχνει: το πρώτο κλικ είναι η άκρη της γραμμής, το δεύτερο το "
+"κέντρο του πλαισίου. Κάντε διπλό κλικ σε οποιοδήποτε από τα δύο για να "
+"αλλάξετε τις λέξεις του."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"Η <b>Γραμμή</b>, το <b>Βέλος</b>, το <b>Ορθογώνιο/Τετράγωνο</b> και το "
+"<b>Οβάλ/Κύκλος</b> σχεδιάζονται με σύρσιμο, ή με ένα κλικ, μια μετακίνηση "
+"και ένα δεύτερο κλικ. Κρατήστε πατημένο το Shift για τετράγωνο, κύκλο ή "
+"γραμμή σε βήματα των 45 μοιρών."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"Το <b>Πολύγωνο</b>, το <b>Σύννεφο</b> και οι <b>Συνδεδεμένες γραμμές</b> "
+"σχεδιάζονται ένα σημείο τη φορά: κάθε κλικ προσθέτει ένα σημείο, και ένα "
+"διπλό κλικ στο τελευταίο, ή το Enter, ολοκληρώνει τη σήμανση. Η "
+"<b>Σχεδίαση</b> είναι ελεύθερη: κάθε σύρσιμο προσθέτει μια πινελιά στην ίδια"
+" σήμανση μέχρι να την ολοκληρώσει το Enter ή άλλο εργαλείο. Σε όλα αυτά, το "
+"Esc απορρίπτει ό,τι δεν έχει ολοκληρωθεί ακόμη, και η Αναίρεση παίρνει πίσω "
+"το τελευταίο σημείο ή την τελευταία πινελιά."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "Σφραγίδες και συνημμένα"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"Η <b>Παλέτα σφραγίδων</b> ανοίγει μια παλέτα με έτοιμες σφραγίδες — "
+"Εγκρίθηκε, Πρόχειρο, Εμπιστευτικό, Υπογράψτε εδώ και άλλες — χρωματισμένες "
+"πράσινες, μπλε ή κόκκινες ανάλογα με το τι λένε. Διαλέξτε μία και κάντε κλικ"
+" για να την τοποθετήσετε στο δικό της μέγεθος ή σύρετε για να ορίσετε το "
+"μέγεθος. Τσεκάρετε τη <b>Σφραγίδα με ημερομηνία και ώρα</b> για να προστεθεί"
+" μια γραμμή με το όνομά σας και τη στιγμή που τοποθετήθηκε."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"Η <b>Προσθήκη σφραγίδας</b> στην παλέτα δημιουργεί δικές σας σφραγίδες: το "
+"<b>Κείμενο…</b> για τις λέξεις σας σε χρώμα της επιλογής σας, η "
+"<b>Εικόνα…</b> για μια εικόνα PNG ή JPEG και η <b>Εισαγωγή από PDF…</b> για "
+"τις σφραγίδες που περιέχει ένα άλλο έγγραφο. Φυλάσσονται μαζί με τις "
+"ρυθμίσεις σας και όχι σε κάποιο έγγραφο, οπότε είναι διαθέσιμες για κάθε "
+"έγγραφο μέχρι να τις διαγράψετε από την παλέτα."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"Η <b>Επισύναψη αρχείου</b> μεταφέρει ένα αρχείο μέσα στο έγγραφο. Κάντε κλικ"
+" εκεί που θα μπει το εικονίδιό του και επιλέξτε το αρχείο· για αρχείο άνω "
+"των 20 MB γίνεται πρώτα ερώτηση, επειδή μεγαλώνει το PDF ακριβώς τόσο. Κάντε"
+" δεξί κλικ στο εικονίδιο και επιλέξτε <b>Αποθήκευση ενσωματωμένου "
+"αρχείου…</b> για να πάρετε το αρχείο πίσω. Δεν ανοίγει ποτέ από εδώ, αφού "
+"ένα συνημμένο αρχείο θα μπορούσε να είναι οτιδήποτε."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "Αλλαγή σήμανσης"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"Κάντε κλικ σε μια σήμανση για να την επιλέξετε. Πιάνεται από αυτό που "
+"σχεδιάζει, και όπου σημάνσεις επικαλύπτονται επιλέγεται η επάνω. Μια "
+"επιλεγμένη σήμανση δείχνει τις λαβές της, για αλλαγή μεγέθους ή σχήματος, "
+"και μια μικρή γραμμή με κουμπιά για τη σημείωσή της, το χρώμα της και τη "
+"διαγραφή της. Ο δρομέας μετακίνησης εμφανίζεται πάνω από κάθε σήμανση που "
+"μπορεί να συρθεί. Το Esc, ή ένα κλικ σε κενό σημείο της σελίδας, την αφήνει."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"Το χρώμα προέρχεται από μια παλέτα είκοσι ενός δειγμάτων, με την αδιαφάνεια "
+"δίπλα. Το γρανάζι στη γωνία της παλέτας ανοίγει τη φόρμα ιδιοτήτων της "
+"σήμανσης, όπου ορίζονται όλα τα υπόλοιπα — μεταξύ άλλων το περίγραμμα, το "
+"γέμισμα, το εικονίδιο, ο συντάκτης και το θέμα — και της οποίας η καρτέλα "
+"<b>Περισσότερα χρώματα</b> έχει χρώματα που τα δείγματα δεν έχουν."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"Η αλλαγή μιας σήμανσης αλλάζει μόνο αυτήν τη σήμανση. Για να φαίνονται έτσι "
+"και οι επόμενες σημάνσεις του εργαλείου, επιλέξτε <b>Ορισμός τρεχουσών "
+"ιδιοτήτων ως προεπιλογή</b> από το μενού δεξιού κλικ της σήμανσης. Όταν δεν "
+"είναι τίποτα επιλεγμένο, το γρανάζι ανοίγει τη φόρμα του ίδιου του τρέχοντος"
+" εργαλείου, που ορίζει απευθείας αυτές τις προεπιλογές. Οι προεπιλογές "
+"απομνημονεύονται."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"Το <b>Κλειδωμένο</b>, στη φόρμα ιδιοτήτων, εμποδίζει μια σήμανση να "
+"μετακινηθεί, να αλλάξει μέγεθος ή χρώμα ή να διαγραφεί· η απάντηση και ο "
+"ορισμός της κατάστασής της εξακολουθούν να λειτουργούν. Η <b>Διαγραφή</b>, ή"
+" το πλήκτρο Delete, αφαιρεί την επιλεγμένη σήμανση και τις απαντήσεις της, "
+"ρωτώντας πρώτα αν έχει. Κάθε αλλαγή σε μια σήμανση μπορεί να αναιρεθεί."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "Σημειώσεις, απαντήσεις και κατάσταση"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"Κάθε σήμανση μπορεί να φέρει μια σημείωση. Η επιλογή μιας σήμανσης που έχει "
+"σημείωση ανοίγει το παράθυρο της σημείωσής της· ένα νέο σχόλιο, η "
+"Αντικατάσταση επιλεγμένου κειμένου ή η Εισαγωγή κειμένου το ανοίγουν αμέσως,"
+" έτοιμο για πληκτρολόγηση. Γράψτε τη σημείωση και πατήστε <b>Δημοσίευση</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"Κάτω από τη σημείωση, η <b>Προσθήκη απάντησης</b> ξεκινά μια απάντηση, και "
+"καθεμία δείχνει τον συντάκτη και την ημερομηνία της. Κάντε κλικ στο κείμενο "
+"ενός στοιχείου για να το επεξεργαστείτε. Σε κάθε στοιχείο μπορεί να δοθεί "
+"κατάσταση αναθεώρησης — Αποδεκτό, Ακυρωμένο, Ολοκληρωμένο ή Απορριφθέν — από"
+" την εντολή <b>Ορισμός κατάστασης</b> στο μενού δεξιού κλικ, και οι λέξεις "
+"του μπορούν να μορφοποιηθούν από το μενού <b>Στυλ κειμένου</b> του "
+"επεξεργαστή."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"Μια σήμανση με σημείωση που δεν είναι η ίδια σχόλιο φέρει ένα μικρό σήμα "
+"επάνω αριστερά. Αν αφήσετε τον δείκτη πάνω από μια σήμανση, εμφανίζεται μια "
+"σύνοψη της σημείωσης και των απαντήσεών της. Το παράθυρο της σημείωσης "
+"μπορεί να μετακινηθεί και να αλλάξει μέγεθος. Οι σημάνσεις που είχε ήδη ένα "
+"έγγραφο διαβάζονται, απαντώνται και αλλάζουν με τον ίδιο ακριβώς τρόπο όπως "
+"οι δικές σας."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Τακτοποίηση σελίδων"
 
@@ -1563,6 +1923,58 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "Συμπίεση εικόνων"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"Η <b>Σελίδα ▸ Συμπίεση εικόνων…</b> επανακωδικοποιεί τις εικόνες των "
+"επιλεγμένων σελίδων, όπου βρίσκεται το μεγαλύτερο μέρος του μεγέθους ενός "
+"σαρωμένου εγγράφου. Το <b>Επίπεδο</b> προσφέρει Οθόνη (100 ppi, ποιότητα "
+"60), Ισορροπημένο (150 ppi, ποιότητα 75) και Εκτύπωση (αμετάβλητη ανάλυση, "
+"ποιότητα 90), ή μπορείτε να ορίσετε τις τιμές μόνοι σας."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"Η <b>Ανάλυση</b> σμικρύνει τις εικόνες που έχουν αποδοθεί πιο λεπτομερώς από"
+" αυτήν, και το <b>Μόνο εικόνες πάνω από</b> αφήνει τις μικρότερες ακριβώς "
+"όπως είναι, ώστε ένα λογότυπο να μη γίνει πιο θολό. Η <b>Ποιότητα</b> "
+"ανταλλάσσει μέγεθος με λεπτομέρεια· κάτω από περίπου 60 οι απώλειες αρχίζουν"
+" να φαίνονται στο κείμενο. Η <b>Μετατροπή σε κλίμακα του γκρι</b> αφαιρεί το"
+" χρώμα."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"Στη συνέχεια δείχνει πόσο μικρότερες έγιναν οι εικόνες και πού βρίσκονται "
+"πλέον τα byte του εγγράφου. Η αλλαγή γίνεται στο έγγραφο που επεξεργάζεστε, "
+"όχι στο αρχείο στον δίσκο: η Αναίρεση την παίρνει πίσω, και τίποτα στον "
+"δίσκο δεν αλλάζει μέχρι να αποθηκεύσετε. Είναι κάτι διαφορετικό από την "
+"<b>Επανασυμπίεση των ροών και συσκευασία των αντικειμένων</b> στις "
+"Προτιμήσεις, που ξαναπακετάρει το αρχείο κατά την αποθήκευση και ελάχιστα "
+"μικραίνει ένα έγγραφο γεμάτο φωτογραφίες."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Mouse"
 msgstr "Ποντίκι"
 
@@ -1732,6 +2144,42 @@ msgstr ""
 "βρίσκεται στο αρχικό αρχείο· έτσι μια σελίδα που περικόψατε αναζητείται "
 "περικομμένη. Σελίδα που είναι σαρωμένη εικόνα χωρίς επίπεδο κειμένου δεν "
 "μπορεί να αναζητηθεί καθόλου· σ’ αυτήν δεν θα βρεθεί ποτέ τίποτε."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "Συμπλήρωση φόρμας"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"Κάντε κλικ σε ένα πλαίσιο επιλογής για να το τσεκάρετε, ή σε ένα πεδίο "
+"κειμένου για να πληκτρολογήσετε σε αυτό· ό,τι πληκτρολογείτε κρατιέται όταν "
+"πατήσετε Enter ή προχωρήσετε. Τα <b>Tab</b> και <b>Shift+Tab</b> μετακινούν "
+"ανάμεσα στα πεδία με τη σειρά που δηλώνει η φόρμα, και το Διάστημα ή το "
+"Enter τσεκάρει ένα πλαίσιο από το πληκτρολόγιο. Κάθε καταχώριση μπορεί να "
+"αναιρεθεί, και γράφεται στη φόρμα όταν αποθηκεύσετε."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"Ένα υπογεγραμμένο έγγραφο ανοίγει μόνο για ανάγνωση. Η συμπλήρωση ενός "
+"πεδίου, η αποθήκευση πάνω στο αρχείο ή η εξαγωγή από αυτό θα έσπαγε την "
+"υπογραφή με τρόπο που κανένα πρόγραμμα ανάγνωσης δεν θα μπορούσε να "
+"διακρίνει από αλλοίωση, γι' αυτό απορρίπτονται· η ανάγνωση, η αναζήτηση "
+"κειμένου και η εκτύπωση εξακολουθούν να λειτουργούν. Το Sheaf δεν υπογράφει "
+"έγγραφα."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4362,4 +4810,29 @@ msgstr "Εμφάνιση του τίτλου αντί του ονόματος α
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "από %(author)s, %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Το Sheaf συγχωνεύει, διαχωρίζει, αναδιατάσσει,"
+#~ " περιστρέφει και περικόπτει έγγραφα PDF. "
+#~ "Όλα συμβαίνουν στη μνήμη, πάνω στις "
+#~ "σελίδες που βλέπετε· τίποτα δεν γράφεται"
+#~ " ώσπου να αποθηκεύσετε."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "Είναι ένα περιβάλλον πάνω από το "
+#~ "pikepdf. Το περιεχόμενο των σελίδων δεν "
+#~ "ξαναγράφεται ποτέ — μόνο η σειρά των"
+#~ " σελίδων, η γεωμετρία και η σύνθεση."
 

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2026-02-15 15:16+0100\n"
 "Last-Translator: Quentin PAGÈS\n"
 "Language: oc\n"
@@ -950,22 +950,25 @@ msgstr "Descripcion"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"Sheaf fusiona, devesís, reorganiza, vira e retalha de documents PDF. Tot se "
-"passa en memòria sus las paginas que vesètz ; res es pas escrich fins que "
-"enregistretz."
+"Sheaf legís, anòta e emplena de documents PDF, e los fusiona, los divisa, "
+"los reordena, los vira e los rogna. Tot se passa en memòria, sus las paginas"
+" que vesètz ; res es pas escrich abans qu'enregistretz."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"Es una interfàcia per pikepdf. Lo contengut de las paginas es pas jamai "
-"reescrich — solament l'òrdre de las paginas, la geometria e la composicion."
+"Es una interfàcia per pikepdf. Ordenar las paginas tòrna pas jamai escriure "
+"çò que i a dessús. Las marcas e las entradas de formulari s'apondon al "
+"costat del contengut de la pagina, e sonque Compressar los imatges tòrna "
+"encodar quicòm que i èra ja."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1352,6 +1355,357 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "Anotar un document"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>Afichatge ▸ Aisinas d’anotacion</b>, o son boton sus la barra d'aisinas "
+"de lectura, aficha la banda d'anotacion : una colomna d'aisinas que flòta "
+"sus la pagina e que podètz lisar ont geina lo mens. I es pendent la lectura "
+"e non pas pendent l'ordenament, e l'aplicacion se remembra s'es afichada, e "
+"ont."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"Las aisinas son agropadas en quatre familhas — puntadors, comentaris, "
+"anotacion de tèxte e dessenh — caduna sus un boton. Clicatz sus una familha "
+"per ne listar las aisinas e causissètz-ne una. La familha que conten "
+"l'aisina actuala es emplenada amb la color d'accentuacion, atal la banda "
+"indica totjorn çò que farà un lisatge sus la pagina."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"Una aisina demòra seleccionada de marca en marca fins que ne causiscatz una "
+"autra. <b>Escap</b> torna a <b>Seleccionar</b>, que selecciona de tèxte e "
+"pren las marcas. <b>Desplaçar</b> lisa la pagina allòc de seleccionar de "
+"tèxte, çò que conven a un ecran tactil ; en tenent quichada la barra "
+"d'espaci, desplaçatz la pagina amb quina aisina que siá."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"Jos las familhas, la banda aficha la color de l'aisina actuala e, per un "
+"dessenh, l'espessor de la linha. Sens marca seleccionada, definisson "
+"l'aparéncia de la marca seguenta ; amb una marca seleccionada, modifican "
+"aquesta marca."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "Anotar de tèxte"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"<b>Suslinhar</b>, <b>Soslinhar</b> e <b>Raiat</b> marcan de mots. Causissètz"
+" l'aisina e lisatz sus los mots, o seleccionatz primièr los mots e puèi "
+"causissètz l'aisina, que los marca sul pic. Pendent que lisatz, la seleccion"
+" s'aficha dins la color qu'aurà la marca."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"Lo tèxte se marca una pagina a la vegada. Una seleccion que passa d'una "
+"pagina a la seguenta pòt englobar d'entèstas, de pès de pagina e de numèros "
+"de pagina que vesètz pas ; doncas, tant qu'una tala seleccion existís, las "
+"aisinas d'anotacion son desactivadas e la barra d'estat ne balha la rason."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"Fasètz un clic drech suls mots seleccionats per <b>Suslinhar lo tèxte</b>, "
+"<b>Soslinhar lo tèxte</b>, <b>Raiar lo tèxte</b>, <b>Apondre una nòta al "
+"tèxte</b> e <b>Apondre un comentari per remplaçar lo tèxte</b>. Una marca de"
+" tèxte seleccionada a una manilha redonda a cada cap : lisatz-ne una per "
+"cambiar los mots que cobrís."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "Comentaris, tèxte e dessenhs"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"<b>Apondre un comentari</b> fixa una nòta a la pagina : clicatz per plaçar "
+"son icòna, o lisatz sus de mots per los suslinhar amb la nòta estacada. La "
+"fenèstra de la nòta se dobrís sul pic per que i escrivatz, e un comentari "
+"daissat void es suprimit. <b>Apondre un comentari redimensionable</b> plaça "
+"una icòna que fa partida de la pagina, que s'agrandís e s'apetitís amb ela, "
+"e que se pòt redimensionar."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"<b>Remplaçar lo tèxte seleccionat</b> raia los mots que seleccionatz e "
+"dobrís una nòta pel tèxte que los deu remplaçar. <b>Inserir de tèxte</b> "
+"plaça un signe d'insercion entre dos caractèrs, amb una nòta pels mots "
+"d'inserir aquí."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"<b>Apondre una zòna de tèxte</b> crea una zòna de tèxte : de mots escriches "
+"dirèctament sus la pagina. Clicatz per una zòna d'una linha d'autor, o "
+"lisatz per dessenhar la zòna. Se dobrís prèsta a la picada, e pendent que "
+"picatz, la banda ven una paleta de tèxte per la poliça, la talha, l'estil, "
+"l'alinhament e la color dels mots. <b>Legenda de tèxte</b> es una zòna de "
+"tèxte amb una linha cap a çò que designa : lo primièr clic es la poncha de "
+"la linha, lo segond lo mitan de la zòna. Doble-clicatz sus l'un o l'autre "
+"per ne cambiar los mots."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>Linha</b>, <b>Sageta</b>, <b>Rectangle/Carrat</b> e <b>Oval/Cercle</b> se"
+" dessenhan en lisant, o amb un clic, un desplaçament e un segond clic. "
+"Tenètz Maj quichat per un carrat, un cercle o una linha per passes de 45 "
+"grases."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>Poligòn</b>, <b>Nívol</b> e <b>Linhas connectadas</b> se dessenhan punt "
+"per punt : cada clic apond un punt, e un doble clic sul darrièr, o Entrada, "
+"acaba la marca. <b>Dessenhar</b> es a man levada : cada lisatge apond un "
+"traç a la meteissa marca fins qu'Entrada o una autra aisina l'acabe. Per "
+"totas aquestas aisinas, Escap abandona çò qu'es pas encara acabat, e Desfar "
+"anulla lo darrièr punt o lo darrièr traç."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "Tampons e pèças juntas"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>Paleta de timbres</b> dobrís una paleta de tampons prèstes — Aprovat, "
+"Borrolhon, Confidencial, Signatz aquí e d'autres — colorats en verd, blau o "
+"roge segon çò que dison. Causissètz-ne un, puèi clicatz per lo plaçar a sa "
+"talha pròpria o lisatz per ne causir la talha. Marcatz <b>Tamponar amb la "
+"data e l'ora</b> per apondre una linha amb vòstre nom e lo moment ont es "
+"estat plaçat."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"<b>Apondre un tampon</b> dins la paleta crea vòstres pròpris tampons : "
+"<b>Tèxte…</b> per vòstres mots dins una color de vòstra causida, "
+"<b>Imatge…</b> per un imatge PNG o JPEG, e <b>Importar d'un PDF…</b> pels "
+"tampons qu'un autre document conten. Son gardats amb vòstres paramètres e "
+"non pas dins un document, doncas son disponibles per totes los documents "
+"fins que los suprimiscatz de la paleta."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>Jónher un fichièr</b> pòrta un fichièr a l'interior del document. Clicatz"
+" ont deu anar son icòna e causissètz lo fichièr ; per un fichièr de mai de "
+"20 MB, una confirmacion vos es demandada d'en primièr, perque fa venir lo "
+"PDF tan mai gròs. Fasètz un clic drech sus l'icòna e causissètz "
+"<b>Enregistrar lo fichièr incorporat…</b> per tornar traire lo fichièr. Es "
+"pas jamai dobèrt d'aquí, perque un fichièr jonch poiriá èsser quina causa "
+"que siá."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "Modificar una marca"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"Clicatz sus una marca per la seleccionar. Es atrapada per çò que dessenha, e"
+" ont de marcas se recobrisson, es la de dessús que es presa. Una marca "
+"seleccionada aficha sas manilhas, per la redimensionar o ne cambiar la "
+"forma, e una pichona barra amb de botons per sa nòta, sa color e per la "
+"suprimir. Lo cursor de desplaçament s'aficha sus tota marca que se pòt "
+"lisar. Escap, o un clic sus una partida voida de la pagina, la daissa anar."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"La color ven d'una paleta de vint-e-una pastilhas, amb l'opacitat al costat."
+" L'engranatge al canton de la paleta dobrís lo formulari de proprietats de "
+"la marca, ont se règla tot lo demai — son bòrd, son emplenatge, son icòna, "
+"son autor e son subjècte, entre autres — e que son onglet <b>Mai de "
+"colors</b> ofrís de colors que las pastilhas an pas."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"Modificar una marca modifica sonque aquesta marca. Per que las marcas "
+"seguentas de l'aisina semblen parièr, causissètz <b>Definir las proprietats "
+"actualas per defaut</b> dins lo menú del clic drech de la marca. Quand res "
+"es pas seleccionat, l'engranatge dobrís lo formulari pròpri de l'aisina "
+"actuala, que definís dirèctament aquelas valors per defaut. Las valors per "
+"defaut son memorizadas."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"<b>Varrolhat</b>, dins lo formulari de proprietats, empacha qu'una marca siá"
+" desplaçada, redimensionada, tornada colorar o suprimida ; respondre e "
+"definir son estat foncionan totjorn. <b>Suprimir</b>, o la tòca Supr, lèva "
+"la marca seleccionada e sas responsas, en demandant d'en primièr se n'a. "
+"Cada modificacion d'una marca se pòt anullar."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "Nòtas, responsas e estat"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"Tota marca pòt portar una nòta. Seleccionar una marca qu'en a una dobrís sa "
+"fenèstra de nòta ; un comentari novèl, Remplaçar lo tèxte seleccionat o "
+"Inserir de tèxte la dobrís sul pic, prèsta a la picada. Picatz la nòta, puèi"
+" clicatz sus <b>Publicar</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"Jos la nòta, <b>Apondre una responsa</b> comença una responsa, e caduna "
+"aficha son autor e sa data. Clicatz sul tèxte d'un element per lo modificar."
+" Cada element pòt recebre un estat de revision — Acceptat, Anullat, Acabat o"
+" Regetat — a partir de <b>Definir l'estat</b> dins lo menú del clic drech, e"
+" sos mots se pòdon formatar dempuèi lo menú <b>Estil de tèxte</b> de "
+"l'editor."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"Una marca amb una nòta que n'es pas ela-meteissa un comentari pòrta un "
+"pichon badge en naut a esquèrra. Passar lo cursor sus una marca aficha un "
+"resumit de sa nòta e de sas responsas. La fenèstra de la nòta se pòt "
+"desplaçar e redimensionar. Las marcas qu'un document aviá ja son legidas, "
+"respondudas e modificadas exactament de la meteissa manièra que las vòstras."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Ordenar las paginas"
 
@@ -1518,6 +1872,57 @@ msgstr ""
 "que val la pena d'èsser reparat es sovent un qu'aquesta aplicacion pòt pas "
 "dobrir corrèctament tanpauc. Senhala çò qu'a trobat abans d'escriure quicòm "
 "mai."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "Compressar los imatges"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>Pagina ▸ Compressar los imatges…</b> tòrna encodar los imatges de las "
+"paginas seleccionadas, ont se tròba la màger part de la talha d'un document "
+"numerizat. <b>Nivèl</b> prepausa Ecran (100 ppi, qualitat 60), Equilibrat "
+"(150 ppi, qualitat 75) e Impression (resolucion inchangada, qualitat 90), o "
+"podètz definir las valors vos-meteis."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>Resolucion</b> redusís los imatges pintrats mai finament qu'ela, e "
+"<b>Solament los imatges en dessús de</b> daissa los imatges mai pichons "
+"exactament coma son, per que un lògo venga pas mai flo. <b>Qualitat</b> "
+"escambia la talha contra los detalhs ; jos aperaquí 60, las pèrdas començan "
+"de se veire sul tèxte. <b>Convertir en nivèls de gris</b> lèva la color."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"Après, indica de quant los imatges son venguts mai pichons e ont se tròban "
+"ara los octets del document. La modificacion se fa dins lo document sul qual"
+" trabalhatz, pas dins lo fichièr sul disc : Desfar l'anulla, e res cambia "
+"pas sul disc abans qu'enregistretz. Es pas la meteissa causa que <b>Tornar "
+"compressar los fluxes e empaquetar los objèctes</b> dins las Preferéncias, "
+"que tòrna empaquetar lo fichièr a l'enregistrament e redusís gaire un "
+"document plen de fotografias."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1688,6 +2093,41 @@ msgstr ""
 "coma figura dins lo fichièr d'origina : una pagina qu'avètz retalhada es "
 "donc cercada retalhada. Una pagina qu'es un imatge numerizat sens jaç de "
 "tèxte pòt pas èsser cercada del tot ; i serà jamai trobat res."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "Emplenar un formulari"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"Clicatz sus una casa de marcar per la marcar, o sus un camp de tèxte per i "
+"picar ; çò que picatz es gardat quand quichatz Entrada o que passatz a la "
+"seguida. <b>Tab</b> e <b>Maj+Tab</b> desplaçan d'un camp a l'autre dins "
+"l'òrdre que lo formulari declara, e Espaci o Entrada marca una casa al "
+"clavièr. Cada entrada se pòt anullar, e es escricha dins lo formulari quand "
+"enregistratz."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"Un document signat se dobrís en lectura sola. Emplenar un camp, enregistrar "
+"sul fichièr o n'exportar copariá la signatura d'un biais que cap de lector "
+"poiriá pas distinguir d'una falsificacion ; doncas, aquò es refusat. La "
+"lectura, la recèrca de tèxte e l'impression foncionan totjorn. Sheaf signa "
+"pas de documents."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4342,4 +4782,29 @@ msgstr "Mostrar lo títol puslèu que lo nom del fichièr"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "per %(author)s, %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Sheaf fusiona, devesís, reorganiza, vira e"
+#~ " retalha de documents PDF. Tot se "
+#~ "passa en memòria sus las paginas que"
+#~ " vesètz ; res es pas escrich fins"
+#~ " que enregistretz."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "Es una interfàcia per pikepdf. Lo "
+#~ "contengut de las paginas es pas jamai"
+#~ " reescrich — solament l'òrdre de las "
+#~ "paginas, la geometria e la composicion."
 

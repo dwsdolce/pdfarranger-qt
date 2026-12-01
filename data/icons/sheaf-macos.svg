@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <title>Sheaf (macOS)</title>
-  <!-- The macOS icon: the drawing from hicolor/scalable/apps/sheaf.svg on a
+  <!-- The macOS icon: the drawing from sheaf.svg beside it, on a
        rounded square, as the Dock expects. The square is Apple's 824 on a 1024
        canvas, corners 22% of its width; the blue is Marklens's, so the two
        apps sit together. Windows and Linux use the drawing without it.

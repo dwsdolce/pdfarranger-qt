@@ -25,9 +25,9 @@ Every build script runs it, after the catalogues, so nobody renders an icon by
 hand and no rendered copy is committed to drift from its drawing. The SVGs are
 the only source:
 
-- ``data/icons/hicolor/scalable/apps/sheaf.svg`` -- the drawing on its own,
+- ``data/icons/sheaf.svg`` -- the drawing on its own,
   which Windows and Linux show;
-- ``data/icons/macos/sheaf.svg`` -- the same drawing on a rounded square, which
+- ``data/icons/sheaf-macos.svg`` -- the same drawing on a rounded square, which
   is what the Dock expects.
 
 What comes out, and who reads it:
@@ -53,8 +53,8 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DRAWING = os.path.join(ROOT, "data", "icons", "hicolor", "scalable", "apps", "sheaf.svg")
-MACOS = os.path.join(ROOT, "data", "icons", "macos", "sheaf.svg")
+DRAWING = os.path.join(ROOT, "data", "icons", "sheaf.svg")
+MACOS = os.path.join(ROOT, "data", "icons", "sheaf-macos.svg")
 OUT = os.path.join(ROOT, "build", "icons")
 
 #: The sizes in the .ico. 256 is the largest the format holds.

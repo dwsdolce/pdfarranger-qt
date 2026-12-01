@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2022-09-01 00:40+0900\n"
 "Last-Translator: sicklylife <translation@sicklylife.jp>\n"
 "Language: ja\n"
@@ -964,19 +964,22 @@ msgstr "説明"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
 "Sheaf は PDF "
-"文書の結合、分割、並べ替え、回転、切り取りを行います。すべては目に見えているページに対してメモリー上で行われ、保存するまで何も書き出されません。"
+"文書を読み、マークアップし、フォームに記入できるほか、結合、分割、並べ替え、回転、トリミングもできます。すべては目の前のページを相手にメモリ上で行われ、保存するまでは何も書き込まれません。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
-msgstr "pikepdf のフロントエンドです。ページの内容が書き換えられることはありません — 変わるのはページの順序、ジオメトリ、構成だけです。"
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
+msgstr ""
+"Sheaf は pikepdf "
+"のフロントエンドです。ページを並べ替えても、ページ上の内容が書き換えられることはありません。マークやフォームへの入力はページの内容の横に追加され、もともとあるものを再エンコードするのは「画像を圧縮」だけです。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1303,6 +1306,275 @@ msgstr "しおりの編集は文書の一部で、保存時に、各項目の色
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "文書をマークアップする"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>表示 ▸ "
+"マークアップツール</b>、または読み取りツールバーのそのボタンで、マークアップストリップが表示されます。ページの上に浮かぶツールの列で、いちばん邪魔にならない場所へドラッグできます。読み取り中には表示され、並べ替え中には表示されません。表示するかどうかと、その位置は記憶されます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"ツールはポインター、コメント、テキストマークアップ、描画の 4 つのファミリーに分かれ、それぞれが 1 "
+"つのボタンにまとまっています。ファミリーをクリックするとツールの一覧が出るので、そこから 1 "
+"つ選びます。現在のツールを含むファミリーはアクセントカラーで塗りつぶされるため、ページ上でドラッグすると何が起きるかが常にストリップに示されています。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"ツールは別のものを選ぶまで選ばれたままなので、マークを次々に付けられます。<b>Esc</b> "
+"で<b>選択</b>に戻ります。選択はテキストを選択し、マークをつかむツールです。<b>パン</b>はテキストを選択する代わりにページをドラッグするので、タッチスクリーンに向いています。どのツールでも、スペースキーを押している間はパンになります。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr "ファミリーの下には現在のツールの色が、描画ツールなら線の太さも表示されます。マークを選択していないときは次に付けるマークの見た目を決め、マークを選択しているときはそのマークを変更します。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "テキストをマークする"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr "<b>ハイライト</b>、<b>下線</b>、<b>取り消し線</b>は語句をマークします。ツールを選んで語句の上をドラッグするか、先に語句を選択してからツールを選べば、すぐにマークされます。ドラッグ中、選択範囲はマークになる色で表示されます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"テキストは 1 "
+"ページずつマークします。あるページから次のページにまたがる選択には、目に見えないヘッダー、フッター、ページ番号が含まれることがあるため、そうした選択がある間はマークのツールが無効になり、ステータスバーにその理由が表示されます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr "選択した語句を右クリックすると、<b>テキストをハイライト</b>、<b>テキストに下線</b>、<b>テキストに取り消し線</b>、<b>テキストにノートを追加</b>、<b>テキストを置き換えるコメントを追加</b>が使えます。選択したテキストマークの両端には丸いハンドルがあり、ドラッグすると対象の語句を変えられます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "コメント、テキスト、図形"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr "<b>コメントを追加</b>はページにノートを留めます。クリックしてアイコンを置くか、語句の上をドラッグしてノート付きでハイライトします。ノートウィンドウがすぐに開いて入力でき、空のままのコメントは削除されます。<b>拡大縮小できるコメントを追加</b>はページの一部となるアイコンを置きます。アイコンはページと一緒に拡大縮小し、サイズも変更できます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"<b>選択したテキストを置換</b>は選択した語句に取り消し線を引き、置き換える文言を書くノートを開きます。<b>テキストを挿入</b>は 2 "
+"文字の間にキャレットを置き、そこに挿入する語句を書くノートを添えます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"<b>テキストボックスを追加</b>はテキストボックス、つまりページに直接書き込まれる文字を作ります。クリックすると 1 "
+"行分の高さのボックスが、ドラッグすると描いた大きさのボックスができます。すぐに入力できる状態で開き、入力中はストリップがテキストパレットに変わって、文字のフォント、サイズ、スタイル、配置、色を設定できます。<b>テキスト吹き出し</b>は指し示す先への線が付いたテキストボックスです。1"
+" 回目のクリックが線の先端、2 回目がボックスの中央になります。どちらもダブルクリックすると文字を変更できます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>直線</b>、<b>矢印</b>、<b>長方形/正方形</b>、<b>楕円/円</b>はドラッグで描くか、クリックしてから動かし、もう一度クリックして描きます。Shift"
+" を押していると、正方形、円、または 45 度刻みの線になります。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>多角形</b>、<b>雲形</b>、<b>連結線</b>は 1 点ずつ描きます。クリックするたびに点が加わり、最後の点をダブルクリックするか "
+"Return を押すとマークが完成します。<b>描画</b>はフリーハンドです。ドラッグするたびに同じマークにストロークが加わり、Return "
+"を押すか別のツールを選ぶと完成します。これらすべてで、Esc は未完成の部分を破棄し、「元に戻す」は最後の点またはストロークを取り消します。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "スタンプと添付ファイル"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>スタンプパレット</b>は、承認済み、下書き、社外秘、ここに署名などの既製スタンプのパレットを開きます。スタンプは書かれた内容に応じて緑、青、赤に色分けされています。1"
+" "
+"つ選び、クリックして元のサイズで置くか、ドラッグしてサイズを決めます。<b>日付と時刻を付けて押印</b>にチェックを入れると、あなたの名前と押した日時を記した行が加わります。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"パレットの<b>スタンプを追加</b>で自分だけのスタンプを作れます。<b>テキスト…</b>は好きな色の文字から、<b>画像…</b>は PNG "
+"または JPEG の画像から、<b>PDF "
+"から読み込む…</b>は別の文書にあるスタンプから作ります。スタンプは文書ではなく設定と一緒に保存されるので、パレットから削除するまでどの文書でも使えます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>ファイルを添付</b>は文書の中にファイルを収めます。アイコンを置きたい場所をクリックしてファイルを選びます。20 MB "
+"を超えるファイルは、PDF "
+"がその分大きくなるため先に確認されます。ファイルを取り出すには、アイコンを右クリックして<b>埋め込みファイルを保存…</b>を選びます。添付ファイルは何であってもおかしくないので、ここから開くことはできません。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "マークを変更する"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"マークをクリックすると選択されます。マークは描かれている部分でつかまれ、重なっているところでは一番上のものが選ばれます。選択したマークにはサイズや形を変えるためのハンドルと、ノート、色、削除のボタンが並んだ小さなバーが表示されます。ドラッグできるマークの上では移動カーソルが表示されます。Esc"
+" を押すか、何もないページ部分をクリックすると選択が解除されます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"色は 21 "
+"色の見本が並んだパレットから選び、その横で不透明度を設定します。パレットの隅の歯車を押すとマークのプロパティフォームが開き、枠線、塗りつぶし、アイコン、作成者、件名など、それ以外のすべてをそこで設定します。フォームの<b>その他の色</b>タブには見本にない色があります。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr "マークを変更しても、変わるのはそのマークだけです。そのツールで次に付けるマークを同じ見た目にするには、マークの右クリックメニューから<b>現在のプロパティを既定にする</b>を選びます。何も選択していなければ、歯車は現在のツール自体のフォームを開き、そこで既定値を直接設定できます。既定値は記憶されます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"プロパティフォームの<b>ロック</b>をオンにすると、マークの移動、サイズ変更、色の変更、削除ができなくなります。返信とステータスの設定は引き続きできます。<b>削除</b>または"
+" Delete キーで、選択したマークとその返信が削除されます。返信がある場合は先に確認されます。マークへの変更はすべて元に戻せます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "ノート、返信、ステータス"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr "どのマークにもノートを付けられます。ノートのあるマークを選択するとノートウィンドウが開きます。新しいコメント、選択したテキストを置換、テキストを挿入では、すぐに入力できる状態で開きます。ノートを入力して<b>投稿</b>します。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr "ノートの下の<b>返信を追加</b>で返信を始められ、各返信には作成者と日付が表示されます。項目の文字をクリックすると編集できます。各項目には右クリックメニューの<b>ステータスを設定</b>から承認、取り消し、完了、却下のいずれかのレビューステータスを付けられ、エディターの<b>文字スタイル</b>メニューで文字にスタイルを付けられます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr "コメント以外のマークにノートがある場合は、左上に小さなバッジが付きます。マークの上にポインターを置くと、ノートと返信の要約が表示されます。ノートウィンドウは移動やサイズ変更ができます。文書にもともとあったマークも、自分のマークとまったく同じように読み、返信し、変更できます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "ページを並べ替える"
 
@@ -1443,6 +1715,46 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "画像を圧縮する"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>ページ ▸ "
+"画像を圧縮…</b>は選択したページの画像を再エンコードします。スキャンした文書のサイズの大半は画像が占めています。<b>レベル</b>には画面 "
+"(100 ppi、品質 60)、バランス (150 ppi、品質 75)、印刷 (解像度はそのまま、品質 90) "
+"があり、値を自分で設定することもできます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>解像度</b>はそれより細かく描かれた画像を縮小し、<b>次を超える画像のみ</b>はそれより小さい画像をそのまま残すので、ロゴがぼやけることはありません。<b>品質</b>はサイズと精細さを引き換えにします。60"
+" 前後を下回ると、文字に劣化が目立ち始めます。<b>グレースケールに変換</b>は色を取り除きます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr "終わると、画像がどれだけ小さくなったかと、文書のバイトがいまどこを占めているかが表示されます。変更はディスク上のファイルではなく、作業中の文書に対して行われます。「元に戻す」で取り消すことができ、保存するまでディスク上のものは何も変わりません。これは設定の<b>ストリームを再圧縮してオブジェクトをまとめる</b>とは別物です。そちらは保存時にファイルを詰め直すもので、写真だらけの文書ではほとんど小さくなりません。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Mouse"
 msgstr "マウス"
 
@@ -1579,6 +1891,36 @@ msgid ""
 "is a scanned image with no text layer cannot be searched at all; nothing in "
 "it will ever match."
 msgstr "検索は、元のファイルのままではなく、文書が<i>保存される</i>形の文を対象とします。切り抜いたページは切り抜かれた状態で検索されます。テキスト層のない走査画像のページはまったく検索できず、その中では何も見つかりません。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "フォームに記入する"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"チェックボックスはクリックするとチェックが入り、テキストフィールドはクリックすると入力できます。入力した内容は Return "
+"を押すか次へ移ったときに確定します。<b>Tab</b> と <b>Shift+Tab</b> "
+"でフォームが定める順にフィールド間を移動し、キーボードでは Space か Return "
+"でボックスにチェックを入れられます。どの入力も元に戻すことができ、保存時にフォームへ書き込まれます。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"署名された文書は読み取り専用で開きます。フィールドへの記入、ファイルへの上書き保存、そこからの書き出しは、どのリーダーでも改ざんと見分けがつかない形で署名を壊してしまうため、拒否されます。閲覧、テキストの検索、印刷はそのまま使えます。Sheaf"
+" は文書に署名しません。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4166,4 +4508,22 @@ msgstr "ファイル名ではなくタイトルを表示する"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "%(author)s、%(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Sheaf は PDF "
+#~ "文書の結合、分割、並べ替え、回転、切り取りを行います。すべては目に見えているページに対してメモリー上で行われ、保存するまで何も書き出されません。"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr "pikepdf のフロントエンドです。ページの内容が書き換えられることはありません — 変わるのはページの順序、ジオメトリ、構成だけです。"
 

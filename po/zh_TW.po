@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2024-03-20 17:20+0800\n"
 "Last-Translator: 錢政維 <e.cwchien@gmail.com>\n"
 "Language: zh_TW\n"
@@ -952,17 +952,20 @@ msgstr "描述"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
-msgstr "Sheaf 用來合併、分解、重排、旋轉與裁切 PDF 文件。一切都在記憶體中針對你所看到的頁面進行；在你儲存之前不會寫出任何東西。"
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
+msgstr ""
+"Sheaf 可以閱讀、標記與填寫 PDF "
+"文件，也可以合併、分割、重新排列、旋轉與裁切它們。一切都在記憶體中針對你看到的頁面進行；在你儲存之前，不會寫入任何內容。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
-msgstr "它是 pikepdf 的前端。頁面內容從不重寫 — 只有頁面順序、幾何與組合會變。"
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
+msgstr "它是 pikepdf 的前端。排列頁面絕不會改寫頁面上的內容。標記與表單填寫內容是加在頁面內容之外的，只有「壓縮影像」會重新編碼原有的內容。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1281,6 +1284,267 @@ msgstr "書籤的變更是文件的一部分，會在你儲存時寫出，連同
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "標記文件"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>檢視 ▸ "
+"標記工具</b>，或閱讀工具列上對應的按鈕，會顯示標記工具條：一列浮在頁面上的工具，你可以把它拖曳到最不礙事的地方。閱讀時它會出現，整理時則不會；是否顯示以及顯示在哪裡都會被記住。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"工具分為四類 — 指標、註解、文字標記與繪圖 — "
+"每類對應一個按鈕。按一下某一類即可列出其中的工具並從中挑選。目前工具所在的類別會以強調色填滿，因此工具條總能告訴你在頁面上拖曳會做什麼。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"選好的工具會一直保持，可以連續加上標記，直到你選擇其他工具。<b>Esc</b> "
+"會回到<b>選取</b>，它用來選取文字與挑選標記。<b>平移</b>會拖曳頁面而不是選取文字，適合觸控螢幕；在任何工具下按住空白鍵都可以平移。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr "在各類別下方，工具條會顯示目前工具的顏色，繪圖工具還會顯示線條粗細。沒有選取標記時，它們決定下一個標記的外觀；選取了標記時，它們會變更該標記。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "標記文字"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr "<b>螢光標示</b>、<b>底線</b>與<b>刪除線</b>用來標記文字。選擇工具後在文字上拖曳，或者先選取文字再選擇工具，文字會立即被標記。拖曳時，選取範圍會以標記將使用的顏色顯示。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr "文字一次只能在一頁上標記。從一頁延伸到下一頁的選取範圍可能包含你看不到的頁首、頁尾與頁碼，因此只要存在這樣的選取範圍，標記工具就會停用，狀態列會說明原因。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr "在選取的文字上按右鍵，可以使用<b>螢光標示文字</b>、<b>為文字加底線</b>、<b>為文字加刪除線</b>、<b>為文字新增註解</b>與<b>新增取代文字的註解</b>。選取的文字標記兩端各有一個圓形控點：拖曳它即可變更標記涵蓋的文字。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "註解、文字與繪圖"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr "<b>新增註解</b>會在頁面上釘一則註解：按一下放置其圖示，或在文字上拖曳，將文字螢光標示並附上註解。註解視窗會立即開啟供你輸入，留空的註解會被移除。<b>新增可縮放註解</b>會放置一個屬於頁面一部分的圖示，它隨頁面一起放大縮小，也可以調整大小。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr "<b>取代選取的文字</b>會為你選取的文字加上刪除線，並開啟一則註解，用來寫應取代它們的措辭。<b>插入文字</b>會在兩個字元之間放置一個插入符號，並附上一則註解，寫明要在此插入的文字。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr "<b>新增文字方塊</b>會建立一個文字方塊：直接寫在頁面上的文字。按一下會得到一行高的方塊，或拖曳畫出方塊。它開啟後即可輸入，輸入時工具條會變成文字面板，用來設定文字的字型、大小、樣式、對齊與顏色。<b>文字圖說</b>是帶有一條指向目標之線條的文字方塊：第一次按一下決定線條的尖端，第二次決定方塊的中心。連按兩下任一種即可變更其文字。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>直線</b>、<b>箭頭</b>、<b>矩形/正方形</b>與<b>橢圓/圓形</b>可以拖曳繪製，也可以按一下、移動、再按一下來繪製。按住 "
+"Shift 可畫出正方形、圓形，或以 45 度為間隔的直線。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>多邊形</b>、<b>雲形</b>與<b>連接線</b>是逐點繪製的：每按一下就加入一個點，在最後一個點上連按兩下或按 Return "
+"即完成標記。<b>繪圖</b>是徒手繪製：每次拖曳都會在同一個標記上加入一筆，直到按 Return 或換用其他工具才完成。對以上所有工具而言，Esc "
+"會丟棄尚未完成的部分，復原則會收回最後一個點或最後一筆。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "圖章與附件"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>印章面板</b>會開啟一個現成圖章的面板 — 已核准、草稿、機密、在此簽名等 — "
+"並依其含義著上綠色、藍色或紅色。挑選一個，然後按一下以其原始大小放置，或拖曳來決定大小。勾選<b>附日期與時間蓋章</b>可加上一行，寫明你的姓名與蓋章的時間。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"面板中的<b>新增圖章</b>可以製作你自己的圖章：<b>文字…</b>以你選擇的顏色顯示你的文字，<b>影像…</b>使用 PNG 或 JPEG "
+"圖片，<b>從 PDF "
+"匯入…</b>則匯入另一份文件中的圖章。它們會和你的設定一起保存，而不是存放在某份文件中，因此在你從面板中刪除之前，每份文件都可以使用。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>附加檔案</b>會把一個檔案放進文件中。按一下要放置其圖示的位置，然後選擇檔案；超過 20 MB 的檔案會先詢問你，因為它會讓 PDF "
+"變大同樣多。在圖示上按右鍵並選擇<b>儲存內嵌檔案…</b>即可把檔案取出。這裡絕不會開啟它，因為附加的檔案可能是任何東西。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "變更標記"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"按一下標記即可選取它。挑選依據的是標記實際繪製的部分，標記重疊時會選取最上面的那一個。選取的標記會顯示用來調整大小或形狀的控點，以及一條小工具列，上面有註解、顏色與刪除按鈕。游標移到任何可拖曳的標記上時，會顯示移動游標。按"
+" Esc 或在頁面空白處按一下即可取消選取。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"顏色從包含 21 個色票的調色盤中選擇，旁邊是不透明度。調色盤角落的齒輪會開啟標記的屬性表單，其餘一切都在那裡設定 — 包括框線、填色、圖示、作者與主題"
+" — 其<b>更多色彩</b>分頁提供色票中沒有的顏色。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr "變更標記只會變更該標記。若要讓該工具之後的標記看起來一樣，請從標記的右鍵選單中選擇<b>將目前屬性設為預設</b>。沒有選取任何內容時，齒輪會開啟目前工具自己的表單，直接設定這些預設值。預設值會被記住。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"屬性表單中的<b>鎖定</b>會讓標記無法移動、調整大小、變更顏色或刪除；回覆與設定狀態仍然可用。<b>刪除</b>或 Delete "
+"鍵會移除選取的標記及其回覆，若有回覆會先詢問。對標記的每一項變更都可以復原。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "註解、回覆與狀態"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr "任何標記都可以帶有註解。選取帶有註解的標記會開啟其註解視窗；新的註解、取代選取的文字或插入文字則會立即開啟它，讓你輸入。輸入註解，然後按<b>發佈</b>。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"在註解下方，<b>新增回覆</b>會開始一則回覆，每則回覆都會顯示作者與日期。按一下某一項的文字即可編輯。每一項都可以透過右鍵選單中的<b>設定狀態</b>指定審閱狀態"
+" — 已接受、已取消、已完成或已拒絕 — 其文字也可以透過編輯器的<b>文字樣式</b>選單設定樣式。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr "本身不是註解、但帶有註解的標記，左上角會顯示一個小徽章。將游標停在標記上會顯示其註解與回覆的摘要。註解視窗可以移動與調整大小。文件中原有的標記，也可以像你自己的標記一樣閱讀、回覆與變更。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "整理頁面"
 
@@ -1417,6 +1681,44 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "壓縮影像"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>頁面 ▸ 壓縮影像…</b>會重新編碼所選頁面上的影像，掃描文件的大部分大小都在這裡。<b>等級</b>提供螢幕（100 ppi，品質 "
+"60）、平衡（150 ppi，品質 75）與列印（解析度不變，品質 90），你也可以自行設定這些數值。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>解析度</b>會縮小比它更精細的影像，<b>僅高於此值的影像</b>則讓較小的影像保持原樣，以免標誌變得更模糊。<b>品質</b>在大小與細節之間取捨；低於"
+" 60 左右時，文字上就開始出現看得出的損失。<b>轉換為灰階</b>會去除色彩。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr "完成後，它會告訴你影像縮小了多少，以及文件的位元組現在都在哪裡。變更是針對你正在處理的文件進行，而不是磁碟上的檔案：復原可以收回它，在你儲存之前，磁碟上的任何內容都不會改變。它與偏好設定中的<b>重新壓縮串流並打包物件</b>不同，後者在儲存時重新打包檔案，對滿是照片的文件幾乎沒有效果。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Mouse"
 msgstr "滑鼠"
 
@@ -1550,6 +1852,35 @@ msgid ""
 "is a scanned image with no text layer cannot be searched at all; nothing in "
 "it will ever match."
 msgstr "尋找的文字是文件<i>儲存後</i>的樣子，而不是原檔案裡的樣子，所以裁剪過的頁是按裁剪後的樣子尋找的。只是掃描影像、沒有文字層的頁根本無法尋找，其中永遠不會有相符處。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "填寫表單"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"按一下核取方塊即可勾選，按一下文字欄位即可輸入；按 Return 或移到別處時，輸入的內容就會保留。<b>Tab</b> 與 "
+"<b>Shift+Tab</b> 會依表單宣告的順序在欄位之間移動，使用鍵盤時按 Space 或 Return "
+"可勾選方塊。每一項填寫都可以復原，並會在儲存時寫入表單。"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"已簽署的文件會以唯讀方式開啟。填寫欄位、覆寫儲存檔案或從中匯出都會破壞簽章，而且任何閱讀器都無法將其與竄改區分開來，因此這些操作會被拒絕；閱讀、尋找文字與列印仍然可用。Sheaf"
+" 不會簽署文件。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4119,4 +4450,20 @@ msgstr "顯示標題而非檔案名稱"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "%(author)s，%(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr "Sheaf 用來合併、分解、重排、旋轉與裁切 PDF 文件。一切都在記憶體中針對你所看到的頁面進行；在你儲存之前不會寫出任何東西。"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr "它是 pikepdf 的前端。頁面內容從不重寫 — 只有頁面順序、幾何與組合會變。"
 

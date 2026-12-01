@@ -9,7 +9,7 @@
 #
 # macOS has its own icon: the drawing on a rounded square, as the Dock
 # expects, where Windows and Linux use the drawing alone. Its source is
-# data/icons/macos/sheaf.svg, which tools/render_icons.py renders at 1024px
+# data/icons/sheaf-macos.svg, which tools/render_icons.py renders at 1024px
 # before this runs; every slot is scaled down from that.
 
 set -e

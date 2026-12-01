@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pdfarranger - Korean\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2026-05-25 00:41+0900\n"
 "Last-Translator: VenusGirl <venusgirl@outlook.com>\n"
 "Language: ko\n"
@@ -929,19 +929,22 @@ msgstr "설명"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"Sheaf는 PDF 문서를 합치고, 나누고, 재배열하고, 회전하고, 잘라냅니다. 모든 일은 메모리 안에서 여러분이 보고 있는 페이지에 "
-"대해 일어나며, 저장하기 전까지는 아무것도 쓰이지 않습니다."
+"Sheaf는 PDF 문서를 읽고, 마크업하고, 양식을 채울 수 있으며, 문서를 병합하고, 분할하고, 재배열하고, 회전하고, 자를 수도 "
+"있습니다. 모든 작업은 눈에 보이는 페이지를 대상으로 메모리에서 이루어지며, 저장하기 전까지는 아무것도 기록되지 않습니다."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
-msgstr "이것은 pikepdf의 앞단입니다. 페이지 내용은 결코 다시 쓰이지 않습니다 — 바뀌는 것은 페이지 순서와 기하, 그리고 구성뿐입니다."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
+msgstr ""
+"Sheaf는 pikepdf의 프런트엔드입니다. 페이지를 정리해도 페이지에 있는 내용은 결코 다시 쓰이지 않습니다. 표시와 양식 입력은 "
+"페이지 내용 옆에 덧붙여지며, 이미 있는 것을 다시 인코딩하는 기능은 이미지 압축뿐입니다."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1287,6 +1290,302 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "문서 마크업하기"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>보기 ▸ 마크업 도구</b> 또는 읽기 도구 모음의 해당 단추를 누르면 마크업 막대가 나타납니다. 페이지 위에 떠 있는 도구 열로,"
+" 가장 방해가 되지 않는 곳으로 끌어다 놓을 수 있습니다. 읽는 동안에는 나타나고 정리하는 동안에는 나타나지 않으며, 표시 여부와 위치는"
+" 기억됩니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"도구는 포인터, 주석, 텍스트 마크업, 그리기의 네 가지 묶음으로 나뉘고, 묶음마다 단추가 하나씩 있습니다. 묶음을 클릭하면 그 안의 "
+"도구 목록이 나오고, 거기서 하나를 고릅니다. 현재 도구가 속한 묶음은 강조 색으로 채워지므로, 페이지에서 끌면 무슨 일이 일어날지 "
+"막대가 늘 알려 줍니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"도구는 다른 도구를 고를 때까지 선택된 채로 남아 있어 표시를 연달아 할 수 있습니다. <b>Esc</b>를 누르면 <b>선택</b>으로"
+" 돌아가는데, 선택 도구는 텍스트를 선택하고 표시를 집어 듭니다. <b>이동</b>은 텍스트를 선택하는 대신 페이지를 끌어 움직이므로 "
+"터치스크린에 알맞습니다. 어떤 도구를 쓰든 스페이스 바를 누르고 있으면 페이지를 이동할 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"묶음 아래에는 현재 도구의 색이, 그리기 도구라면 선 두께도 표시됩니다. 선택한 표시가 없으면 다음 표시의 모양을 정하고, 표시를 "
+"선택했으면 그 표시를 바꿉니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "텍스트 표시하기"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"<b>강조 표시</b>, <b>밑줄</b>, <b>취소선</b>은 단어를 표시합니다. 도구를 고르고 단어 위로 끌거나, 먼저 단어를 "
+"선택한 다음 도구를 고르면 곧바로 표시됩니다. 끄는 동안 선택 영역은 표시될 색으로 나타납니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"텍스트는 한 번에 한 페이지씩 표시합니다. 한 페이지에서 다음 페이지로 이어지는 선택에는 보이지 않는 머리글, 바닥글, 페이지 번호가 "
+"들어갈 수 있으므로, 그런 선택이 있는 동안에는 표시 도구가 비활성화되고 상태 표시줄에 그 이유가 나옵니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"선택한 단어를 오른쪽 클릭하면 <b>텍스트 강조 표시</b>, <b>텍스트에 밑줄</b>, <b>텍스트에 취소선</b>, <b>텍스트에 "
+"메모 추가</b>, <b>텍스트를 대체할 주석 추가</b>를 쓸 수 있습니다. 선택한 텍스트 표시의 양 끝에는 둥근 핸들이 있어, 끌면 "
+"표시가 덮는 단어를 바꿀 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "주석, 텍스트, 그림"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"<b>주석 추가</b>는 페이지에 메모를 붙입니다. 클릭해서 아이콘을 놓거나, 단어 위로 끌어 메모가 달린 강조 표시를 만듭니다. 메모 "
+"창이 바로 열려 입력할 수 있으며, 비워 둔 주석은 제거됩니다. <b>크기 조절 가능한 설명 추가</b>는 페이지의 일부가 되는 아이콘을"
+" 놓습니다. 이 아이콘은 페이지와 함께 커지고 작아지며, 크기를 조절할 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"<b>선택한 텍스트 바꾸기</b>는 선택한 단어에 취소선을 긋고, 그 자리에 들어갈 문구를 적을 메모를 엽니다. <b>텍스트 "
+"삽입</b>은 두 글자 사이에 삽입 기호를 놓고, 거기에 넣을 단어를 적을 메모를 붙입니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"<b>텍스트 상자 추가</b>는 텍스트 상자, 즉 페이지에 바로 쓰는 글을 만듭니다. 클릭하면 한 줄 높이의 상자가, 끌면 그린 크기의 "
+"상자가 생깁니다. 상자는 바로 입력할 수 있는 상태로 열리고, 입력하는 동안 막대가 텍스트 팔레트로 바뀌어 글꼴, 크기, 스타일, 정렬,"
+" 글자 색을 정할 수 있습니다. <b>텍스트 설명선</b>은 가리키는 대상까지 선이 이어진 텍스트 상자입니다. 첫 번째 클릭이 선의 끝,"
+" 두 번째 클릭이 상자의 가운데가 됩니다. 어느 쪽이든 두 번 클릭하면 글을 바꿀 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>선</b>, <b>화살표</b>, <b>직사각형/정사각형</b>, <b>타원/원</b>은 끌어서 그리거나, 클릭하고 움직인 뒤 한 "
+"번 더 클릭해서 그립니다. Shift를 누르고 있으면 정사각형, 원, 또는 45도 단위의 선이 됩니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>다각형</b>, <b>구름</b>, <b>연결선</b>은 점을 하나씩 찍어 그립니다. 클릭할 때마다 점이 추가되고, 마지막 점을 두"
+" 번 클릭하거나 Return을 누르면 표시가 완성됩니다. <b>그리기</b>는 자유 곡선입니다. 끌 때마다 같은 표시에 획이 더해지며, "
+"Return을 누르거나 다른 도구를 고르면 완성됩니다. 이 모든 도구에서 Esc는 아직 끝나지 않은 부분을 버리고, 실행 취소는 마지막 "
+"점이나 획을 되돌립니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "스탬프와 첨부 파일"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>스탬프 팔레트</b>는 승인됨, 초안, 기밀, 여기에 서명 등 미리 만들어진 스탬프의 팔레트를 엽니다. 스탬프는 내용에 따라 초록,"
+" 파랑, 빨강으로 색이 나뉩니다. 하나를 고른 다음 클릭해서 원래 크기로 놓거나 끌어서 크기를 정합니다. <b>날짜와 시간 포함 "
+"스탬프</b>를 선택하면 내 이름과 찍은 시각을 적은 줄이 추가됩니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"팔레트의 <b>스탬프 추가</b>로 나만의 스탬프를 만들 수 있습니다. <b>텍스트…</b>는 원하는 색의 글자로, "
+"<b>이미지…</b>는 PNG나 JPEG 그림으로, <b>PDF에서 가져오기…</b>는 다른 문서에 들어 있는 스탬프로 만듭니다. 이 "
+"스탬프는 어떤 문서가 아니라 설정과 함께 보관되므로, 팔레트에서 삭제할 때까지 모든 문서에서 쓸 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>파일 첨부</b>는 문서 안에 파일을 담습니다. 아이콘을 놓을 곳을 클릭하고 파일을 고릅니다. 20 MB가 넘는 파일은 PDF가 "
+"그만큼 커지므로 먼저 확인을 받습니다. 파일을 다시 꺼내려면 아이콘을 오른쪽 클릭하고 <b>포함된 파일 저장…</b>을 고릅니다. 첨부 "
+"파일은 무엇이든 될 수 있으므로 여기서 열지는 않습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "표시 바꾸기"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"표시를 클릭하면 선택됩니다. 표시는 실제로 그려진 부분으로 집히며, 표시가 겹치는 곳에서는 맨 위의 것이 선택됩니다. 선택한 표시에는 "
+"크기나 모양을 바꾸는 핸들과, 메모, 색, 삭제 단추가 있는 작은 막대가 나타납니다. 끌어 옮길 수 있는 표시 위에서는 이동 커서가 "
+"나타납니다. Esc를 누르거나 페이지의 빈 곳을 클릭하면 선택이 풀립니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"색은 스물한 개의 견본이 있는 팔레트에서 고르며, 그 옆에 불투명도가 있습니다. 팔레트 모서리의 톱니바퀴를 누르면 표시의 속성 양식이 "
+"열리는데, 테두리, 채우기, 아이콘, 작성자, 주제 등 나머지 모든 것을 여기서 정합니다. 이 양식의 <b>다른 색</b> 탭에는 견본에"
+" 없는 색이 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"표시를 바꾸면 그 표시만 바뀝니다. 그 도구로 앞으로 만들 표시도 같은 모양으로 하려면 표시의 오른쪽 클릭 메뉴에서 <b>현재 속성을 "
+"기본값으로 설정</b>을 고릅니다. 아무것도 선택하지 않았을 때 톱니바퀴는 현재 도구 자체의 양식을 열며, 거기서 기본값을 바로 정할 수"
+" 있습니다. 기본값은 기억됩니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"속성 양식의 <b>잠김</b>을 켜면 표시를 옮기거나, 크기를 바꾸거나, 색을 바꾸거나, 삭제할 수 없습니다. 답글 달기와 상태 설정은 "
+"그대로 됩니다. <b>삭제</b> 또는 Delete 키는 선택한 표시와 그 답글을 지우며, 답글이 있으면 먼저 묻습니다. 표시에 대한 "
+"모든 변경은 실행 취소할 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "메모, 답글, 상태"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"어떤 표시든 메모를 달 수 있습니다. 메모가 있는 표시를 선택하면 메모 창이 열리고, 새 주석, 선택한 텍스트 바꾸기, 텍스트 삽입은 "
+"바로 입력할 수 있도록 곧장 메모 창을 엽니다. 메모를 입력한 다음 <b>게시</b>를 누릅니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"메모 아래의 <b>답글 추가</b>로 답글을 시작하며, 답글마다 작성자와 날짜가 표시됩니다. 항목의 글을 클릭하면 편집할 수 있습니다. "
+"각 항목에는 오른쪽 클릭 메뉴의 <b>상태 설정</b>에서 수락됨, 취소됨, 완료됨, 거부됨 중 하나의 검토 상태를 줄 수 있고, "
+"편집기의 <b>텍스트 스타일</b> 메뉴로 글자에 스타일을 입힐 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"주석이 아닌 표시에 메모가 있으면 왼쪽 위에 작은 배지가 붙습니다. 표시 위에 포인터를 올리면 메모와 답글의 요약이 나타납니다. 메모 "
+"창은 옮기거나 크기를 바꿀 수 있습니다. 문서에 원래 있던 표시도 내가 만든 표시와 똑같이 읽고, 답하고, 바꿀 수 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "페이지 정리하기"
 
@@ -1431,6 +1730,50 @@ msgstr ""
 "<b>파일 ▸ 문서 복구…</b>는 손상된 PDF를 다시 만듭니다. 화면에 있는 파일이 아니라 여러분이 고른 파일에 대해 동작하는데, "
 "복구할 값어치가 있는 파일은 대개 이 프로그램도 제대로 열지 못하는 파일이기 때문입니다. 무엇이든 쓰기 전에 무엇을 찾았는지 알려 "
 "줍니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "이미지 압축하기"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>페이지 ▸ 이미지 압축…</b>은 선택한 페이지의 이미지를 다시 인코딩합니다. 스캔한 문서의 크기는 대부분 여기에 있습니다. "
+"<b>수준</b>에는 화면(100 ppi, 품질 60), 균형(150 ppi, 품질 75), 인쇄(해상도 그대로, 품질 90)가 있으며,"
+" 값을 직접 정할 수도 있습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>해상도</b>는 그보다 더 촘촘하게 그려진 이미지를 줄이고, <b>다음보다 큰 이미지만</b>은 그보다 작은 이미지를 그대로 두므로"
+" 로고가 더 흐려지지 않습니다. <b>품질</b>은 크기와 세부 묘사를 맞바꿉니다. 60 정도보다 낮으면 글자에서 손실이 보이기 "
+"시작합니다. <b>회색조로 변환</b>은 색을 없앱니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"작업이 끝나면 이미지가 얼마나 작아졌는지, 문서의 바이트가 이제 어디에 있는지 알려 줍니다. 변경은 디스크의 파일이 아니라 작업 중인 "
+"문서에 적용됩니다. 실행 취소로 되돌릴 수 있으며, 저장하기 전까지 디스크에서는 아무것도 바뀌지 않습니다. 이 기능은 기본 설정의 "
+"<b>스트림을 다시 압축하고 개체를 묶기</b>와는 다릅니다. 그 설정은 저장할 때 파일을 다시 묶는 것으로, 사진으로 가득한 문서는 "
+"거의 줄이지 못합니다."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1580,6 +1923,36 @@ msgid ""
 msgstr ""
 "찾기는 원래 파일에 있는 그대로가 아니라 문서가 <i>저장될</i> 모습의 글을 살핍니다. 그러니 잘라 낸 쪽은 잘린 채로 찾습니다. 글"
 " 층이 없는 스캔 그림인 쪽은 아예 찾을 수 없어, 그 안에서는 아무것도 나오지 않습니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "양식 채우기"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"확인란을 클릭하면 선택되고, 텍스트 필드를 클릭하면 입력할 수 있습니다. 입력한 내용은 Return을 누르거나 다른 곳으로 옮겨 가면 "
+"유지됩니다. <b>Tab</b>과 <b>Shift+Tab</b>은 양식이 정한 순서대로 필드 사이를 오가며, 키보드에서는 Space나 "
+"Return으로 확인란을 선택합니다. 모든 입력은 실행 취소할 수 있으며, 저장할 때 양식에 기록됩니다."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"서명된 문서는 읽기 전용으로 열립니다. 필드를 채우거나, 파일에 덮어써 저장하거나, 문서에서 내보내면 어떤 프로그램도 변조와 구별할 수 "
+"없는 방식으로 서명이 깨지므로 이런 작업은 거부됩니다. 읽기, 텍스트 찾기, 인쇄는 그대로 할 수 있습니다. Sheaf는 문서에 서명하지"
+" 않습니다."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4188,4 +4561,27 @@ msgstr "파일 이름 대신 제목 보이기"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "%(author)s, %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Sheaf는 PDF 문서를 합치고, 나누고, 재배열하고, 회전하고,"
+#~ " 잘라냅니다. 모든 일은 메모리 안에서 여러분이 보고 "
+#~ "있는 페이지에 대해 일어나며, 저장하기 전까지는 아무것도 "
+#~ "쓰이지 않습니다."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "이것은 pikepdf의 앞단입니다. 페이지 내용은 결코 다시 "
+#~ "쓰이지 않습니다 — 바뀌는 것은 페이지 순서와 기하,"
+#~ " 그리고 구성뿐입니다."
 

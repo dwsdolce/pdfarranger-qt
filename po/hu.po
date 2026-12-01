@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: hu\n"
@@ -970,22 +970,25 @@ msgstr "Leírás"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"A Sheaf PDF-dokumentumokat egyesít, bont, rendez át, forgat és vág körbe. "
-"Minden a memóriában történik, azokon az oldalakon, amelyeket lát; semmi sem "
-"íródik ki, amíg nem ment."
+"A Sheaf PDF-dokumentumokat olvas, jelöl meg és tölt ki, továbbá egyesít, "
+"feloszt, átrendez, elforgat és körbevág. Minden a memóriában, a látható "
+"oldalakon történik; semmi sem íródik ki, amíg nem ment."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"Ez a pikepdf felülete. Az oldalak tartalma soha nem íródik újra — csak az "
-"oldalsorrend, a geometria és az összeállítás."
+"A Sheaf a pikepdf grafikus felülete. Az oldalak rendezése soha nem írja újra"
+" azt, ami rajtuk van. A jelölések és az űrlapbejegyzések az oldal tartalma "
+"mellé kerülnek, és csak a Képek tömörítése kódol újra bármit, ami már ott "
+"van."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1373,6 +1376,355 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "Dokumentum megjelölése"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"A <b>Nézet ▸ Jelölőeszközök</b> menüpont vagy az olvasási eszköztár gombja "
+"megjeleníti a jelölősávot: az oldal fölött lebegő eszközoszlopot, amelyet "
+"oda húzhat, ahol a legkevésbé van útban. Olvasáskor látható, rendezéskor "
+"nem, és a program megjegyzi, hogy látható-e, és hol van."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"Az eszközök négy családba tartoznak — mutatók, megjegyzések, szövegjelölés "
+"és rajzolás —, mindegyik egy-egy gombon. Kattintson egy családra az eszközei"
+" listázásához, és válasszon egyet. Az aktuális eszközt tartalmazó család "
+"kiemelőszínnel van kitöltve, így a sáv mindig mutatja, mit tesz egy húzás az"
+" oldalon."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"Egy eszköz jelölésről jelölésre kiválasztva marad, amíg másikat nem választ."
+" Az <b>Esc</b> visszavált a <b>Kijelölés</b> eszközre, amely szöveget jelöl "
+"ki és jelöléseket fog meg. A <b>Mozgatás</b> szövegkijelölés helyett az "
+"oldalt húzza, ami érintőképernyőhöz illik; a szóköz nyomva tartásával "
+"bármelyik eszközzel mozgathatja az oldalt."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"A családok alatt a sáv az aktuális eszköz színét, rajz esetén pedig a "
+"vonalvastagságát mutatja. Ha nincs kijelölt jelölés, ezek határozzák meg a "
+"következő jelölés megjelenését; ha van, akkor azt a jelölést módosítják."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "Szöveg megjelölése"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"A <b>Kiemelés</b>, az <b>Aláhúzás</b> és az <b>Áthúzás</b> szavakat jelöl "
+"meg. Válassza ki az eszközt, és húzza végig a szavakon, vagy előbb jelölje "
+"ki a szavakat, majd válassza az eszközt, amely azonnal megjelöli őket. Húzás"
+" közben a kijelölés abban a színben látszik, amilyen a jelölés lesz."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"A szöveg megjelölése oldalanként történik. Az egyik oldalról a következőre "
+"átnyúló kijelölés olyan fejléceket, lábléceket és oldalszámokat is magában "
+"foglalhat, amelyeket nem lát, ezért amíg ilyen kijelölés van, a "
+"jelölőeszközök le vannak tiltva, és az állapotsor megmondja, miért."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"Kattintson a jobb gombbal a kijelölt szavakra a <b>Szöveg kiemelése</b>, a "
+"<b>Szöveg aláhúzása</b>, a <b>Szöveg áthúzása</b>, a <b>Jegyzet hozzáadása a"
+" szöveghez</b> és a <b>Megjegyzés hozzáadása a szöveg helyettesítésére</b> "
+"parancsért. A kijelölt szövegjelölés mindkét végén kerek fogantyú van: húzza"
+" valamelyiket annak módosításához, hogy mely szavakat fedje."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "Megjegyzések, szöveg és rajzok"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"A <b>Megjegyzés hozzáadása</b> jegyzetet tűz az oldalra: kattintson az "
+"ikonja elhelyezéséhez, vagy húzza végig a szavakon, hogy kiemelje őket a "
+"hozzájuk csatolt jegyzettel. A jegyzetablak azonnal megnyílik, hogy írhasson"
+" bele, az üresen hagyott megjegyzés pedig eltűnik. A <b>Méretezhető "
+"megjegyzés hozzáadása</b> olyan ikont helyez el, amely az oldal része, vele "
+"együtt nő és zsugorodik, és átméretezhető."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"A <b>Kijelölt szöveg cseréje</b> áthúzza a kijelölt szavakat, és jegyzetet "
+"nyit a helyettük álló szövegnek. A <b>Szöveg beszúrása</b> beszúrási jelet "
+"tesz két karakter közé, egy jegyzettel az oda beszúrandó szavaknak."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"A <b>Szövegdoboz hozzáadása</b> szövegdobozt hoz létre: közvetlenül az "
+"oldalra írt szavakat. Kattintson egy egysoros dobozért, vagy húzással "
+"rajzolja meg a dobozt. Gépelésre készen nyílik meg, és gépelés közben a sáv "
+"szövegpalettává válik a szavak betűtípusához, méretéhez, stílusához, "
+"igazításához és színéhez. A <b>Szöveges buborék</b> olyan szövegdoboz, "
+"amelyből vonal vezet ahhoz, amire mutat: az első kattintás a vonal hegye, a "
+"második a doboz közepe. Kattintson duplán bármelyikre a szavak "
+"módosításához."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"A <b>Vonal</b>, a <b>Nyíl</b>, a <b>Téglalap/négyzet</b> és az "
+"<b>Ovális/kör</b> húzással rajzolható, vagy egy kattintással, egy "
+"mozdulattal és egy második kattintással. Tartsa lenyomva a Shift billentyűt "
+"négyzethez, körhöz vagy 45 fokos lépésekben haladó vonalhoz."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"A <b>Sokszög</b>, a <b>Felhő</b> és az <b>Összekötött vonalak</b> pontonként"
+" rajzolható: minden kattintás egy pontot ad hozzá, és az utolsóra való dupla"
+" kattintás vagy az Enter befejezi a jelölést. A <b>Rajzolás</b> szabadkézi: "
+"minden húzás egy újabb vonást ad ugyanahhoz a jelöléshez, amíg az Enter vagy"
+" egy másik eszköz be nem fejezi. Mindegyiknél az Esc elveti a még be nem "
+"fejezett részt, a Visszavonás pedig visszavonja az utolsó pontot vagy "
+"vonást."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "Bélyegzők és mellékletek"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"A <b>Bélyegzőpaletta</b> kész bélyegzők palettáját nyitja meg — Jóváhagyva, "
+"Vázlat, Bizalmas, Itt írja alá és mások —, amelyek a feliratuk szerint "
+"zöldek, kékek vagy pirosak. Válasszon egyet, majd kattintson a saját "
+"méretében való elhelyezéshez, vagy húzással adja meg a méretét. Jelölje be a"
+" <b>Bélyegzés dátummal és idővel</b> lehetőséget, hogy egy sor kerüljön rá a"
+" nevével és az elhelyezés időpontjával."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"A palettán a <b>Bélyegző hozzáadása</b> saját bélyegzőket készít: a "
+"<b>Szöveg…</b> az Ön szavaiból tetszőleges színben, a <b>Kép…</b> PNG- vagy "
+"JPEG-képből, az <b>Importálás PDF-ből…</b> pedig egy másik dokumentum "
+"bélyegzőiből. Ezek a beállításaival együtt tárolódnak, nem egy "
+"dokumentumban, így minden dokumentumhoz elérhetők, amíg nem törli őket a "
+"palettáról."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"A <b>Fájl csatolása</b> egy fájlt visz a dokumentumon belül. Kattintson oda,"
+" ahová az ikonja kerüljön, és válassza ki a fájlt; a 20 MB-nál nagyobb "
+"fájlokra a program előbb rákérdez, mert ennyivel nagyobb lesz tőlük a PDF. "
+"Kattintson a jobb gombbal az ikonra, és válassza a <b>Beágyazott fájl "
+"mentése…</b> parancsot a fájl visszanyeréséhez. Innen sosem nyílik meg, "
+"mivel egy csatolt fájl bármi lehet."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "Jelölés módosítása"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"Kattintson egy jelölésre a kijelöléséhez. Azon fogható meg, amit rajzol, és "
+"ahol jelölések fedik egymást, a legfelső kerül kijelölésre. A kijelölt "
+"jelölés megmutatja a fogantyúit az átméretezéshez vagy alakításhoz, valamint"
+" egy kis sávot gombokkal a jegyzetéhez, a színéhez és a törléséhez. Az "
+"áthelyezési kurzor minden húzható jelölés fölött megjelenik. Az Esc vagy egy"
+" kattintás az oldal üres részére megszünteti a kijelölést."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"A szín egy huszonegy színmintás palettáról választható, mellette az "
+"átlátszatlansággal. A paletta sarkában lévő fogaskerék megnyitja a jelölés "
+"tulajdonságlapját, ahol minden más beállítható — többek között a szegély, a "
+"kitöltés, az ikon, a szerző és a tárgy —, és amelynek <b>További színek</b> "
+"lapján olyan színek is vannak, amelyek a színminták közt nem."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"Egy jelölés módosítása csak azt a jelölést módosítja. Ha azt szeretné, hogy "
+"az eszköz következő jelölései ugyanígy nézzenek ki, válassza a jelölés jobb "
+"gombos menüjéből a <b>Jelenlegi tulajdonságok beállítása "
+"alapértelmezettként</b> parancsot. Ha semmi sincs kijelölve, a fogaskerék az"
+" aktuális eszköz saját lapját nyitja meg, amely közvetlenül ezeket az "
+"alapértelmezéseket állítja be. Az alapértelmezéseket a program megjegyzi."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"A tulajdonságlapon a <b>Zárolva</b> megakadályozza, hogy a jelölést "
+"áthelyezzék, átméretezzék, átszínezzék vagy töröljék; a válaszadás és az "
+"állapot beállítása továbbra is működik. A <b>Törlés</b> vagy a Delete "
+"billentyű eltávolítja a kijelölt jelölést és a válaszait, és előbb rákérdez,"
+" ha vannak válaszai. A jelölések minden módosítása visszavonható."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "Jegyzetek, válaszok és állapot"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"Bármely jelöléshez tartozhat jegyzet. Ha olyan jelölést jelöl ki, amelynek "
+"van jegyzete, megnyílik a jegyzetablaka; egy új megjegyzés, a Kijelölt "
+"szöveg cseréje vagy a Szöveg beszúrása rögtön megnyitja, gépelésre készen. "
+"Írja be a jegyzetet, majd kattintson a <b>Közzététel</b> gombra."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"A jegyzet alatt a <b>Válasz hozzáadása</b> új választ kezd, és mindegyik "
+"mutatja a szerzőjét és a dátumát. Kattintson egy elem szövegére a "
+"szerkesztéséhez. Minden elemhez rendelhető áttekintési állapot — Elfogadva, "
+"Megszakítva, Befejezve vagy Elutasítva — a jobb gombos menü <b>Állapot "
+"beállítása</b> parancsával, szavai pedig a szerkesztő <b>Szövegstílus</b> "
+"menüjéből formázhatók."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"Az olyan jelölés bal felső sarkában, amelynek jegyzete van, de maga nem "
+"megjegyzés, kis jelvény látható. Ha a mutatót egy jelölés fölé viszi, "
+"megjelenik a jegyzetének és a válaszainak összefoglalója. A jegyzetablak "
+"áthelyezhető és átméretezhető. A dokumentumban már meglévő jelöléseket "
+"pontosan ugyanúgy lehet olvasni, megválaszolni és módosítani, mint a "
+"sajátjait."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Oldalak rendezése"
 
@@ -1538,6 +1890,58 @@ msgstr ""
 "által választott fájlon dolgozik, nem a képernyőn lévőn, mert a javításra "
 "érdemes fájl rendszerint olyan, amelyet ez az alkalmazás sem tud rendesen "
 "megnyitni. Mielőtt bármit kiírna, jelenti, mit talált."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "Képek tömörítése"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"Az <b>Oldal ▸ Képek tömörítése…</b> újrakódolja a kijelölt oldalak képeit, "
+"hiszen egy beolvasott dokumentum méretének legnagyobb része ezekben van. A "
+"<b>Szint</b> a Képernyő (100 ppi, 60-as minőség), a Kiegyensúlyozott (150 "
+"ppi, 75-ös minőség) és a Nyomtatás (változatlan felbontás, 90-es minőség) "
+"lehetőséget kínálja, de az értékeket saját maga is megadhatja."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"A <b>Felbontás</b> lekicsinyíti az annál finomabban megrajzolt képeket, a "
+"<b>Csak az ennél nagyobb képek</b> pedig pontosan úgy hagyja a kisebbeket, "
+"ahogy vannak, hogy egy logó ne legyen elmosódottabb. A <b>Minőség</b> a "
+"méret és a részletesség között egyensúlyoz; nagyjából 60 alatt a veszteség a"
+" szövegen is látszani kezd. Az <b>Átalakítás szürkeárnyalatossá</b> elhagyja"
+" a színeket."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"Utána kiírja, mennyivel kisebbek lettek a képek, és hol vannak most a "
+"dokumentum bájtjai. A módosítás abban a dokumentumban történik, amelyen "
+"dolgozik, nem a lemezen lévő fájlban: a Visszavonás visszavonja, és a "
+"lemezen semmi sem változik, amíg nem ment. Ez más, mint a Beállítások "
+"<b>Adatfolyamok újratömörítése és objektumok csomagolása</b> lehetősége, "
+"amely mentéskor újracsomagolja a fájlt, és egy fényképekkel teli "
+"dokumentumon alig változtat."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1708,6 +2112,41 @@ msgstr ""
 " nem ahogyan az eredeti fájlban áll, így a levágott oldal levágva kerül "
 "keresésre. Az olyan oldal, amely szövegréteg nélküli beolvasott kép, "
 "egyáltalán nem kereshető; abban soha nem lesz találat."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "Űrlap kitöltése"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"Kattintson egy jelölőnégyzetre a bejelöléséhez, vagy egy szövegmezőre, hogy "
+"írjon bele; amit beír, az megmarad, amikor megnyomja az Entert vagy "
+"továbblép. A <b>Tab</b> és a <b>Shift+Tab</b> az űrlap által megadott "
+"sorrendben lép a mezők között, a Szóköz vagy az Enter pedig a "
+"billentyűzetről jelöl be egy négyzetet. Minden bejegyzés visszavonható, és "
+"mentéskor kerül be az űrlapba."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"Az aláírt dokumentum csak olvasható módban nyílik meg. Egy mező kitöltése, a"
+" fájl felülírása vagy az abból való exportálás úgy törné meg az aláírást, "
+"hogy azt egyetlen olvasóprogram sem tudná megkülönböztetni a hamisítástól, "
+"ezért ezek nem engedélyezettek; az olvasás, a szövegkeresés és a nyomtatás "
+"továbbra is működik. A Sheaf nem ír alá dokumentumokat."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4337,4 +4776,29 @@ msgstr "A cím megjelenítése a fájlnév helyett"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "%(author)s, %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "A Sheaf PDF-dokumentumokat egyesít, bont,"
+#~ " rendez át, forgat és vág körbe. "
+#~ "Minden a memóriában történik, azokon az "
+#~ "oldalakon, amelyeket lát; semmi sem íródik"
+#~ " ki, amíg nem ment."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "Ez a pikepdf felülete. Az oldalak "
+#~ "tartalma soha nem íródik újra — csak"
+#~ " az oldalsorrend, a geometria és az "
+#~ "összeállítás."
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2024-09-05 17:05+0300\n"
 "Last-Translator: Abdullah Albaroty <albaroty@gmail.com>\n"
 "Language: ar\n"
@@ -966,21 +966,24 @@ msgstr "الوصف"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"‏Sheaf يدمج مستندات PDF ويفصلها ويعيد ترتيبها ويديرها ويقتصها. كل شيء يحدث "
-"في الذاكرة على الصفحات التي تراها؛ ولا يُكتب شيء حتى تحفظ."
+"يقرأ Sheaf مستندات PDF ويضيف إليها التحشية ويملأ نماذجها، كما يدمجها "
+"ويقسّمها ويعيد ترتيبها ويديرها ويقصّها. يجري كل ذلك في الذاكرة على الصفحات "
+"التي تراها، ولا يُكتب شيء حتى تحفظ."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"هو واجهة فوق pikepdf. محتوى الصفحات لا يُعاد كتابته أبدًا — فقط ترتيب "
-"الصفحات والهندسة والتركيب."
+"إنه واجهة لـ pikepdf. ترتيب الصفحات لا يعيد كتابة ما عليها أبدًا. تُضاف "
+"العلامات ومدخلات النماذج بجانب محتوى الصفحة، ولا شيء يعيد ترميز ما هو موجود "
+"أصلًا سوى ضغط الصور."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1342,6 +1345,327 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "تحشية مستند"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"يُظهر <b>عرض ▸ أدوات التحشية</b>، أو زرّه في شريط أدوات القراءة، شريط "
+"التحشية: عمود من الأدوات يطفو فوق الصفحة، يمكنك سحبه إلى حيث يكون أقل "
+"إزعاجًا. يظهر أثناء القراءة لا أثناء الترتيب، ويُتذكّر ما إذا كان ظاهرًا "
+"وأين."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"تنقسم الأدوات إلى أربع عائلات — المؤشرات والتعليقات وتحشية النص والرسم — لكل"
+" منها زر واحد. انقر عائلة لتعرض أدواتها واختر واحدة منها. تُملأ العائلة التي"
+" تضم الأداة الحالية بلون التمييز، فيبيّن الشريط دائمًا ما سيفعله السحب على "
+"الصفحة."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"تبقى الأداة مختارة علامةً بعد علامة حتى تختار غيرها. يعيدك <b>Esc</b> إلى "
+"<b>تحديد</b>، التي تحدد النص وتلتقط العلامات. تسحب <b>تحريك</b> الصفحة بدل "
+"تحديد النص، وهذا يناسب شاشات اللمس؛ والضغط مطوّلًا على مفتاح المسافة يحرّك "
+"الصفحة مع أي أداة."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"تحت العائلات، يعرض الشريط لون الأداة الحالية، وسُمك الخط إن كانت أداة رسم. "
+"إن لم تكن هناك علامة محددة فهما يحددان مظهر العلامة التالية، وإن كانت هناك "
+"علامة محددة فهما يغيّرانها."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "تحشية النص"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"تضع <b>تمييز</b> و<b>تسطير</b> و<b>يتوسطه خط</b> علامات على الكلمات. اختر "
+"الأداة واسحب عبر الكلمات، أو حدد الكلمات أولًا ثم اختر الأداة فتوضع العلامة "
+"فورًا. أثناء السحب يظهر التحديد باللون الذي ستكون عليه العلامة."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"يُعلَّم النص صفحةً واحدة في كل مرة. فالتحديد الذي يمتد من صفحة إلى التالية "
+"قد يشمل رؤوس صفحات وتذييلات وأرقام صفحات لا تراها، لذا تُعطَّل أدوات التحشية"
+" ما دام مثل هذا التحديد قائمًا، ويوضح شريط الحالة السبب."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"انقر بالزر الأيمن على الكلمات المحددة لتجد <b>تمييز النص</b> و<b>تسطير "
+"النص</b> و<b>توسيط النص بخط</b> و<b>إضافة ملاحظة إلى النص</b> و<b>إضافة "
+"تعليق لاستبدال النص</b>. للعلامة النصية المحددة مقبض دائري عند كل طرف: اسحب "
+"أحدهما لتغيير الكلمات التي تغطيها."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "التعليقات والنصوص والرسوم"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"تثبّت <b>إضافة تعليق</b> ملاحظة على الصفحة: انقر لوضع أيقونتها، أو اسحب عبر "
+"كلمات لتمييزها مع إرفاق الملاحظة. تنفتح نافذة الملاحظة فورًا لتكتب فيها، "
+"ويُزال التعليق الذي يُترك فارغًا. وتضع <b>إضافة تعليق قابل للتحجيم</b> "
+"أيقونة تصبح جزءًا من الصفحة، تكبر وتصغر معها، ويمكن تغيير حجمها."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"تشطب <b>استبدال النص المحدد</b> الكلمات التي تحددها وتفتح ملاحظة للصياغة "
+"التي ينبغي أن تحل محلها. وتضع <b>إدراج نص</b> علامة إقحام بين حرفين، مع "
+"ملاحظة للكلمات المراد إدراجها هناك."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"تنشئ <b>إضافة مربع نص</b> مربع نص: كلمات تُكتب مباشرة على الصفحة. انقر "
+"للحصول على مربع بارتفاع سطر واحد، أو اسحب لرسم المربع. ينفتح جاهزًا للكتابة،"
+" وأثناء الكتابة يتحول الشريط إلى لوحة نص لخط الكلمات وحجمها ونمطها ومحاذاتها"
+" ولونها. أما <b>وسيلة شرح نصية</b> فهي مربع نص بخط يصل إلى ما يشير إليه: "
+"النقرة الأولى هي رأس الخط، والثانية منتصف المربع. انقر نقرًا مزدوجًا على "
+"أيٍّ منهما لتغيير كلماته."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"تُرسم <b>خط</b> و<b>سهم</b> و<b>مستطيل/مربع</b> و<b>بيضاوي/دائرة</b> بالسحب،"
+" أو بنقرة ثم تحريك ثم نقرة ثانية. اضغط Shift مطوّلًا لترسم مربعًا أو دائرة "
+"أو خطًا بخطوات مقدارها 45 درجة."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"تُرسم <b>مضلع</b> و<b>سحابة</b> و<b>خطوط متصلة</b> نقطةً نقطة: كل نقرة تضيف "
+"نقطة، والنقر المزدوج على آخرها، أو Return، ينهي العلامة. أما <b>رسم</b> فهو "
+"رسم حر: كل سحبة تضيف خطًّا إلى العلامة نفسها حتى ينهيها Return أو اختيار "
+"أداة أخرى. في كل هذه الأدوات، يتخلص Esc مما لم يكتمل بعد، ويسترجع التراجع "
+"آخر نقطة أو آخر خط."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "الأختام والمرفقات"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"تفتح <b>لوحة الأختام</b> لوحة من الأختام الجاهزة — معتمد ومسودة وسري ووقّع "
+"هنا وغيرها — ملوّنة بالأخضر أو الأزرق أو الأحمر بحسب ما تقوله. اختر واحدًا، "
+"ثم انقر لوضعه بحجمه الأصلي أو اسحب لتحديد حجمه. أشّر على <b>ختم بالتاريخ "
+"والوقت</b> لإضافة سطر باسمك واللحظة التي وُضع فيها."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"تتيح <b>إضافة ختم</b> في اللوحة صنع أختامك الخاصة: <b>نص…</b> لكلماتك بلون "
+"من اختيارك، و<b>صورة…</b> لصورة PNG أو JPEG، و<b>استيراد من PDF…</b> للأختام"
+" التي يحملها مستند آخر. تُحفظ مع إعداداتك لا في أي مستند، فتبقى متاحة لكل "
+"مستند حتى تحذفها من اللوحة."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"تحمل <b>إرفاق ملف</b> ملفًا داخل المستند. انقر حيث يجب أن تكون أيقونته واختر"
+" الملف؛ ويُسأل عن الملف الذي يتجاوز 20 MB أولًا، لأنه يكبّر ملف PDF بالقدر "
+"نفسه. انقر بالزر الأيمن على الأيقونة واختر <b>حفظ الملف المضمّن…</b> "
+"لاستخراج الملف من جديد. لا يُفتح الملف من هنا أبدًا، إذ يمكن أن يكون الملف "
+"المرفق أي شيء."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "تغيير علامة"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"انقر علامة لتحديدها. تُلتقط العلامة بما ترسمه فعلًا، وحيث تتداخل العلامات "
+"تُؤخذ العليا. تُظهر العلامة المحددة مقابضها لتغيير حجمها أو شكلها، وشريطًا "
+"صغيرًا فيه أزرار لملاحظتها ولونها وحذفها. يظهر مؤشر النقل فوق أي علامة يمكن "
+"سحبها. يُلغي Esc، أو النقر على جزء فارغ من الصفحة، التحديد."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"يأتي اللون من لوحة من واحد وعشرين حاملًا لونيًا، وبجانبها العتامة. يفتح "
+"الترس في زاوية اللوحة نموذج خصائص العلامة، حيث يُضبط كل ما عدا ذلك — ومنه "
+"حدّها وتعبئتها وأيقونتها ومؤلفها وموضوعها — وفي تبويب <b>ألوان أخرى</b> منه "
+"ألوان لا توجد في الحوامل."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"تغيير علامة لا يغيّر إلا تلك العلامة. لتبدو العلامات التالية للأداة بالشكل "
+"نفسه، اختر <b>اجعل الخصائص الحالية افتراضية</b> من قائمة الزر الأيمن "
+"للعلامة. وحين لا يكون شيء محددًا، يفتح الترس نموذج الأداة الحالية نفسها، "
+"فيضبط تلك القيم الافتراضية مباشرة. وتُتذكّر القيم الافتراضية."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"يمنع <b>مقفل</b>، في نموذج الخصائص، نقل العلامة أو تغيير حجمها أو لونها أو "
+"حذفها؛ ويبقى الرد عليها وتعيين حالتها ممكنين. ويزيل <b>احذف</b>، أو مفتاح "
+"Delete، العلامة المحددة وردودها، ويسأل أولًا إن كانت لها ردود. ويمكن التراجع"
+" عن كل تغيير في علامة."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "الملاحظات والردود والحالة"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"يمكن لأي علامة أن تحمل ملاحظة. تحديد علامة لها ملاحظة يفتح نافذة ملاحظتها؛ "
+"أما التعليق الجديد واستبدال النص المحدد وإدراج نص فتفتحها مباشرة جاهزة "
+"للكتابة. اكتب الملاحظة، ثم <b>نشر</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"تحت الملاحظة، تبدأ <b>إضافة رد</b> ردًّا، ويُظهر كل رد مؤلفه وتاريخه. انقر "
+"نص أي عنصر لتحريره. ويمكن إعطاء كل عنصر حالة مراجعة — مقبول أو ملغى أو مكتمل"
+" أو مرفوض — من <b>تعيين الحالة</b> في قائمة الزر الأيمن، ويمكن تنسيق كلماته "
+"من قائمة <b>نمط النص</b> في المحرر."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"العلامة التي لها ملاحظة وليست هي نفسها تعليقًا تحمل شارة صغيرة عند زاويتها "
+"العليا اليسرى. ويُظهر التمرير فوق علامة ملخصًا لملاحظتها وردودها. ويمكن نقل "
+"نافذة الملاحظة وتغيير حجمها. والعلامات الموجودة في المستند من قبل تُقرأ "
+"ويُرد عليها وتُغيَّر بالطريقة نفسها تمامًا كعلاماتك."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "ترتيب الصفحات"
 
@@ -1500,6 +1824,53 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "ضغط الصور"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"يعيد <b>صفحة ▸ اضغط الصور…</b> ترميز الصور في الصفحات المحددة، وفيها يكمن "
+"معظم حجم المستند الممسوح ضوئيًا. يقدّم <b>المستوى</b> الشاشة (100 ppi، "
+"الجودة 60) ومتوازن (150 ppi، الجودة 75) والطباعة (الدقة دون تغيير، الجودة "
+"90)، أو يمكنك ضبط القيم بنفسك."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"تصغّر <b>الدقة</b> الصور المرسومة بدقة أعلى منها، وتترك <b>الصور التي تفوق "
+"فقط</b> الصور الأصغر كما هي تمامًا، حتى لا يزداد الشعار ضبابية. وتقايض "
+"<b>الجودة</b> الحجم بالتفاصيل؛ فتحت 60 تقريبًا تبدأ الخسائر بالظهور على "
+"النص. ويُسقط <b>حوّل إلى تدرج رمادي</b> اللون."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"بعد ذلك يخبرك بمقدار ما صغرت الصور وأين أصبحت بايتات المستند الآن. يجري "
+"التغيير على المستند الذي تعمل عليه، لا على الملف المحفوظ على القرص: يمكن "
+"للتراجع أن يسترجعه، ولا يتغير شيء على القرص حتى تحفظ. وهو أمر مختلف عن "
+"<b>أعد ضغط الدفقات واحزم الكائنات</b> في التفضيلات، الذي يعيد حزم الملف عند "
+"الحفظ وبالكاد يصغّر مستندًا مليئًا بالصور الفوتوغرافية."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Mouse"
 msgstr "الفأرة"
 
@@ -1653,6 +2024,38 @@ msgstr ""
 "يُبحث في النص كما سيُحفظ المستند <i>محفوظًا</i>، لا كما هو في الملف الأصلي، "
 "فالصفحة التي قصصتها يُبحث فيها مقصوصة. والصفحة التي هي صورة ممسوحة بلا طبقة "
 "نص لا يمكن البحث فيها إطلاقًا؛ ولن يُعثر فيها على شيء أبدًا."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "ملء نموذج"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"انقر خانة اختيار لتأشيرها، أو حقلًا نصيًا لتكتب فيه؛ ويُحتفظ بما تكتبه حين "
+"تضغط Return أو تنتقل إلى غيره. ينقلك <b>Tab</b> و<b>Shift+Tab</b> بين الحقول"
+" بالترتيب الذي يعلنه النموذج، ويؤشّر Space أو Return الخانة من لوحة "
+"المفاتيح. ويمكن التراجع عن كل إدخال، ويُكتب في النموذج عند الحفظ."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"يُفتح المستند الموقّع للقراءة فقط. فملء حقل أو الحفظ فوق الملف أو التصدير "
+"منه يكسر التوقيع بطريقة لا يستطيع أي قارئ تمييزها عن العبث، لذا تُرفض هذه "
+"العمليات؛ أما القراءة والبحث عن نص والطباعة فتبقى متاحة. لا يوقّع Sheaf "
+"المستندات."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4291,4 +4694,27 @@ msgstr "أظهر العنوان بدل اسم الملف"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "بواسطة %(author)s، %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "‏Sheaf يدمج مستندات PDF ويفصلها ويعيد "
+#~ "ترتيبها ويديرها ويقتصها. كل شيء يحدث "
+#~ "في الذاكرة على الصفحات التي تراها؛ "
+#~ "ولا يُكتب شيء حتى تحفظ."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "هو واجهة فوق pikepdf. محتوى الصفحات "
+#~ "لا يُعاد كتابته أبدًا — فقط ترتيب "
+#~ "الصفحات والهندسة والتركيب."
 

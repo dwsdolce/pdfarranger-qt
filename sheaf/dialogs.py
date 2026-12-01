@@ -1528,11 +1528,14 @@ def help_sections():
     """
     return [
         (_("Description"), [
-            _("Sheaf merges, splits, rearranges, rotates and crops PDF "
-              "documents. Everything happens in memory against the pages you "
-              "can see; nothing is written until you save."),
-            _("It is a front end for pikepdf. Page content is never rewritten — "
-              "only page order, geometry and composition."),
+            _("Sheaf reads, marks up and fills in PDF documents, and merges, "
+              "splits, rearranges, rotates and crops them. Everything happens "
+              "in memory against the pages you can see; nothing is written "
+              "until you save."),
+            _("It is a front end for pikepdf. Arranging pages never rewrites "
+              "what is on them. Marks and form entries are added beside the "
+              "page's content, and only Compress Images re-encodes anything "
+              "already there."),
         ]),
         (_("Command line"), [
             "<code>sheaf [file1] [file2] ...</code>",
@@ -1676,6 +1679,133 @@ def help_sections():
               "a page that is gone\u201d, so it comes back as a heading with its "
               "title intact."),
         ]),
+        (_("Marking up a document"), [
+            _("<b>View ▸ Markup Tools</b>, or its button on the reading "
+              "toolbar, shows the markup strip: a column of tools floating over "
+              "the page, which you can drag wherever it is least in the way. It "
+              "is there while reading and not while arranging, and whether it "
+              "is shown, and where, is remembered."),
+            _("The tools come in four families — pointers, comments, text "
+              "markup and drawing — each on one button. Click a family to list "
+              "its tools and pick one. The family holding the current tool is "
+              "filled with the accent colour, so the strip always says what a "
+              "drag on the page will do."),
+            _("A tool stays chosen for mark after mark until you choose "
+              "another. <b>Esc</b> goes back to <b>Select</b>, which selects "
+              "text and picks up marks. <b>Pan</b> drags the page instead of "
+              "selecting text, which suits a touch screen; holding the space "
+              "bar pans under any tool."),
+            _("Below the families, the strip shows the current tool's colour, "
+              "and for a drawing its line thickness. With no mark selected they "
+              "set how the next mark will look; with a mark selected they "
+              "change that mark."),
+        ]),
+        (_("Marking text"), [
+            _("<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark "
+              "words. Choose the tool and drag across the words, or select the "
+              "words first and then choose the tool, which marks them at once. "
+              "While you drag, the selection shows in the colour the mark will "
+              "be."),
+            _("Text is marked one page at a time. A selection that runs from "
+              "one page onto the next can take in headers, footers and page "
+              "numbers you cannot see, so while one exists the marking tools "
+              "are disabled and the status bar says why."),
+            _("Right-click selected words for <b>Highlight text</b>, "
+              "<b>Underline text</b>, <b>Strikethrough text</b>, <b>Add note to "
+              "text</b> and <b>Add a comment to replace text</b>. A selected "
+              "text mark has a round handle at each end: drag one to change "
+              "which words it covers."),
+        ]),
+        (_("Comments, text and drawings"), [
+            _("<b>Add a comment</b> pins a note to the page: click to place its "
+              "icon, or drag across words to highlight them with the note "
+              "attached. The note window opens at once for you to type in, and "
+              "a comment left empty is removed. <b>Add a scalable comment</b> "
+              "places an icon that is part of the page, growing and shrinking "
+              "with it, which can be resized."),
+            _("<b>Replace selected text</b> strikes out the words you select and "
+              "opens a note for the wording that should replace them. <b>Insert "
+              "text</b> places a caret between two characters, with a note for "
+              "the words to insert there."),
+            _("<b>Add text comment</b> makes a text box: words written straight "
+              "onto the page. Click for a box one line high, or drag to draw the "
+              "box. It opens ready to type, and while you type the strip becomes "
+              "a text palette for the font, size, style, alignment and colour of "
+              "the words. <b>Text callout</b> is a text box with a line to what "
+              "it points at: the first click is the tip of the line, the second "
+              "the middle of the box. Double-click either to change its words."),
+            _("<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and "
+              "<b>Oval/Circle</b> are drawn with a drag, or with a click, a move "
+              "and a second click. Hold Shift for a square, a circle, or a line "
+              "at steps of 45 degrees."),
+            _("<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn "
+              "a point at a time: each click adds a point, and a double-click on "
+              "the last one, or Return, finishes the mark. <b>Draw</b> is "
+              "freehand: each drag adds a stroke to the same mark until Return "
+              "or another tool finishes it. For all of these, Esc throws away "
+              "what is not yet finished, and Undo takes back the last point or "
+              "stroke."),
+        ]),
+        (_("Stamps and attachments"), [
+            _("<b>Stamps palette</b> opens a palette of ready-made stamps — "
+              "Approved, Draft, Confidential, Sign Here and others — coloured "
+              "green, blue or red by what they say. Pick one, then click to "
+              "place it at its own size or drag to size it. Tick <b>Stamp with "
+              "date and time</b> to add a line with your name and the moment it "
+              "was placed."),
+            _("<b>Add Stamp</b> in the palette makes stamps of your own: "
+              "<b>Text…</b> for your words in a colour of your choosing, "
+              "<b>Image…</b> for a PNG or JPEG picture, and <b>Import from "
+              "PDF…</b> for the stamps another document carries. They are kept "
+              "with your settings rather than in any document, so they are there "
+              "for every document until you delete them from the palette."),
+            _("<b>Attach file</b> carries a file inside the document. Click "
+              "where its icon should go and choose the file; one over 20 MB is "
+              "asked about first, because it makes the PDF that much larger. "
+              "Right-click the icon and choose <b>Save Embedded File to "
+              "Disk…</b> to get the file back out. It is never opened from "
+              "here, since an attached file could be anything."),
+        ]),
+        (_("Changing a mark"), [
+            _("Click a mark to select it. It is picked up by what it draws, and "
+              "where marks overlap the one on top is taken. A selected mark "
+              "shows its handles, for resizing or reshaping it, and a small bar "
+              "with buttons for its note, its colour and deleting it. The move "
+              "cursor shows over any mark that can be dragged. Esc, or a click "
+              "on bare page, lets go."),
+            _("Colour comes from a palette of twenty-one swatches, with the "
+              "opacity beside it. The gear in the palette's corner opens the "
+              "mark's properties form, where everything else about it is set — "
+              "its border, fill, icon, author and subject among them — and whose "
+              "<b>More Colours</b> tab has colours the swatches do not."),
+            _("Changing a mark changes only that mark. To make the tool's next "
+              "marks look the same, choose <b>Make current properties "
+              "default</b> from the mark's right-click menu. With nothing "
+              "selected, the gear opens the current tool's own form, which sets "
+              "those defaults directly. Defaults are remembered."),
+            _("<b>Locked</b>, in the properties form, stops a mark being moved, "
+              "resized, recoloured or deleted; replying and setting its status "
+              "still work. <b>Delete</b>, or the Delete key, removes the selected "
+              "mark and its replies, asking first if it has any. Every change "
+              "to a mark can be undone."),
+        ]),
+        (_("Notes, replies and status"), [
+            _("Any mark can carry a note. Selecting a mark that has one opens "
+              "its note window; a new comment, Replace selected text or Insert "
+              "text opens it straight away, ready to type. Type the note, then "
+              "<b>Post</b>."),
+            _("Below the note, <b>Add a reply</b> starts a reply, and each one "
+              "shows its author and date. Click an item's text to edit it. Each "
+              "item can be given a review status — Accepted, Cancelled, "
+              "Completed or Rejected — from <b>Set status</b> on the right-click "
+              "menu, and its words can be styled from the editor's <b>Text "
+              "Style</b> menu."),
+            _("A mark with a note that is not itself a comment wears a small "
+              "badge at its top left. Hovering over a mark shows a summary of "
+              "its note and replies. The note window can be moved and resized. "
+              "Marks a document already had are read, answered and changed in "
+              "just the same way as your own."),
+        ]),
         (_("Arranging pages"), [
             _("Drag pages to reorder them. Hold <b>Ctrl</b> while dropping to "
               "copy instead of move."),
@@ -1735,6 +1865,25 @@ def help_sections():
               "open properly either. It reports what it found before writing "
               "anything."),
         ]),
+        (_("Compressing images"), [
+            _("<b>Page ▸ Compress Images…</b> re-encodes the images on the "
+              "selected pages, which is where most of a scanned document's size "
+              "is. <b>Level</b> offers Screen (100 ppi, quality 60), Balanced "
+              "(150 ppi, quality 75) and Print (resolution unchanged, quality "
+              "90), or you can set the values yourself."),
+            _("<b>Resolution</b> shrinks images painted finer than it, and "
+              "<b>Only images above</b> leaves smaller ones exactly as they are, "
+              "so a logo is not made blurrier. <b>Quality</b> trades size for "
+              "detail; below about 60 the losses start to show on text. "
+              "<b>Convert to greyscale</b> drops the colour."),
+            _("Afterwards it says how much smaller the images are and where the "
+              "document's bytes now are. The change is made to the document you "
+              "are working on, not to the file on disk: Undo takes it back, and "
+              "nothing on disk changes until you save. It is a different thing "
+              "from <b>Recompress streams and pack objects</b> "
+              "in Preferences, which repacks the file on save and barely moves a "
+              "document full of photographs."),
+        ]),
         (_("Mouse"), [
             _("<b>Ctrl + scroll</b> — zoom"),
             _("<b>Shift + scroll</b> — scroll sideways"),
@@ -1792,6 +1941,19 @@ def help_sections():
               "searched cropped. A page that is a scanned image with no text "
               "layer cannot be searched at all; nothing in it will ever "
               "match."),
+        ]),
+        (_("Filling in a form"), [
+            _("Click a tick box to tick it, or a text field to type into it; "
+              "what you type is kept when you press Return or move on. "
+              "<b>Tab</b> and <b>Shift+Tab</b> move between the fields in the "
+              "order the form declares, and Space or Return ticks a box from "
+              "the keyboard. Every entry can be undone, and is written into the "
+              "form when you save."),
+            _("A signed document opens read-only. Filling a field, saving over "
+              "the file or exporting from it would break the signature in a way "
+              "no reader could tell from tampering, so those are refused; "
+              "reading, finding text and printing still work. Sheaf does not "
+              "sign documents."),
         ]),
         (_("Keyboard shortcuts"), [
             _("Every shortcut can be changed in "

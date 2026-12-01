@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="data/icons/hicolor/scalable/apps/sheaf.svg" width="120" alt="Sheaf icon">
+  <img src="data/icons/sheaf.svg" width="120" alt="Sheaf icon">
 </p>
 
 <h1 align="center">Sheaf</h1>

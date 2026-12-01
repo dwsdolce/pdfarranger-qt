@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pdfarranger master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2026-09-04 09:59+0000\n"
 "Last-Translator: Lumenman <28367232+Lumenman@users.noreply.github.com>\n"
 "Language: ru\n"
@@ -911,23 +911,29 @@ msgstr "Регулярное выражение само задаёт грани
 msgid "Description"
 msgstr "Описание"
 
+# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"Sheaf объединяет, разделяет, переупорядочивает, поворачивает и обрезает "
-"документы PDF. Всё происходит в памяти, над страницами, которые вы видите; "
-"ничего не записывается, пока вы не сохраните."
+"Sheaf читает, размечает и заполняет PDF-документы, а также объединяет, "
+"разделяет, переупорядочивает, поворачивает и обрезает их. Всё происходит в "
+"памяти, с теми страницами, которые вы видите; ничего не записывается, пока "
+"вы не сохраните документ."
 
+# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"Это надстройка над pikepdf. Содержимое страниц никогда не переписывается — "
-"меняются только порядок страниц, их геометрия и компоновка."
+"Это графическая оболочка для pikepdf. Упорядочивание страниц никогда не "
+"переписывает их содержимое. Пометки и данные форм добавляются рядом с "
+"содержимым страницы, и только «Сжать изображения» перекодирует что-либо из "
+"уже имеющегося."
 
 #: sheaf/dialogs.py
 msgid "Command line"
@@ -1273,6 +1279,354 @@ msgstr ""
 "«указывает на исчезнувшую страницу» негде, поэтому она возвращается как "
 "заголовок с сохранённым названием."
 
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "Разметка документа"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>Вид ▸ Инструменты разметки</b> или соответствующая кнопка на панели "
+"чтения показывает полосу разметки: столбец инструментов, парящий над "
+"страницей, который можно перетащить туда, где он меньше всего мешает. Полоса"
+" доступна при чтении, но не при упорядочивании, а её видимость и положение "
+"запоминаются."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"Инструменты разделены на четыре семейства — указатели, комментарии, разметка"
+" текста и рисование, — и у каждого своя кнопка. Щёлкните семейство, чтобы "
+"увидеть его инструменты, и выберите нужный. Семейство, в котором находится "
+"текущий инструмент, залито цветом акцента, так что полоса всегда показывает,"
+" что произойдёт при перетаскивании по странице."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"Инструмент остаётся выбранным от пометки к пометке, пока вы не выберете "
+"другой. <b>Esc</b> возвращает к инструменту <b>Выделить</b>, который "
+"выделяет текст и выбирает пометки. <b>Панорама</b> перетаскивает страницу "
+"вместо выделения текста, что удобно на сенсорном экране; если удерживать "
+"пробел, страницу можно перетаскивать при любом инструменте."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"Под семействами полоса показывает цвет текущего инструмента, а для рисования"
+" — ещё и толщину линии. Если пометка не выбрана, они задают вид следующей "
+"пометки; если выбрана — изменяют эту пометку."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "Пометка текста"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"<b>Выделение</b>, <b>Подчёркивание</b> и <b>Зачёркивание</b> помечают слова."
+" Выберите инструмент и проведите по словам или сначала выделите слова, а "
+"затем выберите инструмент — он сразу пометит их. Пока вы проводите, "
+"выделение отображается цветом будущей пометки."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"Текст помечается по одной странице за раз. Выделение, переходящее с одной "
+"страницы на следующую, может захватить невидимые колонтитулы и номера "
+"страниц, поэтому, пока такое выделение существует, инструменты пометки "
+"отключены, а строка состояния объясняет причину."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"Щёлкните выделенные слова правой кнопкой мыши, чтобы выбрать <b>Выделить "
+"текст</b>, <b>Подчеркнуть текст</b>, <b>Зачеркнуть текст</b>, <b>Добавить "
+"заметку к тексту</b> или <b>Добавить комментарий для замены текста</b>. У "
+"выбранной текстовой пометки на каждом конце есть круглый маркер: перетащите "
+"его, чтобы изменить, какие слова она охватывает."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "Комментарии, текст и рисунки"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"<b>Добавить комментарий</b> прикрепляет к странице заметку: щёлкните, чтобы "
+"поместить её значок, или проведите по словам, чтобы выделить их и прикрепить"
+" к ним заметку. Окно заметки сразу открывается для ввода, а комментарий, "
+"оставленный пустым, удаляется. <b>Добавить масштабируемый комментарий</b> "
+"помещает значок, который становится частью страницы, увеличивается и "
+"уменьшается вместе с ней, и размер которого можно менять."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"<b>Заменить выделенный текст</b> зачёркивает выделенные слова и открывает "
+"заметку для формулировки, которая должна их заменить. <b>Вставить текст</b> "
+"ставит знак вставки между двумя символами вместе с заметкой для слов, "
+"которые нужно туда вставить."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"<b>Добавить текстовое поле</b> создаёт текстовое поле — слова, написанные "
+"прямо на странице. Щёлкните, чтобы получить поле высотой в одну строку, или "
+"проведите, чтобы нарисовать его. Поле открывается готовым к вводу, и пока вы"
+" печатаете, полоса превращается в текстовую палитру для шрифта, размера, "
+"начертания, выравнивания и цвета слов. <b>Текстовая выноска</b> — это "
+"текстовое поле с линией к тому, на что оно указывает: первый щелчок задаёт "
+"кончик линии, второй — середину поля. Дважды щёлкните любое из них, чтобы "
+"изменить текст."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>Линия</b>, <b>Стрелка</b>, <b>Прямоугольник/квадрат</b> и "
+"<b>Овал/круг</b> рисуются перетаскиванием либо щелчком, перемещением и "
+"вторым щелчком. Удерживайте Shift, чтобы получить квадрат, круг или линию с "
+"шагом 45 градусов."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>Многоугольник</b>, <b>Облако</b> и <b>Ломаная линия</b> рисуются по "
+"точкам: каждый щелчок добавляет точку, а двойной щелчок по последней или "
+"Return завершает пометку. <b>Рисовать</b> — это рисование от руки: каждое "
+"перетаскивание добавляет штрих к той же пометке, пока Return или другой "
+"инструмент не завершит её. Для всех этих инструментов Esc отбрасывает то, "
+"что ещё не завершено, а «Отменить» убирает последнюю точку или штрих."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "Штампы и вложения"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>Палитра штампов</b> открывает палитру готовых штампов — «Утверждено», "
+"«Черновик», «Конфиденциально», «Подпишите здесь» и других, — окрашенных в "
+"зелёный, синий или красный цвет в зависимости от надписи. Выберите штамп, "
+"затем щёлкните, чтобы поместить его в собственном размере, или проведите, "
+"чтобы задать размер. Отметьте <b>Штамп с датой и временем</b>, чтобы "
+"добавить строку с вашим именем и моментом, когда штамп был поставлен."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"<b>Добавить штамп</b> в палитре создаёт ваши собственные штампы: "
+"<b>Текст…</b> — ваши слова в выбранном вами цвете, <b>Изображение…</b> — "
+"картинка PNG или JPEG, а <b>Импорт из PDF…</b> — штампы, которые содержит "
+"другой документ. Они хранятся вместе с вашими настройками, а не в каком-либо"
+" документе, поэтому доступны в любом документе, пока вы не удалите их из "
+"палитры."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>Вложить файл</b> помещает файл внутрь документа. Щёлкните там, где должен"
+" быть его значок, и выберите файл; для файла больше 20 МБ сначала будет "
+"задан вопрос, потому что он увеличит PDF на столько же. Щёлкните значок "
+"правой кнопкой мыши и выберите <b>Сохранить встроенный файл…</b>, чтобы "
+"извлечь файл обратно. Отсюда он никогда не открывается, поскольку вложенный "
+"файл может оказаться чем угодно."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "Изменение пометки"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"Щёлкните пометку, чтобы выбрать её. Она выбирается по тому, что нарисовано, "
+"а там, где пометки перекрываются, берётся верхняя. У выбранной пометки видны"
+" маркеры для изменения её размера или формы и небольшая панель с кнопками "
+"для заметки, цвета и удаления. Над любой пометкой, которую можно перетащить,"
+" появляется курсор перемещения. Esc или щелчок по пустому месту страницы "
+"снимает выбор."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"Цвет выбирается из палитры в двадцать один образец, рядом с которой задаётся"
+" непрозрачность. Шестерёнка в углу палитры открывает форму свойств пометки, "
+"где задаётся всё остальное — в том числе рамка, заливка, значок, автор и "
+"тема, — а на её вкладке <b>Другие цвета</b> есть цвета, которых нет среди "
+"образцов."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"Изменение пометки затрагивает только эту пометку. Чтобы следующие пометки "
+"инструмента выглядели так же, выберите <b>Сделать текущие свойства "
+"стандартными</b> в контекстном меню пометки. Если ничего не выбрано, "
+"шестерёнка открывает собственную форму текущего инструмента, которая задаёт "
+"эти значения по умолчанию напрямую. Значения по умолчанию запоминаются."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"Флажок <b>Заблокировано</b> в форме свойств запрещает перемещать пометку, "
+"менять её размер, цвет или удалять её; отвечать на неё и задавать ей "
+"состояние по-прежнему можно. <b>Удалить</b> или клавиша Delete удаляет "
+"выбранную пометку вместе с ответами, а если ответы есть, сначала спрашивает."
+" Любое изменение пометки можно отменить."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "Заметки, ответы и состояние"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"Заметка может быть у любой пометки. При выборе пометки с заметкой "
+"открывается окно заметки; новый комментарий, «Заменить выделенный текст» или"
+" «Вставить текст» открывают его сразу, готовым к вводу. Введите заметку и "
+"нажмите <b>Отправить</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"Под заметкой кнопка <b>Добавить ответ</b> начинает ответ, и у каждого ответа"
+" указаны автор и дата. Щёлкните текст элемента, чтобы отредактировать его. "
+"Каждому элементу можно задать состояние рецензирования — «Принято», "
+"«Отменено», «Завершено» или «Отклонено» — пунктом <b>Задать состояние</b> "
+"контекстного меню, а его текст можно оформить через меню <b>Стиль текста</b>"
+" редактора."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"Пометка с заметкой, которая сама не является комментарием, отмечена "
+"небольшим значком в левом верхнем углу. При наведении указателя на пометку "
+"показывается сводка её заметки и ответов. Окно заметки можно перемещать и "
+"менять его размер. Пометки, которые уже были в документе, читаются, получают"
+" ответы и изменяются точно так же, как ваши собственные."
+
 #: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Расположение страниц"
@@ -1436,6 +1790,56 @@ msgstr ""
 "что файл, который стоит восстанавливать, обычно и этой программой толком не "
 "открывается. Он сообщает, что нашёл, прежде чем что-либо записать."
 
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "Сжатие изображений"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>Страница ▸ Сжать изображения…</b> перекодирует изображения на выделенных "
+"страницах — именно на них приходится большая часть размера отсканированного "
+"документа. <b>Уровень</b> предлагает «Экран» (100 ppi, качество 60), "
+"«Сбалансированно» (150 ppi, качество 75) и «Печать» (разрешение без "
+"изменений, качество 90); можно также задать значения самостоятельно."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>Разрешение</b> уменьшает изображения, детализированные сильнее заданного "
+"значения, а <b>Только изображения выше</b> оставляет более мелкие в точности"
+" как есть, чтобы логотип не стал размытее. <b>Качество</b> позволяет "
+"пожертвовать деталями ради размера; ниже примерно 60 потери начинают заметно"
+" сказываться на тексте. <b>Преобразовать в оттенки серого</b> убирает цвет."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"После этого показывается, насколько уменьшились изображения и на что теперь "
+"приходятся байты документа. Изменение вносится в открытый документ, а не в "
+"файл на диске: «Отменить» его возвращает, а на диске ничего не меняется, "
+"пока вы не сохраните документ. Это не то же самое, что <b>Пересжать потоки и"
+" упаковать объекты</b> в параметрах: этот параметр переупаковывает файл при "
+"сохранении и почти не уменьшает документ, полный фотографий."
+
 #: sheaf/dialogs.py
 msgid "Mouse"
 msgstr "Мышь"
@@ -1594,6 +1998,40 @@ msgstr ""
 "обрезанной. Страница, представляющая собой отсканированное изображение без "
 "текстового слоя, не поддаётся поиску вовсе; в ней никогда ничего не "
 "найдётся."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "Заполнение формы"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"Щёлкните флажок, чтобы отметить его, или текстовое поле, чтобы ввести в него"
+" текст; введённое сохраняется, когда вы нажимаете Return или переходите "
+"дальше. <b>Tab</b> и <b>Shift+Tab</b> перемещают между полями в порядке, "
+"заданном формой, а пробел или Return отмечает флажок с клавиатуры. Любой "
+"ввод можно отменить, а при сохранении он записывается в форму."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"Подписанный документ открывается только для чтения. Заполнение поля, "
+"сохранение поверх файла или экспорт из него нарушили бы подпись так, что ни "
+"одна программа просмотра не смогла бы отличить это от подделки, поэтому "
+"такие действия запрещены; чтение, поиск текста и печать по-прежнему "
+"работают. Sheaf не подписывает документы."
 
 #: sheaf/dialogs.py
 msgid ""
@@ -4141,4 +4579,27 @@ msgstr "Показывать заголовок вместо имени файл
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "%(author)s, %(when)s"
+
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Sheaf объединяет, разделяет, переупорядочивает, "
+#~ "поворачивает и обрезает документы PDF. Всё"
+#~ " происходит в памяти, над страницами, "
+#~ "которые вы видите; ничего не записывается,"
+#~ " пока вы не сохраните."
+
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "Это надстройка над pikepdf. Содержимое "
+#~ "страниц никогда не переписывается — "
+#~ "меняются только порядок страниц, их "
+#~ "геометрия и компоновка."
 

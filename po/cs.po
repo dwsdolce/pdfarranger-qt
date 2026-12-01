@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2023-07-10 15:37+0000\n"
 "Last-Translator: PavelZ\n"
 "Language: cs_CZ\n"
@@ -963,21 +963,25 @@ msgstr "Popis"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"Sheaf slučuje, dělí, přeskupuje, otáčí a ořezává dokumenty PDF. Vše se děje "
-"v paměti nad stránkami, které vidíte; nic se nezapíše, dokud neuložíte."
+"Sheaf čte dokumenty PDF, opatřuje je značkami a vyplňuje je, a také je "
+"slučuje, rozděluje, přeskupuje, otáčí a ořezává. Vše se odehrává v paměti "
+"nad stránkami, které vidíte; nic se nezapíše, dokud dokument neuložíte."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"Je to nadstavba nad pikepdf. Obsah stránek se nikdy nepřepisuje — jen pořadí"
-" stránek, geometrie a složení."
+"Je to grafické rozhraní pro pikepdf. Uspořádání stránek nikdy nepřepisuje "
+"to, co na nich je. Značky a údaje formulářů se přidávají vedle obsahu "
+"stránky a jen funkce Komprimovat obrázky překódovává něco, co už v dokumentu"
+" je."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1356,6 +1360,341 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "Značkování dokumentu"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>Zobrazit ▸ Nástroje značek</b> nebo příslušné tlačítko na panelu čtení "
+"zobrazí lištu značek: sloupec nástrojů plovoucí nad stránkou, který můžete "
+"přetáhnout tam, kde nejméně překáží. Lišta je k dispozici při čtení, nikoli "
+"při uspořádávání, a to, zda je zobrazena a kde, se pamatuje."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"Nástroje tvoří čtyři skupiny — ukazatele, komentáře, značky textu a kreslení"
+" — a každá má své tlačítko. Kliknutím na skupinu zobrazíte její nástroje a "
+"jeden z nich vyberete. Skupina s aktuálním nástrojem je vyplněna barvou "
+"zvýraznění, takže lišta vždy ukazuje, co udělá tažení po stránce."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"Nástroj zůstává vybrán pro jednu značku za druhou, dokud nezvolíte jiný. "
+"<b>Esc</b> se vrátí k nástroji <b>Vybrat</b>, který vybírá text a zachytává "
+"značky. <b>Posun</b> místo výběru textu posouvá stránku, což se hodí na "
+"dotykové obrazovce; podržením mezerníku můžete stránku posouvat s jakýmkoli "
+"nástrojem."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"Pod skupinami lišta ukazuje barvu aktuálního nástroje a u kreslení i "
+"tloušťku čáry. Když není vybrána žádná značka, určují vzhled příští značky; "
+"když je značka vybrána, mění tuto značku."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "Značkování textu"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"<b>Zvýraznění</b>, <b>Podtržení</b> a <b>Přeškrtnutí</b> označují slova. "
+"Zvolte nástroj a táhněte přes slova, nebo nejprve vyberte slova a pak zvolte"
+" nástroj, který je hned označí. Během tažení se výběr zobrazuje v barvě, "
+"jakou bude mít značka."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"Text se označuje vždy po jedné stránce. Výběr, který přechází z jedné "
+"stránky na další, může zahrnout záhlaví, zápatí a čísla stránek, která "
+"nevidíte, proto jsou nástroje pro značky textu po dobu jeho trvání zakázány "
+"a stavový řádek uvádí proč."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"Klikněte pravým tlačítkem na vybraná slova a zvolte <b>Zvýraznit text</b>, "
+"<b>Podtrhnout text</b>, <b>Přeškrtnout text</b>, <b>Přidat poznámku k "
+"textu</b> nebo <b>Přidat komentář nahrazující text</b>. Vybraná značka textu"
+" má na každém konci kulatý úchyt: přetažením úchytu změníte, která slova "
+"pokrývá."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "Komentáře, text a kresby"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"<b>Přidat komentář</b> připíchne na stránku poznámku: kliknutím umístíte "
+"její ikonu, nebo tažením přes slova tato slova zvýrazníte a poznámku k nim "
+"připojíte. Okno poznámky se hned otevře, abyste mohli psát, a komentář "
+"ponechaný prázdný se odstraní. <b>Přidat škálovatelný komentář</b> umístí "
+"ikonu, která je součástí stránky, zvětšuje se a zmenšuje spolu s ní a lze "
+"měnit její velikost."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"<b>Nahradit vybraný text</b> přeškrtne vybraná slova a otevře poznámku pro "
+"znění, které je má nahradit. <b>Vložit text</b> umístí mezi dva znaky "
+"stříšku s poznámkou pro slova, která se tam mají vložit."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"<b>Přidat textové pole</b> vytvoří textové pole: slova napsaná přímo na "
+"stránku. Kliknutím vytvoříte pole vysoké jeden řádek, tažením pole "
+"nakreslíte. Otevře se připravené k psaní a během psaní se lišta změní v "
+"textovou paletu pro písmo, velikost, řez, zarovnání a barvu slov. <b>Textová"
+" bublina</b> je textové pole s čárou k tomu, na co ukazuje: první kliknutí "
+"určí hrot čáry, druhé střed pole. Dvojklikem na kterékoli z nich změníte "
+"jeho text."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>Čára</b>, <b>Šipka</b>, <b>Obdélník/čtverec</b> a <b>Ovál/kruh</b> se "
+"kreslí tažením, nebo kliknutím, posunutím a druhým kliknutím. Podržením "
+"klávesy Shift nakreslíte čtverec, kruh nebo čáru v krocích po 45 stupních."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>Mnohoúhelník</b>, <b>Oblak</b> a <b>Spojené čáry</b> se kreslí bod po "
+"bodu: každé kliknutí přidá bod a dvojklik na poslední bod nebo Return značku"
+" dokončí. <b>Kreslit</b> je kreslení od ruky: každé tažení přidá tah do téže"
+" značky, dokud ji Return nebo jiný nástroj nedokončí. U všech těchto "
+"nástrojů Esc zahodí to, co ještě není dokončené, a Zpět vezme zpět poslední "
+"bod nebo tah."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "Razítka a přílohy"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>Paleta razítek</b> otevře paletu hotových razítek — Schváleno, Koncept, "
+"Důvěrné, Podepište zde a dalších — obarvených zeleně, modře nebo červeně "
+"podle toho, co hlásají. Jedno vyberte a pak kliknutím umístěte v jeho "
+"vlastní velikosti, nebo tažením určete velikost. Zaškrtnutím <b>Razítko s "
+"datem a časem</b> přidáte řádek s vaším jménem a okamžikem umístění."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"<b>Přidat razítko</b> v paletě vytváří vaše vlastní razítka: <b>Text…</b> "
+"pro vaše slova v barvě podle vašeho výběru, <b>Obrázek…</b> pro obrázek PNG "
+"nebo JPEG a <b>Importovat z PDF…</b> pro razítka, která obsahuje jiný "
+"dokument. Ukládají se s vaším nastavením, nikoli v dokumentu, takže jsou k "
+"dispozici v každém dokumentu, dokud je z palety nesmažete."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>Připojit soubor</b> vloží soubor do dokumentu. Klikněte tam, kde má být "
+"jeho ikona, a vyberte soubor; u souboru nad 20 MB se nejprve zeptá, protože "
+"o tolik zvětší PDF. Klikněte pravým tlačítkem na ikonu a zvolte <b>Uložit "
+"vložený soubor…</b>, abyste soubor dostali zpět. Odtud se nikdy neotevírá, "
+"protože připojený soubor může být cokoli."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "Změna značky"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"Kliknutím na značku ji vyberete. Zachytí se podle toho, co kreslí, a kde se "
+"značky překrývají, vezme se ta nahoře. Vybraná značka ukazuje úchyty pro "
+"změnu velikosti nebo tvaru a malý panel s tlačítky pro její poznámku, barvu "
+"a smazání. Nad každou značkou, kterou lze přetáhnout, se zobrazí kurzor "
+"přesunu. Esc nebo kliknutí na prázdné místo stránky výběr zruší."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"Barva se volí z palety dvaceti jednoho vzorku, vedle níž je krytí. Ozubené "
+"kolo v rohu palety otevře formulář vlastností značky, kde se nastavuje vše "
+"ostatní — mimo jiné ohraničení, výplň, ikona, autor a předmět — a jehož "
+"karta <b>Další barvy</b> nabízí barvy, které vzorky nemají."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"Změna značky mění jen tuto značku. Aby další značky nástroje vypadaly "
+"stejně, zvolte v nabídce pravého tlačítka značky <b>Nastavit aktuální "
+"vlastnosti jako výchozí</b>. Když není nic vybráno, ozubené kolo otevře "
+"vlastní formulář aktuálního nástroje, který tyto výchozí hodnoty nastavuje "
+"přímo. Výchozí hodnoty se pamatují."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"Volba <b>Zamčeno</b> ve formuláři vlastností brání značku přesunout, změnit "
+"její velikost, přebarvit ji nebo smazat; odpovídat na ni a nastavovat její "
+"stav lze dál. <b>Smazat</b> nebo klávesa Delete odstraní vybranou značku i s"
+" odpověďmi, a pokud nějaké má, nejprve se zeptá. Každou změnu značky lze "
+"vrátit zpět."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "Poznámky, odpovědi a stav"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"Poznámku může nést každá značka. Výběr značky, která ji má, otevře okno "
+"poznámky; nový komentář, Nahradit vybraný text nebo Vložit text ho otevřou "
+"hned, připravené k psaní. Napište poznámku a pak klikněte na <b>Odeslat</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"Pod poznámkou tlačítko <b>Přidat odpověď</b> zahájí odpověď a u každé je "
+"uveden autor a datum. Kliknutím na text položky ji upravíte. Každé položce "
+"lze přidělit stav revize — Přijato, Zrušeno, Dokončeno nebo Odmítnuto — "
+"příkazem <b>Nastavit stav</b> v nabídce pravého tlačítka a její slova lze "
+"upravit z nabídky <b>Styl textu</b> v editoru."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"Značka s poznámkou, která sama není komentářem, nese vlevo nahoře malý "
+"odznak. Najetí myší na značku zobrazí shrnutí její poznámky a odpovědí. Okno"
+" poznámky lze přesouvat a měnit jeho velikost. Značky, které dokument už "
+"obsahoval, se čtou, zodpovídají a mění úplně stejně jako vaše vlastní."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Uspořádání stránek"
 
@@ -1517,6 +1856,56 @@ msgstr ""
 "souborem, který vyberete, ne s tím na obrazovce, protože soubor, který stojí"
 " za opravu, je obvykle takový, který ani tato aplikace pořádně neotevře. Než"
 " cokoli zapíše, oznámí, co našla."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "Komprimace obrázků"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>Stránka ▸ Komprimovat obrázky…</b> překóduje obrázky na vybraných "
+"stránkách, kde je většina velikosti skenovaného dokumentu. <b>Úroveň</b> "
+"nabízí Obrazovka (100 ppi, kvalita 60), Vyvážené (150 ppi, kvalita 75) a "
+"Tisk (rozlišení beze změny, kvalita 90), nebo si hodnoty můžete nastavit "
+"sami."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>Rozlišení</b> zmenší obrázky vykreslené jemněji, než je nastaveno, a "
+"<b>Jen obrázky nad</b> ponechá menší přesně tak, jak jsou, aby se logo "
+"nerozmazalo. <b>Kvalita</b> vyvažuje velikost a detail; zhruba pod 60 se "
+"ztráty začnou projevovat na textu. <b>Převést do odstínů šedi</b> odstraní "
+"barvu."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"Potom ukáže, o kolik jsou obrázky menší a kde se teď nacházejí bajty "
+"dokumentu. Změna se provede v dokumentu, se kterým pracujete, ne v souboru "
+"na disku: Zpět ji vrátí a na disku se nic nezmění, dokud dokument neuložíte."
+" Je to něco jiného než <b>Znovu komprimovat proudy a sbalit objekty</b> v "
+"Předvolbách, což soubor při ukládání přebalí a dokument plný fotografií "
+"téměř nezmenší."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1684,6 +2073,39 @@ msgstr ""
 "souboru, takže strana, kterou jste obřezali, se hledá obřezaná. Strana, "
 "která je naskenovaný obrázek bez textové vrstvy, se hledat nedá vůbec; nikdy"
 " se v ní nic nenajde."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "Vyplňování formuláře"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"Kliknutím na zaškrtávací políčko je zaškrtnete, kliknutím do textového pole "
+"do něj můžete psát; co napíšete, se uchová, když stisknete Return nebo "
+"přejdete dál. <b>Tab</b> a <b>Shift+Tab</b> přecházejí mezi poli v pořadí, "
+"které formulář určuje, a mezerník nebo Return zaškrtne políčko z klávesnice."
+" Každý zápis lze vrátit zpět a při uložení se zapíše do formuláře."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"Podepsaný dokument se otevře jen pro čtení. Vyplnění pole, uložení přes "
+"soubor nebo export z něj by porušily podpis tak, že by to žádný prohlížeč "
+"nedokázal odlišit od padělání, proto jsou tyto akce odmítnuty; čtení, "
+"hledání textu a tisk fungují dál. Sheaf dokumenty nepodepisuje."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4309,4 +4731,27 @@ msgstr "Zobrazit název místo jména souboru"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "%(author)s, %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Sheaf slučuje, dělí, přeskupuje, otáčí a"
+#~ " ořezává dokumenty PDF. Vše se děje "
+#~ "v paměti nad stránkami, které vidíte; "
+#~ "nic se nezapíše, dokud neuložíte."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "Je to nadstavba nad pikepdf. Obsah "
+#~ "stránek se nikdy nepřepisuje — jen "
+#~ "pořadí stránek, geometrie a složení."
 

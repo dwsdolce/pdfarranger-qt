@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2023-06-12 11:22+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language: he\n"
@@ -963,21 +963,24 @@ msgstr "תיאור"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"Sheaf ממזג, מפצל, מסדר מחדש, מסובב וחותך מסמכי PDF. הכול מתרחש בזיכרון, על "
-"העמודים שרואים; שום דבר אינו נכתב עד השמירה."
+"Sheaf קורא מסמכי PDF, מוסיף להם סימונים וממלא בהם טפסים, וגם ממזג, מפצל, "
+"מסדר מחדש, מסובב וחותך אותם. הכול נעשה בזיכרון, על העמודים שמולכם; דבר אינו "
+"נכתב עד שמבצעים שמירה."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"זו מעטפת ל־pikepdf. תוכן העמודים לעולם אינו נכתב מחדש — רק סדר העמודים, "
-"הגאומטריה וההרכבה."
+"זהו ממשק ל־pikepdf. סידור עמודים לעולם אינו כותב מחדש את מה שעליהם. סימונים "
+"ומילוי טפסים מתווספים לצד תוכן העמוד, ורק כיווץ תמונות מקודד מחדש משהו שכבר "
+"נמצא שם."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1341,6 +1344,326 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "סימון מסמך"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>תצוגה ▸ כלי סימון</b>, או הכפתור שלו בסרגל הכלים של הקריאה, מציג את רצועת"
+" הסימון: עמודת כלים שצפה מעל העמוד ואפשר לגרור אותה לכל מקום שבו היא מפריעה "
+"הכי פחות. היא מופיעה בזמן קריאה ולא בזמן סידור, והמערכת זוכרת אם היא מוצגת "
+"והיכן."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"הכלים מחולקים לארבע משפחות — מצביעים, הערות, סימון טקסט וציור — וכל אחת על "
+"כפתור משלה. לחיצה על משפחה מציגה את הכלים שבה, ומהם בוחרים אחד. המשפחה "
+"שמכילה את הכלי הנוכחי ממולאת בצבע ההדגשה, כך שהרצועה תמיד מראה מה תעשה גרירה"
+" על העמוד."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"כלי נשאר בחור מסימון לסימון עד שבוחרים כלי אחר. <b>Esc</b> חוזר אל "
+"<b>בחירה</b>, שבוחרת טקסט ותופסת סימונים. <b>הזזה</b> גוררת את העמוד במקום "
+"לבחור טקסט, וזה מתאים למסך מגע; החזקת מקש הרווח מזיזה את העמוד עם כל כלי."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"מתחת למשפחות, הרצועה מציגה את צבע הכלי הנוכחי, ובכלי ציור גם את עובי הקו. "
+"כשלא נבחר סימון, הם קובעים איך ייראה הסימון הבא; כשנבחר סימון, הם משנים "
+"אותו."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "סימון טקסט"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"<b>הדגשה</b>, <b>קו תחתון</b> ו<b>קו חוצה</b> מסמנים מילים. יש לבחור את הכלי"
+" ולגרור על פני המילים, או לבחור קודם את המילים ואז את הכלי, והן מסומנות מיד."
+" בזמן הגרירה, הבחירה מוצגת בצבע שיהיה לסימון."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"טקסט מסומן עמוד אחד בכל פעם. בחירה שנמשכת מעמוד אחד לבא אחריו עלולה לכלול "
+"כותרות עליונות, כותרות תחתונות ומספרי עמודים שאינם נראים, ולכן כל עוד קיימת "
+"בחירה כזו כלי הסימון מושבתים ושורת המצב מסבירה מדוע."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"לחיצה ימנית על מילים נבחרות מציעה <b>הדגשת הטקסט</b>, <b>קו תחתון לטקסט</b>,"
+" <b>מתיחת קו חוצה על הטקסט</b>, <b>הוספת הערה לטקסט</b> ו<b>הוספת הערה "
+"להחלפת הטקסט</b>. לסימון טקסט נבחר יש ידית עגולה בכל קצה: גוררים אחת מהן כדי"
+" לשנות את המילים שהוא מכסה."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "הערות, טקסט וציורים"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"<b>הוספת הערה</b> מצמידה הערה לעמוד: לוחצים כדי למקם את הסמל שלה, או גוררים "
+"על פני מילים כדי להדגיש אותן כשההערה מצורפת. חלון ההערה נפתח מיד להקלדה, "
+"והערה שנשארת ריקה מוסרת. <b>הוספת הערה מתכווננת</b> ממקמת סמל שהוא חלק "
+"מהעמוד, גדל וקטן יחד איתו, ואפשר לשנות את גודלו."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"<b>החלפת הטקסט הנבחר</b> מוחקת בקו את המילים שבוחרים ופותחת הערה לנוסח שאמור"
+" להחליף אותן. <b>הוספת טקסט</b> ממקמת סימן הוספה בין שני תווים, עם הערה "
+"למילים שיש להוסיף שם."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"<b>הוספת תיבת טקסט</b> יוצרת תיבת טקסט: מילים שנכתבות ישירות על העמוד. לחיצה"
+" יוצרת תיבה בגובה שורה אחת, וגרירה משרטטת את התיבה. היא נפתחת מוכנה להקלדה, "
+"ובזמן ההקלדה הרצועה הופכת ללוח טקסט לגופן, לגודל, לסגנון, ליישור ולצבע של "
+"המילים. <b>הסבר טקסט</b> הוא תיבת טקסט עם קו אל מה שהיא מצביעה עליו: הלחיצה "
+"הראשונה היא קצה הקו, והשנייה מרכז התיבה. לחיצה כפולה על כל אחת מהן משנה את "
+"המילים שבה."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>קו</b>, <b>חץ</b>, <b>מלבן/ריבוע</b> ו<b>אליפסה/עיגול</b> משורטטים "
+"בגרירה, או בלחיצה, תזוזה ולחיצה שנייה. החזקת Shift יוצרת ריבוע, עיגול או קו "
+"בצעדים של 45 מעלות."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>מצולע</b>, <b>ענן</b> ו<b>קווים מחוברים</b> משורטטים נקודה אחר נקודה: כל "
+"לחיצה מוסיפה נקודה, ולחיצה כפולה על האחרונה, או Return, מסיימת את הסימון. "
+"<b>ציור</b> הוא ציור חופשי: כל גרירה מוסיפה קו לאותו סימון עד ש־Return או "
+"כלי אחר מסיימים אותו. בכל אלה, Esc משליך את מה שעדיין לא הושלם, וביטול מחזיר"
+" לאחור את הנקודה או הקו האחרונים."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "חותמות וקבצים מצורפים"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>לוח חותמות</b> פותח לוח של חותמות מוכנות — מאושר, טיוטה, חסוי, חתום כאן "
+"ועוד — בצבע ירוק, כחול או אדום לפי מה שכתוב בהן. בוחרים אחת, ואז לוחצים כדי "
+"למקם אותה בגודלה המקורי או גוררים כדי לקבוע את גודלה. סימון <b>חותמת עם "
+"תאריך ושעה</b> מוסיף שורה עם השם שלכם והרגע שבו היא הוטבעה."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"<b>הוספת חותמת</b> בלוח יוצרת חותמות משלכם: <b>טקסט…</b> למילים שלכם בצבע "
+"לבחירתכם, <b>תמונה…</b> לתמונת PNG או JPEG, ו<b>ייבוא מ־PDF…</b> לחותמות "
+"שמסמך אחר נושא. הן נשמרות עם ההגדרות שלכם ולא בתוך מסמך כלשהו, ולכן הן "
+"זמינות בכל מסמך עד שמוחקים אותן מהלוח."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>צירוף קובץ</b> נושא קובץ בתוך המסמך. לוחצים במקום שבו הסמל שלו צריך להיות"
+" ובוחרים את הקובץ; על קובץ גדול מ־20 MB נשאלים קודם, כי הוא מגדיל את ה־PDF "
+"באותה מידה. לחיצה ימנית על הסמל ובחירה ב<b>שמירת הקובץ המוטמע…</b> מוציאות "
+"את הקובץ החוצה. הוא לעולם אינו נפתח מכאן, כי קובץ מצורף יכול להיות כל דבר."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "שינוי סימון"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"לחיצה על סימון בוחרת אותו. הוא נתפס לפי מה שהוא משרטט בפועל, ובמקום שבו "
+"סימונים חופפים נלקח העליון. סימון נבחר מציג את הידיות שלו, לשינוי גודלו או "
+"צורתו, וסרגל קטן עם כפתורים להערה שלו, לצבע שלו ולמחיקתו. סמן ההזזה מופיע "
+"מעל כל סימון שאפשר לגרור. Esc, או לחיצה על אזור ריק בעמוד, משחררים את "
+"הבחירה."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"הצבע נבחר מלוח של עשרים ואחת דוגמיות צבע, והאטימות לצידו. גלגל השיניים בפינת"
+" הלוח פותח את טופס המאפיינים של הסימון, שבו נקבע כל השאר — ובהם המסגרת, "
+"המילוי, הסמל, המחבר והנושא — והכרטיסייה <b>צבעים נוספים</b> שבו מציעה צבעים "
+"שאין בדוגמיות."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"שינוי סימון משנה רק את הסימון הזה. כדי שהסימונים הבאים של הכלי ייראו אותו "
+"דבר, בוחרים <b>הגדרת המאפיינים הנוכחיים כברירת מחדל</b> מתפריט הלחיצה הימנית"
+" של הסימון. כשדבר אינו נבחר, גלגל השיניים פותח את הטופס של הכלי הנוכחי עצמו,"
+" שקובע את ברירות המחדל האלה ישירות. ברירות המחדל נשמרות בזיכרון."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"<b>נעול</b>, בטופס המאפיינים, מונע הזזה, שינוי גודל, שינוי צבע או מחיקה של "
+"סימון; מתן תגובה והגדרת מצב עדיין אפשריים. <b>מחיקה</b>, או מקש Delete, "
+"מסירה את הסימון הנבחר ואת התגובות לו, ושואלת קודם אם יש לו תגובות. כל שינוי "
+"בסימון ניתן לביטול."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "הערות, תגובות ומצב"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"כל סימון יכול לשאת הערה. בחירת סימון שיש לו הערה פותחת את חלון ההערה שלו; "
+"הערה חדשה, החלפת הטקסט הנבחר או הוספת טקסט פותחות אותו מיד, מוכן להקלדה. "
+"מקלידים את ההערה ואז לוחצים <b>פרסום</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"מתחת להערה, <b>הוספת תגובה</b> פותחת תגובה, וכל אחת מציגה את המחבר והתאריך "
+"שלה. לחיצה על הטקסט של פריט מאפשרת לערוך אותו. לכל פריט אפשר לתת מצב סקירה —"
+" התקבל, בוטל, הושלם או נדחה — דרך <b>הגדרת מצב</b> בתפריט הלחיצה הימנית, ואת"
+" המילים שלו אפשר לעצב מתפריט <b>סגנון טקסט</b> של העורך."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"סימון שיש לו הערה אך אינו הערה בעצמו נושא תג קטן בפינה השמאלית העליונה שלו. "
+"ריחוף מעל סימון מציג תקציר של ההערה והתגובות שלו. אפשר להזיז את חלון ההערה "
+"ולשנות את גודלו. סימונים שכבר היו במסמך נקראים, נענים ומשתנים בדיוק כמו "
+"הסימונים שלכם."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "סידור עמודים"
 
@@ -1494,6 +1817,53 @@ msgstr ""
 "<b>קובץ ▸ תיקון המסמך…</b> בונה מחדש קובץ PDF פגום. הוא פועל על קובץ שבוחרים"
 " ולא על זה שעל המסך, מפני שהקובץ ששווה לתקן הוא בדרך כלל כזה שגם היישום הזה "
 "אינו מצליח לפתוח כראוי. הוא מדווח על מה שמצא לפני שנכתב משהו."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "כיווץ תמונות"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>עמוד ▸ כיווץ תמונות…</b> מקודד מחדש את התמונות שבעמודים הנבחרים, ושם נמצא"
+" רוב הנפח של מסמך סרוק. <b>רמה</b> מציעה מסך (100 ppi, איכות 60), מאוזן (150"
+" ppi, איכות 75) והדפסה (רזולוציה ללא שינוי, איכות 90), או שאפשר לקבוע את "
+"הערכים בעצמכם."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>רזולוציה</b> מקטינה תמונות שצוירו ברזולוציה עדינה ממנה, ו<b>רק תמונות "
+"מעל</b> משאירה תמונות קטנות יותר בדיוק כפי שהן, כדי שלוגו לא ייעשה מטושטש "
+"יותר. <b>איכות</b> מחליפה נפח בפרטים; מתחת לכ־60 האובדן מתחיל להיראות בטקסט."
+" <b>המרה לגווני אפור</b> מסירה את הצבע."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"בסיום מוצג בכמה התמונות קטנו והיכן נמצאים כעת הבתים של המסמך. השינוי נעשה "
+"במסמך שעובדים עליו ולא בקובץ שבדיסק: ביטול מחזיר אותו, ודבר בדיסק אינו משתנה"
+" עד שמבצעים שמירה. זה דבר שונה מ<b>כיווץ מחדש של הזרמים ואריזת "
+"האובייקטים</b> שבהעדפות, שאורז מחדש את הקובץ בעת השמירה וכמעט אינו מקטין "
+"מסמך מלא בתצלומים."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1652,6 +2022,38 @@ msgstr ""
 "הטקסט נחפש כפי שהמסמך <i>יישמר</i>, ולא כפי שהוא בקובץ המקורי, ולכן עמוד "
 "שחתכתם נחפש חתוך. עמוד שהוא תמונה סרוקה בלי שכבת טקסט אינו ניתן לחיפוש כלל; "
 "לעולם לא יימצא בו דבר."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "מילוי טופס"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"לחיצה על תיבת סימון מסמנת אותה, ולחיצה על שדה טקסט מאפשרת להקליד בו; מה "
+"שהוקלד נשמר כשלוחצים Return או עוברים הלאה. <b>Tab</b> ו־<b>Shift+Tab</b> "
+"עוברים בין השדות בסדר שהטופס מגדיר, ו־Space או Return מסמנים תיבה מהמקלדת. "
+"כל הזנה ניתנת לביטול, והיא נכתבת לטופס בעת השמירה."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"מסמך חתום נפתח לקריאה בלבד. מילוי שדה, שמירה על הקובץ או ייצוא ממנו היו "
+"שוברים את החתימה באופן שאף קורא לא יוכל להבחין בינו לבין זיוף, ולכן הפעולות "
+"האלה נדחות; קריאה, חיפוש טקסט והדפסה עדיין פועלים. Sheaf אינו חותם על "
+"מסמכים."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4270,4 +4672,27 @@ msgstr "הצגת הכותרת במקום שם הקובץ"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "מאת %(author)s, %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Sheaf ממזג, מפצל, מסדר מחדש, מסובב "
+#~ "וחותך מסמכי PDF. הכול מתרחש בזיכרון, "
+#~ "על העמודים שרואים; שום דבר אינו נכתב"
+#~ " עד השמירה."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "זו מעטפת ל־pikepdf. תוכן העמודים לעולם "
+#~ "אינו נכתב מחדש — רק סדר העמודים, "
+#~ "הגאומטריה וההרכבה."
 

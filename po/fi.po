@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 22:50+0000\n"
+"POT-Creation-Date: 2026-12-01 01:51+0000\n"
 "PO-Revision-Date: 2024-03-24 19:16+0200\n"
 "Last-Translator: \n"
 "Language: fi\n"
@@ -966,22 +966,25 @@ msgstr "Kuvaus"
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"Sheaf merges, splits, rearranges, rotates and crops PDF documents. "
-"Everything happens in memory against the pages you can see; nothing is "
-"written until you save."
+"Sheaf reads, marks up and fills in PDF documents, and merges, splits, "
+"rearranges, rotates and crops them. Everything happens in memory against the"
+" pages you can see; nothing is written until you save."
 msgstr ""
-"Sheaf yhdistää, jakaa, järjestää, kääntää ja rajaa PDF-asiakirjoja. Kaikki "
-"tapahtuu muistissa niille sivuille, jotka näet; mitään ei kirjoiteta ennen "
-"kuin tallennat."
+"Sheaf lukee, merkitsee ja täyttää PDF-asiakirjoja sekä yhdistää, jakaa, "
+"järjestää uudelleen, kiertää ja rajaa niitä. Kaikki tapahtuu muistissa "
+"näkyvillä sivuilla; mitään ei kirjoiteta ennen kuin tallennat."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
-"It is a front end for pikepdf. Page content is never rewritten — only page "
-"order, geometry and composition."
+"It is a front end for pikepdf. Arranging pages never rewrites what is on "
+"them. Marks and form entries are added beside the page's content, and only "
+"Compress Images re-encodes anything already there."
 msgstr ""
-"Se on pikepdf:n käyttöliittymä. Sivujen sisältöä ei koskaan kirjoiteta "
-"uudelleen — vain sivujärjestys, geometria ja koostumus."
+"Se on käyttöliittymä pikepdf:lle. Sivujen järjestely ei koskaan kirjoita "
+"uudelleen sitä, mitä niillä on. Merkinnät ja lomakkeen täytöt lisätään sivun"
+" sisällön rinnalle, ja vain Pakkaa kuvat koodaa uudelleen jotain jo olemassa"
+" olevaa."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1365,6 +1368,351 @@ msgstr ""
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
+msgid "Marking up a document"
+msgstr "Asiakirjan merkitseminen"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>View ▸ Markup Tools</b>, or its button on the reading toolbar, shows the "
+"markup strip: a column of tools floating over the page, which you can drag "
+"wherever it is least in the way. It is there while reading and not while "
+"arranging, and whether it is shown, and where, is remembered."
+msgstr ""
+"<b>Näytä ▸ Merkintätyökalut</b> tai sen painike lukutilan työkalurivillä "
+"näyttää merkintäpalkin: sivun päällä kelluvan työkalusarakkeen, jonka voit "
+"vetää sinne, missä se on vähiten tiellä. Se on näkyvissä luettaessa mutta ei"
+" järjesteltäessä, ja sen näkyvyys ja sijainti muistetaan."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"The tools come in four families — pointers, comments, text markup and "
+"drawing — each on one button. Click a family to list its tools and pick one."
+" The family holding the current tool is filled with the accent colour, so "
+"the strip always says what a drag on the page will do."
+msgstr ""
+"Työkalut on jaettu neljään ryhmään — osoittimet, kommentit, tekstimerkinnät "
+"ja piirtäminen — kukin omassa painikkeessaan. Napsauta ryhmää nähdäksesi sen"
+" työkalut ja valitse yksi. Nykyisen työkalun sisältävä ryhmä täytetään "
+"korostusvärillä, joten palkki kertoo aina, mitä sivulla vetäminen tekee."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A tool stays chosen for mark after mark until you choose another. <b>Esc</b>"
+" goes back to <b>Select</b>, which selects text and picks up marks. "
+"<b>Pan</b> drags the page instead of selecting text, which suits a touch "
+"screen; holding the space bar pans under any tool."
+msgstr ""
+"Työkalu pysyy valittuna merkinnästä toiseen, kunnes valitset toisen. "
+"<b>Esc</b> palaa työkaluun <b>Valitse</b>, joka valitsee tekstiä ja poimii "
+"merkintöjä. <b>Siirrä</b> vetää sivua tekstin valitsemisen sijaan, mikä "
+"sopii kosketusnäytölle; pitämällä välilyöntinäppäintä painettuna voit "
+"siirtää sivua millä tahansa työkalulla."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the families, the strip shows the current tool's colour, and for a "
+"drawing its line thickness. With no mark selected they set how the next mark"
+" will look; with a mark selected they change that mark."
+msgstr ""
+"Ryhmien alapuolella palkki näyttää nykyisen työkalun värin ja piirrokselle "
+"myös viivan paksuuden. Kun mitään merkintää ei ole valittu, ne määräävät, "
+"miltä seuraava merkintä näyttää; kun merkintä on valittu, ne muuttavat sitä "
+"merkintää."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Marking text"
+msgstr "Tekstin merkitseminen"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Highlight</b>, <b>Underline</b> and <b>Strikethrough</b> mark words. "
+"Choose the tool and drag across the words, or select the words first and "
+"then choose the tool, which marks them at once. While you drag, the "
+"selection shows in the colour the mark will be."
+msgstr ""
+"<b>Korostus</b>, <b>Alleviivaus</b> ja <b>Yliviivaus</b> merkitsevät sanoja."
+" Valitse työkalu ja vedä sanojen yli, tai valitse ensin sanat ja sitten "
+"työkalu, jolloin ne merkitään heti. Vetäessäsi valinta näkyy siinä värissä, "
+"jonka merkintä saa."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Text is marked one page at a time. A selection that runs from one page onto "
+"the next can take in headers, footers and page numbers you cannot see, so "
+"while one exists the marking tools are disabled and the status bar says why."
+msgstr ""
+"Tekstiä merkitään sivu kerrallaan. Sivulta seuraavalle jatkuva valinta voi "
+"sisältää ylä- ja alatunnisteita sekä sivunumeroita, joita et näe, joten "
+"sellaisen ollessa olemassa merkintätyökalut ovat poissa käytöstä ja tilarivi"
+" kertoo syyn."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Right-click selected words for <b>Highlight text</b>, <b>Underline text</b>,"
+" <b>Strikethrough text</b>, <b>Add note to text</b> and <b>Add a comment to "
+"replace text</b>. A selected text mark has a round handle at each end: drag "
+"one to change which words it covers."
+msgstr ""
+"Napsauta valittuja sanoja oikealla painikkeella, niin saat komennot "
+"<b>Korosta teksti</b>, <b>Alleviivaa teksti</b>, <b>Yliviivaa teksti</b>, "
+"<b>Lisää muistiinpano tekstiin</b> ja <b>Lisää kommentti tekstin "
+"korvaamiseksi</b>. Valitun tekstimerkinnän kummassakin päässä on pyöreä "
+"kahva: vedä kahvasta muuttaaksesi, mitä sanoja merkintä kattaa."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Comments, text and drawings"
+msgstr "Kommentit, teksti ja piirrokset"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add a comment</b> pins a note to the page: click to place its icon, or "
+"drag across words to highlight them with the note attached. The note window "
+"opens at once for you to type in, and a comment left empty is removed. "
+"<b>Add a scalable comment</b> places an icon that is part of the page, "
+"growing and shrinking with it, which can be resized."
+msgstr ""
+"<b>Lisää kommentti</b> kiinnittää sivulle muistiinpanon: napsauta "
+"sijoittaaksesi sen kuvakkeen tai vedä sanojen yli korostaaksesi ne ja "
+"liittääksesi niihin muistiinpanon. Muistiinpanoikkuna avautuu heti "
+"kirjoittamista varten, ja tyhjäksi jätetty kommentti poistetaan. <b>Lisää "
+"skaalautuva kommentti</b> sijoittaa kuvakkeen, joka on osa sivua, kasvaa ja "
+"pienenee sen mukana ja jonka kokoa voi muuttaa."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Replace selected text</b> strikes out the words you select and opens a "
+"note for the wording that should replace them. <b>Insert text</b> places a "
+"caret between two characters, with a note for the words to insert there."
+msgstr ""
+"<b>Korvaa valittu teksti</b> yliviivaa valitsemasi sanat ja avaa "
+"muistiinpanon niiden tilalle tulevaa sanamuotoa varten. <b>Lisää tekstiä</b>"
+" sijoittaa lisäysmerkin kahden merkin väliin ja muistiinpanon siihen "
+"lisättäviä sanoja varten."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add text comment</b> makes a text box: words written straight onto the "
+"page. Click for a box one line high, or drag to draw the box. It opens ready"
+" to type, and while you type the strip becomes a text palette for the font, "
+"size, style, alignment and colour of the words. <b>Text callout</b> is a "
+"text box with a line to what it points at: the first click is the tip of the"
+" line, the second the middle of the box. Double-click either to change its "
+"words."
+msgstr ""
+"<b>Lisää tekstikehys</b> luo tekstikehyksen: suoraan sivulle kirjoitettuja "
+"sanoja. Napsauta saadaksesi yhden rivin korkuisen kehyksen tai vedä "
+"piirtääksesi kehyksen. Se avautuu valmiina kirjoittamiseen, ja "
+"kirjoittaessasi palkki muuttuu tekstipaletiksi sanojen fonttia, kokoa, "
+"tyyliä, tasausta ja väriä varten. <b>Tekstiseloste</b> on tekstikehys, jossa"
+" on viiva siihen, mihin se osoittaa: ensimmäinen napsautus on viivan kärki, "
+"toinen kehyksen keskikohta. Kaksoisnapsauta kumpaa tahansa muuttaaksesi "
+"sanoja."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Line</b>, <b>Arrow</b>, <b>Rectangle/Square</b> and <b>Oval/Circle</b> "
+"are drawn with a drag, or with a click, a move and a second click. Hold "
+"Shift for a square, a circle, or a line at steps of 45 degrees."
+msgstr ""
+"<b>Viiva</b>, <b>Nuoli</b>, <b>Suorakulmio/neliö</b> ja <b>Soikio/ympyrä</b>"
+" piirretään vetämällä tai napsauttamalla, siirtämällä ja napsauttamalla "
+"uudelleen. Pidä Vaihto-näppäintä painettuna saadaksesi neliön, ympyrän tai "
+"45 asteen välein kulkevan viivan."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Polygon</b>, <b>Cloud</b> and <b>Connected lines</b> are drawn a point at"
+" a time: each click adds a point, and a double-click on the last one, or "
+"Return, finishes the mark. <b>Draw</b> is freehand: each drag adds a stroke "
+"to the same mark until Return or another tool finishes it. For all of these,"
+" Esc throws away what is not yet finished, and Undo takes back the last "
+"point or stroke."
+msgstr ""
+"<b>Monikulmio</b>, <b>Pilvi</b> ja <b>Yhdistetyt viivat</b> piirretään piste"
+" kerrallaan: jokainen napsautus lisää pisteen, ja kaksoisnapsautus "
+"viimeiseen pisteeseen tai Enter viimeistelee merkinnän. <b>Piirrä</b> on "
+"vapaata piirtoa: jokainen vetäisy lisää viivan samaan merkintään, kunnes "
+"Enter tai toinen työkalu viimeistelee sen. Kaikissa näissä Esc hylkää "
+"keskeneräisen osan, ja Kumoa ottaa takaisin viimeisen pisteen tai viivan."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Stamps and attachments"
+msgstr "Leimat ja liitteet"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Stamps palette</b> opens a palette of ready-made stamps — Approved, "
+"Draft, Confidential, Sign Here and others — coloured green, blue or red by "
+"what they say. Pick one, then click to place it at its own size or drag to "
+"size it. Tick <b>Stamp with date and time</b> to add a line with your name "
+"and the moment it was placed."
+msgstr ""
+"<b>Leimapaletti</b> avaa paletin valmiita leimoja — Hyväksytty, Luonnos, "
+"Luottamuksellinen, Allekirjoita tähän ja muita — jotka on väritetty "
+"vihreiksi, sinisiksi tai punaisiksi sen mukaan, mitä niissä lukee. Valitse "
+"yksi ja napsauta sijoittaaksesi sen omassa koossaan tai vedä määrittääksesi "
+"koon. Valitse <b>Leimaa päiväys ja kellonaika</b> lisätäksesi rivin, jossa "
+"on nimesi ja sijoitushetki."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Add Stamp</b> in the palette makes stamps of your own: <b>Text…</b> for "
+"your words in a colour of your choosing, <b>Image…</b> for a PNG or JPEG "
+"picture, and <b>Import from PDF…</b> for the stamps another document "
+"carries. They are kept with your settings rather than in any document, so "
+"they are there for every document until you delete them from the palette."
+msgstr ""
+"Paletin <b>Lisää leima</b> luo omia leimoja: <b>Teksti…</b> omille "
+"sanoillesi valitsemallasi värillä, <b>Kuva…</b> PNG- tai JPEG-kuvalle ja "
+"<b>Tuo PDF:stä…</b> toisen asiakirjan sisältämille leimoille. Ne säilytetään"
+" asetustesi mukana eikä missään asiakirjassa, joten ne ovat käytettävissä "
+"kaikissa asiakirjoissa, kunnes poistat ne paletista."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Attach file</b> carries a file inside the document. Click where its icon "
+"should go and choose the file; one over 20 MB is asked about first, because "
+"it makes the PDF that much larger. Right-click the icon and choose <b>Save "
+"Embedded File to Disk…</b> to get the file back out. It is never opened from"
+" here, since an attached file could be anything."
+msgstr ""
+"<b>Liitä tiedosto</b> kuljettaa tiedostoa asiakirjan sisällä. Napsauta "
+"kohtaa, johon sen kuvake tulee, ja valitse tiedosto; yli 20 Mt:n tiedostosta"
+" kysytään ensin, koska se kasvattaa PDF:ää saman verran. Napsauta kuvaketta "
+"oikealla painikkeella ja valitse <b>Tallenna upotettu tiedosto…</b> "
+"saadaksesi tiedoston takaisin ulos. Sitä ei koskaan avata täältä, koska "
+"liitetty tiedosto voi olla mitä tahansa."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Changing a mark"
+msgstr "Merkinnän muuttaminen"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a mark to select it. It is picked up by what it draws, and where marks"
+" overlap the one on top is taken. A selected mark shows its handles, for "
+"resizing or reshaping it, and a small bar with buttons for its note, its "
+"colour and deleting it. The move cursor shows over any mark that can be "
+"dragged. Esc, or a click on bare page, lets go."
+msgstr ""
+"Napsauta merkintää valitaksesi sen. Se poimitaan sen perusteella, mitä se "
+"piirtää, ja päällekkäisistä merkinnöistä valitaan päällimmäinen. Valitulla "
+"merkinnällä näkyvät kahvat sen koon tai muodon muuttamiseen sekä pieni "
+"palkki, jossa on painikkeet sen muistiinpanolle, värille ja poistamiselle. "
+"Siirtokohdistin näkyy jokaisen vedettävissä olevan merkinnän päällä. Esc tai"
+" napsautus tyhjään kohtaan sivulla vapauttaa valinnan."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Colour comes from a palette of twenty-one swatches, with the opacity beside "
+"it. The gear in the palette's corner opens the mark's properties form, where"
+" everything else about it is set — its border, fill, icon, author and "
+"subject among them — and whose <b>More Colours</b> tab has colours the "
+"swatches do not."
+msgstr ""
+"Väri valitaan kahdenkymmenenyhden värinäytteen paletista, jonka vieressä on "
+"peittävyys. Paletin kulmassa oleva hammasratas avaa merkinnän "
+"ominaisuuslomakkeen, jossa kaikki muu siitä asetetaan — muun muassa reunus, "
+"täyttö, kuvake, tekijä ja aihe — ja jonka välilehdellä <b>Lisää värejä</b> "
+"on värejä, joita värinäytteissä ei ole."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Changing a mark changes only that mark. To make the tool's next marks look "
+"the same, choose <b>Make current properties default</b> from the mark's "
+"right-click menu. With nothing selected, the gear opens the current tool's "
+"own form, which sets those defaults directly. Defaults are remembered."
+msgstr ""
+"Merkinnän muuttaminen muuttaa vain sitä merkintää. Jotta työkalun seuraavat "
+"merkinnät näyttäisivät samalta, valitse merkinnän oikean painikkeen "
+"valikosta <b>Aseta nykyiset ominaisuudet oletukseksi</b>. Kun mitään ei ole "
+"valittu, hammasratas avaa nykyisen työkalun oman lomakkeen, joka asettaa nuo"
+" oletukset suoraan. Oletukset muistetaan."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Locked</b>, in the properties form, stops a mark being moved, resized, "
+"recoloured or deleted; replying and setting its status still work. "
+"<b>Delete</b>, or the Delete key, removes the selected mark and its replies,"
+" asking first if it has any. Every change to a mark can be undone."
+msgstr ""
+"Ominaisuuslomakkeen <b>Lukittu</b> estää merkinnän siirtämisen, koon "
+"muuttamisen, värin vaihtamisen ja poistamisen; siihen vastaaminen ja sen "
+"tilan asettaminen toimivat silti. <b>Poista</b> tai Delete-näppäin poistaa "
+"valitun merkinnän vastauksineen ja kysyy ensin, jos vastauksia on. Jokaisen "
+"merkintään tehdyn muutoksen voi kumota."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Notes, replies and status"
+msgstr "Muistiinpanot, vastaukset ja tila"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Any mark can carry a note. Selecting a mark that has one opens its note "
+"window; a new comment, Replace selected text or Insert text opens it "
+"straight away, ready to type. Type the note, then <b>Post</b>."
+msgstr ""
+"Mihin tahansa merkintään voi liittää muistiinpanon. Kun valitset merkinnän, "
+"jolla on muistiinpano, sen muistiinpanoikkuna avautuu; uusi kommentti, "
+"Korvaa valittu teksti tai Lisää tekstiä avaa sen heti valmiina "
+"kirjoittamiseen. Kirjoita muistiinpano ja valitse sitten <b>Lähetä</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Below the note, <b>Add a reply</b> starts a reply, and each one shows its "
+"author and date. Click an item's text to edit it. Each item can be given a "
+"review status — Accepted, Cancelled, Completed or Rejected — from <b>Set "
+"status</b> on the right-click menu, and its words can be styled from the "
+"editor's <b>Text Style</b> menu."
+msgstr ""
+"Muistiinpanon alla <b>Lisää vastaus</b> aloittaa vastauksen, ja jokaisessa "
+"näkyy sen tekijä ja päiväys. Napsauta kohteen tekstiä muokataksesi sitä. "
+"Jokaiselle kohteelle voi antaa tarkistustilan — Hyväksytty, Peruttu, Valmis "
+"tai Hylätty — oikean painikkeen valikon kohdasta <b>Aseta tila</b>, ja sen "
+"sanoja voi muotoilla editorin valikosta <b>Tekstin tyyli</b>."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A mark with a note that is not itself a comment wears a small badge at its "
+"top left. Hovering over a mark shows a summary of its note and replies. The "
+"note window can be moved and resized. Marks a document already had are read,"
+" answered and changed in just the same way as your own."
+msgstr ""
+"Merkinnällä, jolla on muistiinpano mutta joka ei itse ole kommentti, on "
+"pieni tunnus vasemmassa yläkulmassa. Kun pidät osoitinta merkinnän päällä, "
+"näet yhteenvedon sen muistiinpanosta ja vastauksista. Muistiinpanoikkunaa "
+"voi siirtää ja sen kokoa muuttaa. Asiakirjassa jo olleita merkintöjä "
+"luetaan, niihin vastataan ja niitä muutetaan täsmälleen samoin kuin omiasi."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
 msgid "Arranging pages"
 msgstr "Sivujen järjestely"
 
@@ -1530,6 +1878,55 @@ msgstr ""
 "Se toimii valitsemaasi tiedostoon eikä siihen joka on näytöllä, koska "
 "korjaamisen arvoinen tiedosto on yleensä sellainen, jota tämäkään sovellus "
 "ei saa kunnolla auki. Se raportoi mitä löysi ennen kuin mitään kirjoitetaan."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Compressing images"
+msgstr "Kuvien pakkaaminen"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Page ▸ Compress Images…</b> re-encodes the images on the selected pages, "
+"which is where most of a scanned document's size is. <b>Level</b> offers "
+"Screen (100 ppi, quality 60), Balanced (150 ppi, quality 75) and Print "
+"(resolution unchanged, quality 90), or you can set the values yourself."
+msgstr ""
+"<b>Sivu ▸ Pakkaa kuvat…</b> koodaa uudelleen valittujen sivujen kuvat, "
+"joissa suurin osa skannatun asiakirjan koosta on. <b>Taso</b> tarjoaa "
+"vaihtoehdot Näyttö (100 ppi, laatu 60), Tasapainoinen (150 ppi, laatu 75) ja"
+" Tuloste (tarkkuus ennallaan, laatu 90), tai voit asettaa arvot itse."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"<b>Resolution</b> shrinks images painted finer than it, and <b>Only images "
+"above</b> leaves smaller ones exactly as they are, so a logo is not made "
+"blurrier. <b>Quality</b> trades size for detail; below about 60 the losses "
+"start to show on text. <b>Convert to greyscale</b> drops the colour."
+msgstr ""
+"<b>Tarkkuus</b> pienentää kuvat, jotka on piirretty sitä tarkemmin, ja "
+"<b>Vain kuvat, jotka ovat yli</b> jättää pienemmät kuvat täsmälleen "
+"ennalleen, jotta logo ei muutu sumeammaksi. <b>Laatu</b> vaihtaa kokoa "
+"yksityiskohtiin; noin 60:n alapuolella häviöt alkavat näkyä tekstissä. "
+"<b>Muunna harmaasävyiksi</b> poistaa värit."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Afterwards it says how much smaller the images are and where the document's "
+"bytes now are. The change is made to the document you are working on, not to"
+" the file on disk: Undo takes it back, and nothing on disk changes until you"
+" save. It is a different thing from <b>Recompress streams and pack "
+"objects</b> in Preferences, which repacks the file on save and barely moves "
+"a document full of photographs."
+msgstr ""
+"Jälkeenpäin näytetään, kuinka paljon pienemmiksi kuvat tulivat ja missä "
+"asiakirjan tavut nyt ovat. Muutos tehdään asiakirjaan, jota työstät, ei "
+"levyllä olevaan tiedostoon: Kumoa peruu sen, eikä levyllä muutu mitään ennen"
+" kuin tallennat. Se on eri asia kuin Asetusten <b>Pakkaa virrat uudelleen ja"
+" niputa oliot</b>, joka pakkaa tiedoston uudelleen tallennettaessa ja tuskin"
+" pienentää valokuvia täynnä olevaa asiakirjaa."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -1700,6 +2097,41 @@ msgstr ""
 "sellaisena kuin se on alkuperäisessä tiedostossa, joten rajaamasi sivu "
 "etsitään rajattuna. Sivua, joka on skannattu kuva ilman tekstikerrosta, ei "
 "voi etsiä lainkaan; siitä ei koskaan löydy mitään."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid "Filling in a form"
+msgstr "Lomakkeen täyttäminen"
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"Click a tick box to tick it, or a text field to type into it; what you type "
+"is kept when you press Return or move on. <b>Tab</b> and <b>Shift+Tab</b> "
+"move between the fields in the order the form declares, and Space or Return "
+"ticks a box from the keyboard. Every entry can be undone, and is written "
+"into the form when you save."
+msgstr ""
+"Napsauta valintaruutua rastittaaksesi sen tai tekstikenttää kirjoittaaksesi "
+"siihen; kirjoittamasi säilyy, kun painat Enteriä tai siirryt eteenpäin. "
+"<b>Sarkain</b> ja <b>Vaihto+Sarkain</b> siirtävät kenttien välillä lomakkeen"
+" määräämässä järjestyksessä, ja Välilyönti tai Enter rastittaa ruudun "
+"näppäimistöltä. Jokaisen syötteen voi kumota, ja se kirjoitetaan "
+"lomakkeeseen, kun tallennat."
+
+# machine translation, unreviewed
+#: sheaf/dialogs.py
+msgid ""
+"A signed document opens read-only. Filling a field, saving over the file or "
+"exporting from it would break the signature in a way no reader could tell "
+"from tampering, so those are refused; reading, finding text and printing "
+"still work. Sheaf does not sign documents."
+msgstr ""
+"Allekirjoitettu asiakirja avataan vain luku -tilassa. Kentän täyttäminen, "
+"tiedoston päälle tallentaminen tai siitä vieminen rikkoisi allekirjoituksen "
+"tavalla, jota mikään lukuohjelma ei voisi erottaa peukaloinnista, joten ne "
+"estetään; lukeminen, tekstin etsiminen ja tulostaminen toimivat silti. Sheaf"
+" ei allekirjoita asiakirjoja."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -4318,4 +4750,27 @@ msgstr "Näytä otsikko tiedostonimen sijaan"
 # machine translation, unreviewed
 #~ msgid "by %(author)s, %(when)s"
 #~ msgstr "%(author)s, %(when)s"
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "Sheaf merges, splits, rearranges, rotates "
+#~ "and crops PDF documents. Everything happens"
+#~ " in memory against the pages you "
+#~ "can see; nothing is written until you"
+#~ " save."
+#~ msgstr ""
+#~ "Sheaf yhdistää, jakaa, järjestää, kääntää "
+#~ "ja rajaa PDF-asiakirjoja. Kaikki tapahtuu"
+#~ " muistissa niille sivuille, jotka näet; "
+#~ "mitään ei kirjoiteta ennen kuin tallennat."
+
+# machine translation, unreviewed
+#~ msgid ""
+#~ "It is a front end for pikepdf. "
+#~ "Page content is never rewritten — "
+#~ "only page order, geometry and composition."
+#~ msgstr ""
+#~ "Se on pikepdf:n käyttöliittymä. Sivujen "
+#~ "sisältöä ei koskaan kirjoiteta uudelleen —"
+#~ " vain sivujärjestys, geometria ja koostumus."
 
