@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDF Arranger 1.9.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2023-06-12 10:30+0300\n"
 "Last-Translator: Manussos Pulinakis "
 "<38626261+manussos@users.noreply.github.com>\n"
@@ -3100,6 +3100,14 @@ msgstr "Αριθμός σελίδας:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Κανένα έγγραφο"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "Επιλέχθηκαν %(selected)d από %(count)d σελίδα"
+msgstr[1] "Επιλέχθηκαν %(selected)d από %(count)d σελίδες"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

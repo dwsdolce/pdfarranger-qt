@@ -89,7 +89,7 @@ from . import (
     viewer,
 )
 from .app import release_notes_path
-from .core import DocumentSet, Page, PDFDocError
+from .core import DocumentSet, Page, PDFDocError, file_type
 from .export import SaveOptions, export
 from .find import Query
 from .i18n import N_, ngettext
@@ -108,6 +108,17 @@ from .toolstrip import MarkButtons, ToolStrip
 from .view import PageView
 
 PDF_FILTER = "PDF files (*.pdf)"
+
+
+def pdf_name(path: str) -> str:
+    """A path chosen for a PDF, ending in .pdf whatever was typed.
+
+    As Acrobat does: deleting the extension in the dialog still saves
+    ``report.pdf``. Without it the name went through as typed, and a PDF
+    named ``report`` is one that Windows and the Finder will not open on a
+    double-click.
+    """
+    return path if path.lower().endswith(".pdf") else path + ".pdf"
 IMPORT_FILTER = ("PDF and images (*.pdf *.png *.jpg *.jpeg *.tif *.tiff *.bmp *.gif)"
                  ";;PDF files (*.pdf);;All files (*)")
 
@@ -3999,6 +4010,7 @@ class MainWindow(QMainWindow):
 
     def _on_selection_changed(self, rows: List[int]):
         has_sel = bool(rows)
+        self._update_status_pages()
         for act in (self.act_delete, self.act_duplicate, self.act_rotate_left,
                     self.act_rotate_right, self.act_export_sel, self.act_cut,
                     self.act_copy, self.act_export_sel_multi,
@@ -4290,7 +4302,11 @@ class MainWindow(QMainWindow):
         # document opened from the desktop being opened again by the very
         # process that was launched to open it.
         self.opened_paths = {os.path.realpath(os.path.abspath(p)) for p in paths}
-        self.current_path = paths[0] if paths[0].lower().endswith(".pdf") else None
+        # Save writes back to what was opened when that was a PDF -- judged by
+        # its contents, so a PDF with no extension is saved over in place, as
+        # Acrobat does. An image opened is never written over with a PDF.
+        self.current_path = (paths[0] if file_type(paths[0]) == "application/pdf"
+                             else None)
         self.modified = len(paths) > 1
         self.model.undo.clear()
         # Every file that went into this document, not just the first: opening
@@ -4532,7 +4548,8 @@ class MainWindow(QMainWindow):
             self._load_reader()
 
     def _update_status_pages(self):
-        """How big the document is, or where you are in it while reading.
+        """How big the document is and how much of it is selected, or where
+        you are in it while reading.
 
         One label, because in read mode the two say the same thing: "Page 14 of
         1590" carries the total as well. Permanent, unlike `showMessage`, which
@@ -4546,6 +4563,16 @@ class MainWindow(QMainWindow):
             return
         if self.read_mode and self.reader.page_count():
             self.status_pages.setText(self.reader.describe())
+            return
+        # While arranging, how many of them are selected, when any are: the
+        # selection is what most commands act on, and a range shift-clicked
+        # across a long document is hard to count by eye.
+        selected = len(self.view.selected_rows())
+        if selected:
+            self.status_pages.setText(
+                ngettext("%(selected)d of %(count)d page selected",
+                         "%(selected)d of %(count)d pages selected", n)
+                % {"selected": selected, "count": n})
             return
         self.status_pages.setText(
             ngettext("%d page", "%d pages", n) % n)
@@ -4859,10 +4886,12 @@ class MainWindow(QMainWindow):
                            outline=self.model.outline)
 
     def save_as(self):
-        start = self.current_path or os.path.join(self.output_dir, "output.pdf")
+        start = (pdf_name(self.current_path) if self.current_path
+                 else os.path.join(self.output_dir, "output.pdf"))
         path, _f = QFileDialog.getSaveFileName(self, _("Save As…"), start, PDF_FILTER)
         if not path:
             return False
+        path = pdf_name(path)
         if self._write([path], self.model.pages,
                        outline=self.model.outline):
             self.current_path = path
@@ -4878,6 +4907,7 @@ class MainWindow(QMainWindow):
         start = os.path.join(self.output_dir, "selection.pdf")
         path, _f = QFileDialog.getSaveFileName(self, _("Export…"), start, PDF_FILTER)
         if path:
+            path = pdf_name(path)
             self._write([path], [self.model.pages[r] for r in rows],
                         mark_saved=False, outline=self.model.outline)
 
@@ -5730,6 +5760,7 @@ class MainWindow(QMainWindow):
             self, _("Save Repaired Document"), start, PDF_FILTER)
         if not out:
             return
+        out = pdf_name(out)
         QApplication.setOverrideCursor(Qt.WaitCursor)
         try:
             repair.repair(path, out,
@@ -5811,6 +5842,7 @@ class MainWindow(QMainWindow):
         path, _f = QFileDialog.getSaveFileName(self, _("Export…"), start, PDF_FILTER)
         if not path:
             return
+        path = pdf_name(path)
         pages = [self.model.pages[r] for r in rows]
         QApplication.setOverrideCursor(Qt.WaitCursor)
         try:

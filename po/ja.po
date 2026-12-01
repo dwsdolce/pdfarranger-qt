@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2022-09-01 00:40+0900\n"
 "Last-Translator: sicklylife <translation@sicklylife.jp>\n"
 "Language: ja\n"
@@ -278,15 +278,13 @@ msgstr "高さ"
 msgid "Keep aspect ratio"
 msgstr "縦横比を保つ"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Portrait"
-msgstr "縦"
+msgstr "縦向き"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Landscape"
-msgstr "横"
+msgstr "横向き"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -298,18 +296,16 @@ msgstr "向き"
 msgid "Range Select"
 msgstr "範囲選択"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Select range of pages: "
-msgstr "ページ範囲を選択: "
+msgstr "ページの範囲を選択: "
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid ""
 "Use a comma to separate page numbers, a dash to select a range of pages. \n"
 "e.g. : \"1,3,5-7,9\""
 msgstr ""
-"ページ番号はコンマで区切り、ページ範囲はハイフンで指定します。 \n"
+"ページ番号はカンマで区切り、ページの範囲はハイフンで指定します。\n"
 "例: \"1,3,5-7,9\""
 
 #: sheaf/dialogs.py sheaf/mainwindow.py
@@ -335,20 +331,17 @@ msgstr "比率"
 msgid "Scale"
 msgstr "拡大縮小"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Scale & Add margins"
-msgstr "拡大縮小して余白を追加"
+msgstr "拡大縮小と余白の追加"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Crop & Add margins"
-msgstr "切り取って余白を追加"
+msgstr "トリミングと余白の追加"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Fit mode"
-msgstr "フィット方法"
+msgstr "合わせ方"
 
 #: sheaf/dialogs.py
 msgid "Scale factor"
@@ -635,15 +628,13 @@ msgstr "保存しないことでは元に戻せません。文書の中で元に
 msgid "Merge Pages"
 msgstr "ページを結合"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Overlay"
-msgstr "上に重ねる"
+msgstr "オーバーレイ"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Underlay"
-msgstr "下に敷く"
+msgstr "アンダーレイ"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py sheaf/stamp.py sheaf/textpalette.py
@@ -751,15 +742,13 @@ msgstr "印刷"
 msgid "Preserve document information from the first file opened"
 msgstr "最初に開いたファイルの文書情報を保持する"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "When checked: use document properties from the first file opened."
-msgstr "オンのとき: 最初に開いたファイルの文書プロパティを使います。"
+msgstr "チェックを入れた場合: 最初に開いたファイルの文書プロパティを使用します。"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "When unchecked: merge bookmarks from all documents."
-msgstr "オフのとき: すべての文書のしおりを統合します。"
+msgstr "チェックを外した場合: すべての文書のしおりを結合します。"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -790,20 +779,18 @@ msgid ""
 "Compress Images."
 msgstr "これは画像には触れません。スキャン文書のファイルを小さくするには、ページ ▸ 画像を圧縮 を使ってください。"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Saving/exporting to single file"
-msgstr "単一ファイルへの保存/書き出し"
+msgstr "単一のファイルへの保存/エクスポート"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Greyscale"
 msgstr "グレースケール"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Image Export"
-msgstr "画像の書き出し"
+msgstr "画像のエクスポート"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -2177,15 +2164,13 @@ msgstr "指定ページへ移動…"
 msgid "Reverse Order"
 msgstr "順序を逆にする"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Swap Odd/Even"
-msgstr "奇数/偶数を入れ替え"
+msgstr "奇数/偶数ページを入れ替え"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Split (unimposition)"
-msgstr "分解(_S) (面付けの解除)"
+msgstr "分割 (面付け解除)(_S)"
 
 #: sheaf/mainwindow.py
 msgid "Export _All Pages to Individual Files…"
@@ -2195,20 +2180,17 @@ msgstr "すべてのページを個別のファイルにエクスポート(_A)�
 msgid "Export Selection to _Individual Files…"
 msgstr "選択したものを個別のファイルにエクスポート(_I)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Crop Margins…"
-msgstr "余白を切り取る…(_C)"
+msgstr "余白をトリミング(_C)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Hide Margins…"
-msgstr "余白を隠す…(_H)"
+msgstr "余白を隠す(_H)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Page Size…"
-msgstr "ページサイズ…(_P)"
+msgstr "ページサイズ(_P)…"
 
 #: sheaf/mainwindow.py
 msgid "Insert Blan_k Page…"
@@ -2218,15 +2200,13 @@ msgstr "空白ページを挿入(_K)…"
 msgid "_Split Pages…"
 msgstr "ページを分割(_S)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Merge Pages…"
-msgstr "ページを結合…(_M)"
+msgstr "ページを結合(_M)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Generate (imposition)"
-msgstr "生成(_G) (面付け)"
+msgstr "生成 (面付け)(_G)"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2281,25 +2261,21 @@ msgstr "文書を修復…(_R)"
 msgid "Crop White Borders"
 msgstr "白枠をトリミング"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Export Selection to _PNG Images…"
-msgstr "選択範囲を PNG 画像に書き出し…(_P)"
+msgstr "選択したものを PNG 画像にエクスポート(_P)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Export Selection to _JPG Images…"
-msgstr "選択範囲を JPG 画像に書き出し…(_J)"
+msgstr "選択したものを JPG 画像にエクスポート(_J)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (png)…"
-msgstr "選択範囲をラスター化 PDF (png) に書き出し…(_R)"
+msgstr "選択したものをラスタライズした PDF (png) にエクスポート(_R)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (jpg)…"
-msgstr "選択範囲をラスター化 PDF (jpg) に書き出し…(_G)"
+msgstr "選択したものをラスタライズした PDF (jpg) にエクスポート(_G)…"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2315,10 +2291,9 @@ msgstr "画像に分解(_E)"
 msgid "_Print…"
 msgstr "印刷(_P)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Find…"
-msgstr "検索…(_F)"
+msgstr "検索(_F)…"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2345,20 +2320,17 @@ msgstr "マークアップツール(_T)"
 msgid "Select _Range"
 msgstr "範囲を選択(_R)"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Paste As O_verlay…"
-msgstr "上に重ねて貼り付け…(_V)"
+msgstr "オーバーレイとして貼り付け(_V)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Paste As _Underlay…"
-msgstr "下に敷いて貼り付け…(_U)"
+msgstr "アンダーレイとして貼り付け(_U)…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Fit _One Page"
-msgstr "1 ページに合わせる(_O)"
+msgstr "1ページに合わせる(_O)"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2697,10 +2669,9 @@ msgstr "特殊貼り付け(_E)"
 msgid "_Page"
 msgstr "ページ(_P)"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Extract"
-msgstr "抜き出し(_E)"
+msgstr "抽出(_E)"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2711,10 +2682,9 @@ msgstr "並べ替え"
 msgid "_Select"
 msgstr "選択(_S)"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "_Booklet"
-msgstr "小冊子(_B)"
+msgstr "冊子(_B)"
 
 #: sheaf/mainwindow.py
 msgid "_View"
@@ -2788,10 +2758,9 @@ msgstr "%s を開いています…"
 msgid "Importing…"
 msgstr "取り込み中…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Import"
-msgstr "取り込み"
+msgstr "インポート"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2827,6 +2796,13 @@ msgstr "ページ番号:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "文書がありません"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(count)d ページ中 %(selected)d ページを選択"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2946,10 +2922,9 @@ msgstr "指定ページへ移動"
 msgid "Move"
 msgstr "移動"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "The page selection is not contiguous. Cannot unimpose."
-msgstr "選択したページが連続していません。面付けを解除できません。"
+msgstr "選択されたページが連続していません。面付けを解除できません。"
 
 #: sheaf/mainwindow.py
 msgid "All pages must have the same size."
@@ -3101,10 +3076,9 @@ msgstr "コピーしました"
 msgid "The page has no image."
 msgstr "このページに画像はありません。"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "The page has several images. Use \"Explode into Images\" first.\""
-msgstr "このページには画像が複数あります。先に「画像に分解」を使ってください。\""
+msgstr "ページに複数の画像があります。先に“画像に分解”を使用してください。"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

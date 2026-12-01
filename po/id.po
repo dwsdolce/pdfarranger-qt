@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2023-06-08 10:00+0700\n"
 "Last-Translator: Abdul Munif Hanafi <amunifhanafi@gmail.com>\n"
 "Language: id\n"
@@ -3070,6 +3070,14 @@ msgstr "Nomor halaman:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Tidak ada dokumen"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(selected)d dari %(count)d halaman dipilih"
+msgstr[1] "%(selected)d dari %(count)d halaman dipilih"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

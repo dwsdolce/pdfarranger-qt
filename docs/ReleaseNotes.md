@@ -5,7 +5,17 @@
 ## Version {{version}} · Build {{build}}
 ### What's New Since 0.1.0
 
-<!-- This release's user-facing changes go here, grouped by area as below. -->
+## Improvements
+
+- While arranging, the status bar counts the selected pages: "3 of 40 pages selected".
+- A PDF or image whose name has no extension, or one your system does not recognise, now opens. Sheaf looks at what is in the file rather than refusing it as an unknown format. Save writes such a PDF back where it came from, as Acrobat does.
+- Save As, and every other command that saves a PDF, always ends the file's name in .pdf, even if you delete it in the dialog. Save As suggests the name of the file you opened.
+- Japanese, Swedish, Occitan, Turkish and Russian take in newer translations by PDF Arranger's translators, in place of machine translations or older wording.
+
+## Fixes
+
+- Bookmarks keep their colour and bold or italic style when a single page is exported to its own file.
+- An image too large to import is refused with a message, instead of failing with an error.
 
 ---
 

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2023-01-19 20:27+0100\n"
 "Last-Translator: alexgabi\n"
 "Language: eu\n"
@@ -3084,6 +3084,14 @@ msgstr "Orrialde-zenbakia:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Dokumenturik ez"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(count)d orritik %(selected)d hautatuta"
+msgstr[1] "%(count)d orritik %(selected)d hautatuta"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

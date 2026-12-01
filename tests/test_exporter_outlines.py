@@ -818,24 +818,32 @@ class TestScaling:
 
 
 class TestOutlineStylesAndState:
-    """Tests for visual styles (colors/flags) and collapsed/expanded states."""
+    """Visual styles (colour, bold and italic) carried by `rebuild_outlines`.
 
-    # Colour, bold/italic and the collapsed state are *not* tested here any
-    # more. There used to be an xfail claiming pikepdf could not round-trip the
-    # colour through open_outline(). That is true of `rebuild_outlines` -- it
-    # hands OutlineItem a copy_foreign'd dictionary, and pikepdf rebuilds the
-    # dictionary from its own fields when the tree is written, dropping /C and
-    # /F -- but the test never demonstrated it: assigning `parent.obj = ...`
-    # is discarded the same way, so its styles never reached the source
-    # document and it failed in its own setup, having exercised nothing.
-    #
-    # It is gone rather than repaired because `rebuild_outlines` is no longer on
-    # any path that saves a file. Every save and export now supplies the
-    # document's own outline and goes through `write_outline`, which
-    # preserves all three -- setting bold and italic through pikepdf's API and
-    # writing /C into the dictionary afterwards, which is the way around the
-    # limitation. That is covered end to end by TestBookmarkAppearance in
-    # tests/test_outline.py.
+    Most saves supply the document's own outline and go through
+    `write_outline`, covered by TestBookmarkAppearance in tests/test_outline.py.
+    This path remains for an export with no outline model -- one page exported
+    to individual files is one -- and from pikepdf 10.11 it lost /C and /F,
+    because keys given to OutlineItem through ``obj=`` are dropped when the tree
+    is written.
+    """
+
+    def test_colour_and_style_survive(self):
+        src = make_pdf(2)
+        add_outline(src, [("Red bold", 0), ("Plain", 1)])
+        src.Root.Outlines.First.C = pikepdf.Array([1, 0, 0])
+        src.Root.Outlines.First.F = 2
+        src = roundtrip(src)
+
+        out = make_pdf(2)
+        rebuild_outlines([src], out, [Row(1, 1), Row(1, 2)])
+        out = roundtrip(out)
+
+        first = out.Root.Outlines.First
+        assert first.Title == "Red bold"
+        assert list(first.C) == [1, 0, 0]
+        assert first.F == 2
+        assert pikepdf.Name.C not in first.Next
 
 
 # ---------------------------------------------------------------------------

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2025-09-28 16:51+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language: is\n"
@@ -3016,6 +3016,14 @@ msgstr "Blaðsíðunúmer:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Ekkert skjal"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(selected)d af %(count)d síðu valin"
+msgstr[1] "%(selected)d af %(count)d síðum valdar"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

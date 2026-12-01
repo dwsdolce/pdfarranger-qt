@@ -81,7 +81,7 @@ CLASHES = {
     "el": 2, "en": 5, "es": 5, "eu": 7, "fi": 6, "fr": 4,
     "he": 3, "hr": 3, "hu": 3, "id": 11, "is": 3, "it": 7,
     "ja": 4, "ka": 4, "ko": 4, "nl": 6, "oc": 10, "pl_PL": 2,
-    "pt_BR": 7, "pt_PT": 5, "ru": 5, "sl": 2, "sv": 4, "tr": 8,
+    "pt_BR": 7, "pt_PT": 5, "ru": 5, "sl": 2, "sv": 2, "tr": 8,
     "uk": 5, "vi": 9, "zh_CN": 5, "zh_TW": 4,
 }
 

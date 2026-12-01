@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2026-02-15 15:16+0100\n"
 "Last-Translator: Quentin PAGÈS\n"
 "Language: oc\n"
@@ -728,20 +728,19 @@ msgstr "Pixèls/poce :"
 msgid "Printing"
 msgstr "Impression"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Preserve document information from the first file opened"
-msgstr "Servar las informacions del document del primièr fichièr dobèrt"
+msgstr "Conservar las informacions del document del primièr fichièr dobèrt"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "When checked: use document properties from the first file opened."
-msgstr "Se marcat: utilizar las proprietats del document del primièr fichièr dobèrt."
+msgstr ""
+"Quand es marcat : utilizar las proprietats del document del primièr fichièr "
+"dobèrt."
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "When unchecked: merge bookmarks from all documents."
-msgstr "Se pas marcat: fusionar los marcapaginas de totes los documents."
+msgstr "Quand es desmarcat : fusionar los marcapaginas de totes los documents."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -2394,10 +2393,9 @@ msgstr "Desplaçar a la pagina…"
 msgid "Reverse Order"
 msgstr "Inversar l'òrdre"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Swap Odd/Even"
-msgstr "Escambiar impars/parras"
+msgstr "Intervertir par/impar"
 
 #: sheaf/mainwindow.py
 msgid "_Split (unimposition)"
@@ -2553,15 +2551,13 @@ msgstr "Pegar coma s_uperposicion…"
 msgid "Paste As _Underlay…"
 msgstr "Pegar coma j_os jaç…"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Fit _One Page"
-msgstr "Ajustar _una pagina"
+msgstr "Adaptar a _una pagina"
 
-# machine translation, unreviewed
 #: sheaf/mainwindow.py
 msgid "Fit _Multiple Pages"
-msgstr "Ajustar _mantunas paginas"
+msgstr "Adaptar paginas _multiplas"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -3036,6 +3032,14 @@ msgstr "Cap de document"
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
 #, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(selected)d sus %(count)d pagina seleccionada"
+msgstr[1] "%(selected)d sus %(count)d paginas seleccionadas"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
 msgid "%d page"
 msgid_plural "%d pages"
 msgstr[0] "%d pagina"
@@ -3494,10 +3498,9 @@ msgstr "Testimòni"
 msgid "Check Mark"
 msgstr "Marca de verificacion"
 
-# machine translation, unreviewed
 #: sheaf/markup.py sheaf/properties.py
 msgid "None"
-msgstr "Cap"
+msgstr "Pas cap"
 
 # machine translation, unreviewed
 #: sheaf/markup.py

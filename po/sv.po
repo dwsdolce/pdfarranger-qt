@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2026-05-24 07:36+0300\n"
 "Last-Translator: kbengs\n"
 "Language: sv\n"
@@ -210,7 +210,7 @@ msgstr "Genomstruken"
 
 #: sheaf/core.py sheaf/mainwindow.py
 msgid "Image files are only supported with img2pdf"
-msgstr "Img2pdf krävs för stöd av bildfiler"
+msgstr "Bildfiler stöds endast med img2pdf"
 
 # machine translation, unreviewed
 #: sheaf/core.py
@@ -242,7 +242,7 @@ msgstr "Bildformatet stöds inte av img2pdf"
 
 #: sheaf/core.py
 msgid "File is neither pdf nor image"
-msgstr "Filen är varken en PDF eller en bildfil"
+msgstr "Filen är varken en PDF-fil eller en bildfil"
 
 # machine translation, unreviewed
 #: sheaf/core.py
@@ -292,16 +292,16 @@ msgstr "Markera intervall"
 
 #: sheaf/dialogs.py
 msgid "Select range of pages: "
-msgstr "Välj sidintervall: "
+msgstr "Markera sidintervall: "
 
 #: sheaf/dialogs.py
 msgid ""
 "Use a comma to separate page numbers, a dash to select a range of pages. \n"
 "e.g. : \"1,3,5-7,9\""
 msgstr ""
-"Använd komma för att separera sidnummer, bindestreck för att välja ett "
-"sidintervall \n"
-"t.ex. : \"1,3,5-7,9\""
+"Använd komma för att separera sidnummer och bindestreck för att markera ett "
+"sidintervall. \n"
+"Exempel: \"1,3,5-7,9\""
 
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Insert Blank Page"
@@ -325,11 +325,11 @@ msgstr "Skala"
 
 #: sheaf/dialogs.py
 msgid "Scale & Add margins"
-msgstr "Skala & lägg till marginaler"
+msgstr "Skala och lägg till marginaler"
 
 #: sheaf/dialogs.py
 msgid "Crop & Add margins"
-msgstr "Beskär & lägg till marginaler"
+msgstr "Beskär och lägg till marginaler"
 
 #: sheaf/dialogs.py
 msgid "Fit mode"
@@ -337,7 +337,7 @@ msgstr "Anpassningssätt"
 
 #: sheaf/dialogs.py
 msgid "Scale factor"
-msgstr "Skalningsfaktor"
+msgstr "Skalfaktor"
 
 #: sheaf/dialogs.py sheaf/mainwindow.py
 msgid "Hide Margins"
@@ -357,11 +357,11 @@ msgstr "Höger"
 
 #: sheaf/dialogs.py
 msgid "Top"
-msgstr "Över"
+msgstr "Överkant"
 
 #: sheaf/dialogs.py
 msgid "Bottom"
-msgstr "Under"
+msgstr "Nederkant"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -643,7 +643,7 @@ msgstr "Mitten"
 
 #: sheaf/dialogs.py
 msgid "Horizontal"
-msgstr "Horizontell"
+msgstr "Horisontell"
 
 #: sheaf/dialogs.py
 msgid "Vertical"
@@ -651,7 +651,7 @@ msgstr "Vertikal"
 
 #: sheaf/dialogs.py
 msgid "Edit properties"
-msgstr "Dokument egenskaper"
+msgstr "Redigera egenskaper"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -728,15 +728,17 @@ msgstr "Utskrift"
 
 #: sheaf/dialogs.py
 msgid "Preserve document information from the first file opened"
-msgstr "Behåll dokument information från filen som öppnats först"
+msgstr "Behåll dokumentinformationen från den först öppnade filen"
 
 #: sheaf/dialogs.py
 msgid "When checked: use document properties from the first file opened."
-msgstr "Valt: använd dokument information från filen som öppnats först"
+msgstr ""
+"När alternativet är markerat: använd dokumentegenskaper från den först "
+"öppnade filen."
 
 #: sheaf/dialogs.py
 msgid "When unchecked: merge bookmarks from all documents."
-msgstr "Ej valt: slå samman bokmärken från alla dokument."
+msgstr "När alternativet inte är markerat: slå samman bokmärken från alla dokument."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -781,7 +783,7 @@ msgstr "Gråskala"
 
 #: sheaf/dialogs.py
 msgid "Image Export"
-msgstr "Bild export"
+msgstr "Bildexport"
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -2242,7 +2244,7 @@ msgstr "E_xportera markerade sidor till en fil…"
 
 #: sheaf/mainwindow.py
 msgid "_Close"
-msgstr "_Stäng"
+msgstr "S_täng"
 
 #: sheaf/mainwindow.py
 msgid "_Quit"
@@ -2301,7 +2303,7 @@ msgstr "Projektet på GitHub"
 
 #: sheaf/mainwindow.py
 msgid "_About"
-msgstr "_Om PDF Arranger"
+msgstr "Om P_DF Arranger"
 
 #: sheaf/mainwindow.py
 msgid "Cu_t"
@@ -2373,7 +2375,7 @@ msgstr "Växla udda och jämna"
 
 #: sheaf/mainwindow.py
 msgid "_Split (unimposition)"
-msgstr "_Dela (unimposition)"
+msgstr "_Dela upp (omvänd utskjutning)"
 
 #: sheaf/mainwindow.py
 msgid "Export _All Pages to Individual Files…"
@@ -2389,7 +2391,7 @@ msgstr "_Beskär marginaler…"
 
 #: sheaf/mainwindow.py
 msgid "_Hide Margins…"
-msgstr "_Dölj marginaler…"
+msgstr "Dö_lj marginaler…"
 
 #: sheaf/mainwindow.py
 msgid "_Page Size…"
@@ -2409,7 +2411,7 @@ msgstr "Sl_å samman sidor…"
 
 #: sheaf/mainwindow.py
 msgid "_Generate (imposition)"
-msgstr "_Generera (imposition)"
+msgstr "_Skapa (utskjutning)"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2462,23 +2464,23 @@ msgstr "_Reparera dokument…"
 
 #: sheaf/mainwindow.py
 msgid "Crop White Borders"
-msgstr "_Beskär vita marginaler"
+msgstr "Beskär vita marginaler"
 
 #: sheaf/mainwindow.py
 msgid "Export Selection to _PNG Images…"
-msgstr "Exportera markerade sidor till _PNG bilder…"
+msgstr "Exportera markerade sidor till _PNG-bilder…"
 
 #: sheaf/mainwindow.py
 msgid "Export Selection to _JPG Images…"
-msgstr "Exportera markerade sidor till _JPG bilder…"
+msgstr "Exportera markerade sidor till _JPG-bilder…"
 
 #: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (png)…"
-msgstr "Exportera markerade sidor till _raster PDF (png)…"
+msgstr "Exportera markerade sidor till _rasteriserad PDF (png)…"
 
 #: sheaf/mainwindow.py
 msgid "Export Selection to _Rasterized PDF (jpg)…"
-msgstr "Exportera markerade sidor till _raster PDF (jpg)…"
+msgstr "Exportera markerade sidor till rasteriserad PD_F (jpg)…"
 
 #: sheaf/mainwindow.py
 msgid "Copy _Image"
@@ -2486,11 +2488,11 @@ msgstr "Kopiera _bild"
 
 #: sheaf/mainwindow.py
 msgid "_Explode into Images"
-msgstr "_Explodera till bilder"
+msgstr "_Dela upp i bilder"
 
 #: sheaf/mainwindow.py
 msgid "_Print…"
-msgstr "_Skriv ut…"
+msgstr "Skriv _ut…"
 
 #: sheaf/mainwindow.py
 msgid "_Find…"
@@ -2515,7 +2517,7 @@ msgstr "Markerings_verktyg"
 
 #: sheaf/mainwindow.py
 msgid "Select _Range"
-msgstr "Markera _intervall"
+msgstr "Markera i_ntervall"
 
 #: sheaf/mainwindow.py
 msgid "Paste As O_verlay…"
@@ -2865,7 +2867,7 @@ msgstr "_Redigera"
 
 #: sheaf/mainwindow.py
 msgid "Past_e Special"
-msgstr "Klistra in _special"
+msgstr "Klistra in s_pecial"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2874,7 +2876,7 @@ msgstr "_Sida"
 
 #: sheaf/mainwindow.py
 msgid "_Extract"
-msgstr "_Extrahera"
+msgstr "Ext_rahera"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -2887,7 +2889,7 @@ msgstr "_Markera"
 
 #: sheaf/mainwindow.py
 msgid "_Booklet"
-msgstr "_Häfte"
+msgstr "Hä_fte"
 
 #: sheaf/mainwindow.py
 msgid "_View"
@@ -3000,6 +3002,14 @@ msgstr "Sidnummer:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Inget dokument"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(selected)d av %(count)d sida markerad"
+msgstr[1] "%(selected)d av %(count)d sidor markerade"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -3129,7 +3139,7 @@ msgstr "Flytta"
 
 #: sheaf/mainwindow.py
 msgid "The page selection is not contiguous. Cannot unimpose."
-msgstr "Markeringen är inte kontinuerlig. Kan inte unimpose."
+msgstr "De markerade sidorna är inte sammanhängande. Häftet kan inte delas upp."
 
 #: sheaf/mainwindow.py
 msgid "All pages must have the same size."
@@ -3287,7 +3297,7 @@ msgstr "Sidan innehåller ingen bild."
 
 #: sheaf/mainwindow.py
 msgid "The page has several images. Use \"Explode into Images\" first.\""
-msgstr "Sidan har flera bilder. Använd \"Explodera till bilder\" först."
+msgstr "Sidan har flera bilder. Använd \"Dela upp i bilder\" först."
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
@@ -3606,7 +3616,7 @@ msgstr "Nyckelord"
 
 #: sheaf/metadata.py
 msgid "Producer"
-msgstr "PDF-framställning"
+msgstr "PDF-producent"
 
 #: sheaf/metadata.py
 msgid "Creator"

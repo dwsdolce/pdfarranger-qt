@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2023-06-06 13:27+0200\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language: hr\n"
@@ -3038,6 +3038,15 @@ msgstr "Broj stranice:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Nema dokumenta"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "Odabrano %(selected)d od %(count)d stranice"
+msgstr[1] "Odabrano %(selected)d od %(count)d stranice"
+msgstr[2] "Odabrano %(selected)d od %(count)d stranica"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

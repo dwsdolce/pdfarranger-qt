@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pdfarranger master\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2026-09-04 09:59+0000\n"
 "Last-Translator: Lumenman <28367232+Lumenman@users.noreply.github.com>\n"
 "Language: ru\n"
@@ -2885,6 +2885,15 @@ msgstr "Номер страницы:"
 msgid "No document"
 msgstr "Нет документа"
 
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "Выбрано %(selected)d из %(count)d страницы"
+msgstr[1] "Выбрано %(selected)d из %(count)d страниц"
+msgstr[2] "Выбрано %(selected)d из %(count)d страниц"
+
 #: sheaf/mainwindow.py
 #, python-format
 msgid "%d page"
@@ -3322,10 +3331,9 @@ msgstr "Свидетель"
 msgid "Check Mark"
 msgstr "Галочка"
 
-# machine translation, unreviewed
 #: sheaf/markup.py sheaf/properties.py
 msgid "None"
-msgstr "Нет"
+msgstr "Ничего"
 
 # machine translation, unreviewed
 #: sheaf/markup.py

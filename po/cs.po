@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2023-07-10 15:37+0000\n"
 "Last-Translator: PavelZ\n"
 "Language: cs_CZ\n"
@@ -3021,6 +3021,15 @@ msgstr "Číslo stránky:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Žádný dokument"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "Vybráno %(selected)d z %(count)d stránky"
+msgstr[1] "Vybráno %(selected)d z %(count)d stránek"
+msgstr[2] "Vybráno %(selected)d z %(count)d stránek"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

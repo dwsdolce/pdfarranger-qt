@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pdfarranger main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2026-04-24 21:19+0300\n"
 "Last-Translator: Oğuz Ersen <oguz@ersen.moe>\n"
 "Language: tr\n"
@@ -727,20 +727,17 @@ msgstr "Piksel/inç:"
 msgid "Printing"
 msgstr "Yazdırma"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "Preserve document information from the first file opened"
-msgstr "Açılan ilk dosyanın belge bilgilerini koru"
+msgstr "İlk açılan dosyanın belge bilgisini koru"
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "When checked: use document properties from the first file opened."
-msgstr "İşaretliyse: açılan ilk dosyanın belge özelliklerini kullan."
+msgstr "Seçildiğinde: ilk açılan dosyanın belge özelliklerini kullan."
 
-# machine translation, unreviewed
 #: sheaf/dialogs.py
 msgid "When unchecked: merge bookmarks from all documents."
-msgstr "İşaretli değilse: tüm belgelerin yer imlerini birleştir."
+msgstr "Seçilmediğinde: tüm belgelerin yer imlerini birleştir."
 
 # machine translation, unreviewed
 #: sheaf/dialogs.py
@@ -2326,7 +2323,7 @@ msgstr "_Çift Sayfalar Olarak Yapıştır"
 
 #: sheaf/mainwindow.py
 msgid "_Deselect All"
-msgstr "_Hiçbirini Seçme"
+msgstr "Tüm Seçimi Kal_dır"
 
 #: sheaf/mainwindow.py
 msgid "Select _Odd Pages"
@@ -2996,6 +2993,13 @@ msgstr "Belge yok"
 # machine translation, unreviewed
 #: sheaf/mainwindow.py
 #, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(count)d sayfadan %(selected)d tanesi seçili"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
 msgid "%d page"
 msgid_plural "%d pages"
 msgstr[0] "%d sayfa"
@@ -3445,10 +3449,9 @@ msgstr "Tanık"
 msgid "Check Mark"
 msgstr "Onay işareti"
 
-# machine translation, unreviewed
 #: sheaf/markup.py sheaf/properties.py
 msgid "None"
-msgstr "Yok"
+msgstr "Hiçbiri"
 
 # machine translation, unreviewed
 #: sheaf/markup.py

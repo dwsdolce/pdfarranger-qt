@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2022-10-03 23:44+0200\n"
 "Last-Translator: Ícar N. S. <icar.nin@protonmail.com>\n"
 "Language: ca\n"
@@ -3078,6 +3078,14 @@ msgstr "Número de pàgina:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Cap document"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "Seleccionades: %(selected)d de %(count)d pàgina"
+msgstr[1] "Seleccionades: %(selected)d de %(count)d pàgines"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

@@ -430,6 +430,14 @@ class TestTheStatusBarSaysWhereYouAre(unittest.TestCase):
         settle(timeout_ms=200)
         self.assertEqual(self.text(), "4 pages")
 
+    def test_arrange_mode_counts_the_selection(self):
+        self.win.set_read_mode(False)
+        settle(timeout_ms=200)
+        self.win.act_select_all.trigger()
+        self.assertEqual(self.text(), "4 of 4 pages selected")
+        self.win.act_deselect.trigger()
+        self.assertEqual(self.text(), "4 pages")
+
     def test_it_is_permanent_not_a_timed_message(self):
         """A transient message is what made this come and go."""
         self.win.set_read_mode(True)

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2023-06-12 11:22+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language: he\n"
@@ -2965,6 +2965,16 @@ msgstr "מספר עמוד:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "אין מסמך"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "נבחרו %(selected)d מתוך %(count)d עמוד"
+msgstr[1] "נבחרו %(selected)d מתוך %(count)d עמודים"
+msgstr[2] "נבחרו %(selected)d מתוך %(count)d עמודים"
+msgstr[3] "נבחרו %(selected)d מתוך %(count)d עמודים"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

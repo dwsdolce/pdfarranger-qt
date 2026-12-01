@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: hu\n"
@@ -3061,6 +3061,14 @@ msgstr "Oldalszám:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Nincs dokumentum"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(count)d oldalból %(selected)d kijelölve"
+msgstr[1] "%(count)d oldalból %(selected)d kijelölve"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

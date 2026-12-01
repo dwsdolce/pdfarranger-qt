@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PDF-Shuffler 0.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2021-12-30 17:13+0100\n"
 "Last-Translator: Toratora <darex7@o2.pl>\n"
 "Language: pl_PL\n"
@@ -3099,6 +3099,15 @@ msgstr "Numer strony:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Brak dokumentu"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "Zaznaczono %(selected)d z %(count)d strony"
+msgstr[1] "Zaznaczono %(selected)d z %(count)d stron"
+msgstr[2] "Zaznaczono %(selected)d z %(count)d stron"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

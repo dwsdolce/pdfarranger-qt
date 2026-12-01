@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2026-05-23 07:56-0300\n"
 "Last-Translator: Rondnelly Assis <rond.nunes@gmail.com>\n"
 "Language: pt_BR\n"
@@ -3019,6 +3019,14 @@ msgstr "Número da página:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Nenhum documento"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(selected)d de %(count)d página selecionada"
+msgstr[1] "%(selected)d de %(count)d páginas selecionadas"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

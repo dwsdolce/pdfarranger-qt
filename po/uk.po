@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: unnamed project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2026-05-27 19:30+0300\n"
 "Last-Translator: Dymko <Dymkovych@proton.me>\n"
 "Language: uk\n"
@@ -3019,6 +3019,15 @@ msgstr "Номер сторінки:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Немає документа"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "Вибрано %(selected)d з %(count)d сторінки"
+msgstr[1] "Вибрано %(selected)d з %(count)d сторінок"
+msgstr[2] "Вибрано %(selected)d з %(count)d сторінок"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

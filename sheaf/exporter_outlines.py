@@ -256,6 +256,19 @@ class OutlineRemapper:
         return new_dest_array
 
 
+#: The keys pikepdf's OutlineItem writes itself. Everything else an entry
+#: carries -- its colour (/C), bold and italic (/F), a structure element,
+#: vendor keys -- has to be put back after the outline is committed: from
+#: pikepdf 10.11, keys handed over with ``OutlineItem(obj=...)`` are dropped
+#: silently when the tree is written. Measured on 10.18, a red bold entry came
+#: out plain. Found by PDF Arranger, whose fix this follows.
+_MANAGED_OUTLINE_KEYS = frozenset([
+    pikepdf.Name.Title, pikepdf.Name.Dest, pikepdf.Name.Parent,
+    pikepdf.Name.First, pikepdf.Name.Last, pikepdf.Name.Next,
+    pikepdf.Name.Prev, pikepdf.Name.Count,
+])
+
+
 class OutlineCopier:
     """Copy outline items from a source PDF, remapping destinations."""
 
@@ -338,8 +351,13 @@ class OutlineCopier:
         new_item = pikepdf.OutlineItem(
             title=source_item.title,
             destination=final_dest,
-            obj=copied,
         )
+        # Not obj=copied, which loses them; see _MANAGED_OUTLINE_KEYS. An /A
+        # left in copied is an action with no destination to replace it, such
+        # as a link to a web page, and goes back with the rest.
+        extras = {k: v for k, v in copied.items() if k not in _MANAGED_OUTLINE_KEYS}
+        if extras:
+            new_item._extra_dict_items = extras
 
         new_item.is_closed = (
             source_item.is_closed or pikepdf.Name.Count not in source_item.obj
@@ -352,11 +370,23 @@ class OutlineCopier:
         for child_node in node["children"]:
             self._insert_tree_node(child_node, new_item.children)
 
+        return new_item
+
     def copy_item(self, source_item, new_parent_list):
         """Copy a single outline item and its children, dropping invalid destinations."""
         node = self._build_valid_tree(source_item)
         if node is not None:
-            self._insert_tree_node(node, new_parent_list)
+            return self._insert_tree_node(node, new_parent_list)
+        return None
+
+
+def _apply_stashed_extras(items):
+    """Put back the keys `_insert_tree_node` held aside, once the outline is
+    committed and each item has the dictionary it was written as."""
+    for item in items:
+        for key, value in getattr(item, "_extra_dict_items", {}).items():
+            item.obj[key] = value
+        _apply_stashed_extras(item.children)
 
 
 def remap_link_annotations(pdf_input, pdf_output, pages, source_names=None):
@@ -540,6 +570,7 @@ def rebuild_outlines(pdf_input, pdf_output, pages, source_names=None):
     remapper = OutlineRemapper(pdf_input, pdf_output, pages)
     # preserve first-appearance order of source files, deduplicated
     ordered_file_indices = list(dict.fromkeys(row.nfile - 1 for row in pages))
+    copied = []
     with pdf_output.open_outline() as new_outline:
         for file_idx in ordered_file_indices:
             source_pdf = pdf_input[file_idx]
@@ -550,11 +581,14 @@ def rebuild_outlines(pdf_input, pdf_output, pages, source_names=None):
                     copier = OutlineCopier(remapper, file_idx, source_pdf,
                                            pdf_output, source_names)
                     for item in source_outline.root:
-                        copier.copy_item(item, new_outline.root)
+                        new_item = copier.copy_item(item, new_outline.root)
+                        if new_item is not None:
+                            copied.append(new_item)
             except pikepdf.PdfError as e:
                 warnings.warn(
                     f"Failed to copy bookmarks from document {file_idx + 1}: {e}"
                 )
+    _apply_stashed_extras(copied)
     if remapper.new_named_dests:
         write_named_dests(pdf_output, remapper.new_named_dests)
     if source_names and len(ordered_file_indices) > 1:

@@ -822,6 +822,59 @@ class TestPhase4Parity(unittest.TestCase):
         self.assertGreater(second.top(), first.top())
 
 
+class TestSavingAPdfWithoutAnExtension(unittest.TestCase):
+    """As Acrobat does: Save writes back over an opened PDF whatever its name,
+    and Save As always writes a name ending in .pdf."""
+
+    def setUp(self):
+        import shutil
+
+        from sheaf.mainwindow import MainWindow
+
+        self.path = temp_path("report")
+        shutil.copy(TEST_PDF, self.path)
+        self.win = MainWindow()
+        self.addCleanup(self.win.close)
+        self.addCleanup(setattr, self.win, "modified", False)
+        self.win.open_paths([self.path])
+        settle()
+
+    def test_save_goes_back_to_the_file_opened(self):
+        self.assertEqual(self.win.current_path, self.path)
+
+    def test_an_opened_image_is_never_saved_over(self):
+        from PIL import Image
+
+        image = temp_path("scan")
+        Image.new("RGB", (40, 60)).save(image, format="PNG")
+        self.win.open_paths([image])
+        settle()
+        self.assertIsNone(self.win.current_path)
+
+    def test_save_as_suggests_the_name_with_pdf_and_adds_it_when_deleted(self):
+        from unittest import mock
+
+        offered = {}
+        typed = os.path.join(os.path.dirname(self.path), "copy")
+
+        def dialog(_parent, _title, start, _filter):
+            offered["start"] = start
+            return typed, ""
+
+        with mock.patch("sheaf.mainwindow.QFileDialog.getSaveFileName", dialog):
+            self.assertTrue(self.win.save_as())
+        self.assertEqual(offered["start"], self.path + ".pdf")
+        self.assertTrue(os.path.isfile(typed + ".pdf"))
+        self.assertFalse(os.path.exists(typed))
+        self.assertEqual(self.win.current_path, typed + ".pdf")
+
+    def test_a_name_already_ending_in_pdf_is_left_alone(self):
+        from sheaf.mainwindow import pdf_name
+
+        self.assertEqual(pdf_name("/x/Report.PDF"), "/x/Report.PDF")
+        self.assertEqual(pdf_name("/x/report"), "/x/report.pdf")
+
+
 class TestWindowTitle(unittest.TestCase):
     """The title follows each platform's convention, not one of them everywhere.
 

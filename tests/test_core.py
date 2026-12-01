@@ -68,6 +68,60 @@ class TestLoading(QtDocumentTestCase):
         self.docs.add_file(TEST_PDF)
         self.assertEqual(len(self.docs.docs), 1)
 
+class TestFileType(unittest.TestCase):
+    """A file is known by its name, and by its contents when the name is silent."""
+
+    def test_a_pdf_without_an_extension_is_a_pdf(self):
+        import shutil
+
+        from sheaf.core import file_type
+
+        path = temp_path("report")
+        shutil.copy(TEST_PDF, path)
+        self.assertEqual(file_type(path), "application/pdf")
+
+    def test_an_image_without_an_extension_is_an_image(self):
+        from PIL import Image
+
+        from sheaf.core import file_type
+
+        path = temp_path("scan")
+        Image.new("RGB", (10, 10)).save(path, format="PNG")
+        self.assertEqual(file_type(path), "image/png")
+
+    def test_anything_else_is_neither(self):
+        from sheaf.core import file_type
+
+        path = temp_path("notes")
+        with open(path, "w", encoding="utf-8") as handle:
+            handle.write("not a document")
+        self.assertIsNone(file_type(path))
+
+    def test_the_name_still_comes_first(self):
+        from sheaf.core import file_type
+
+        self.assertEqual(file_type(temp_path("missing.pdf")), "application/pdf")
+
+
+class TestImageImport(unittest.TestCase):
+    def test_an_image_too_large_for_pillow_cannot_be_opened(self):
+        """Pillow's own error for an image past its pixel limit becomes the
+        ordinary "cannot open this file", not an unhandled exception."""
+        from unittest import mock
+
+        from PIL import Image
+
+        from sheaf.core import PDFDocError, _img_to_pdf
+
+        path = temp_path("big.png")
+        Image.new("RGB", (100, 100)).save(path)
+        # 10,000 pixels against a limit of 1,000: past twice the limit, which
+        # is where Pillow refuses rather than warns.
+        with mock.patch.object(Image, "MAX_IMAGE_PIXELS", 1000):
+            with self.assertRaises(PDFDocError):
+                _img_to_pdf([path], os.path.dirname(path))
+
+
 class TestBlankPages(QtDocumentTestCase):
     def test_creates_a_blank_document(self):
         size = Dims(612, 792)

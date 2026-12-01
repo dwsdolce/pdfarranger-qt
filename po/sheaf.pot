@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sheaf VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/dwsdolce/sheaf/issues\n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2289,6 +2289,13 @@ msgstr ""
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr ""
+
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #: sheaf/mainwindow.py
 #, python-format

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2024-02-24 20:47+0100\n"
 "Last-Translator: Jérôme Robert <jeromerobert@gmx.com>\n"
 "Language: fr\n"
@@ -3079,6 +3079,14 @@ msgstr "Numéro de page :"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Aucun document"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(selected)d sur %(count)d page sélectionnée"
+msgstr[1] "%(selected)d sur %(count)d pages sélectionnées"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

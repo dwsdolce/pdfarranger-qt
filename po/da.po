@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  pdfarranger\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2023-10-22 00:28+0200\n"
 "Last-Translator: Lrss <dev@lrss.dk>\n"
 "Language: da\n"
@@ -3034,6 +3034,14 @@ msgstr "Sidetal:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "Intet dokument"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "%(selected)d af %(count)d side valgt"
+msgstr[1] "%(selected)d af %(count)d sider valgt"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

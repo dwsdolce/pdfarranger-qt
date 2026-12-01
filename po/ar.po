@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 01:51+0000\n"
+"POT-Creation-Date: 2026-12-01 03:11+0000\n"
 "PO-Revision-Date: 2024-09-05 17:05+0300\n"
 "Last-Translator: Abdullah Albaroty <albaroty@gmail.com>\n"
 "Language: ar\n"
@@ -2970,6 +2970,18 @@ msgstr "رقم الصفحة:"
 #: sheaf/mainwindow.py
 msgid "No document"
 msgstr "لا مستند"
+
+# machine translation, unreviewed
+#: sheaf/mainwindow.py
+#, python-format
+msgid "%(selected)d of %(count)d page selected"
+msgid_plural "%(selected)d of %(count)d pages selected"
+msgstr[0] "المحدد %(selected)d من %(count)d صفحة"
+msgstr[1] "المحدد %(selected)d من %(count)d صفحة"
+msgstr[2] "المحدد %(selected)d من %(count)d صفحة"
+msgstr[3] "المحدد %(selected)d من %(count)d صفحات"
+msgstr[4] "المحدد %(selected)d من %(count)d صفحة"
+msgstr[5] "المحدد %(selected)d من %(count)d صفحة"
 
 # machine translation, unreviewed
 #: sheaf/mainwindow.py

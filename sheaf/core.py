@@ -65,6 +65,37 @@ except ImportError:  # pragma: no cover - optional dependency
 
 IMG2PDF_VERSION = "0.0.0" if img2pdf is None else img2pdf.__version__
 
+# MIME type for jp2 is missing in Python prior to 3.14
+mimetypes.add_type("image/jp2", ".jp2", strict=True)
+
+
+def file_type(path: str) -> Optional[str]:
+    """The MIME type of a file to open, or None if it is neither PDF nor image.
+
+    From the name first, as it always was. A file whose name says nothing --
+    no extension, or one nobody registered -- is then read: a PDF announces
+    itself with ``%PDF-`` within its first kilobyte, and Pillow recognises an
+    image from its contents. So a PDF saved as ``report`` opens instead of
+    being refused as an unknown format, on every platform alike. PDF Arranger
+    asks GTK for the content type on Linux only; there is no GTK here.
+    """
+    guessed = mimetypes.guess_type(path, strict=False)[0]
+    if guessed:
+        return guessed
+    try:
+        with open(path, "rb") as handle:
+            if b"%PDF-" in handle.read(1024):
+                return "application/pdf"
+    except OSError:
+        return None
+    try:
+        from PIL import Image
+
+        with Image.open(path) as image:
+            return Image.MIME.get(image.format)
+    except Exception:  # noqa: BLE001 - anything Pillow cannot read is not an image
+        return None
+
 Numeric = Union[float, int]
 
 OVERLAY = "OVERLAY"
@@ -520,8 +551,10 @@ def _img_to_pdf(images, tmp_dir, page_size=None) -> str:
         kwargs["layout_fun"] = img2pdf.get_layout_fun(page_size)
     try:
         pdf = img2pdf.convert(images, **kwargs)
-    except ValueError as e:
-        # Too small or too large image
+    except (ValueError, img2pdf.Image.DecompressionBombError) as e:
+        # Too small or too large an image. Pillow refuses one with more pixels
+        # than its safety limit by raising its own error, not ValueError, which
+        # came through as an exception rather than a file that cannot be opened.
         raise PDFDocError(str(e)) from e
     fd, pdf_file = tempfile.mkstemp(suffix=".pdf", dir=tmp_dir)
     os.close(fd)
@@ -605,9 +638,7 @@ class PDFDoc:
         else:  # When copy-pasting
             self.basename = description.split("\n")[0]
 
-        # MIME type for jp2 is missing in Python prior to 3.14
-        mimetypes.add_type("image/jp2", ".jp2", strict=True)
-        filemime = mimetypes.guess_type(self.filename, strict=False)[0]
+        filemime = file_type(self.filename)
         if not filemime:
             raise PDFDocError(_("Unknown file format") + ": " + filename)
 
@@ -625,7 +656,7 @@ class PDFDoc:
                 raise PDFDocError(
                     _("Image files are only supported with img2pdf")
                     + ": " + filename)
-            if mimetypes.guess_type(filename, strict=False)[0] not in img2pdf_supported_img:
+            if filemime not in img2pdf_supported_img:
                 raise PDFDocError(_("Image format is not supported by img2pdf") + ": " + filename)
             # Copied first, through the same seam as a PDF, so that an image
             # on a cloud-backed folder gets the same feedback: img2pdf reads
