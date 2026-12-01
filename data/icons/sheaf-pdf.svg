@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Sheaf document</title>
+  <!-- The icon a PDF carries when Sheaf is its default app: a page of the usual
+       document shape with a folded corner, in the blue of the application
+       icon, and the drawing from sheaf.svg on it, as wide as the page allows and
+       centred on it.
+       The Finder shows it where it shows an icon rather than a preview, and
+       Windows' Explorer for every PDF. tools/render_icons.py renders it for
+       packaging/make_icns.sh (sheaf-pdf.icns) and as sheaf-pdf.ico. -->
+  <defs>
+    <linearGradient id="page-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3aa0ff"/>
+      <stop offset="0.55" stop-color="#0a84ff"/>
+      <stop offset="1" stop-color="#0050d0"/>
+    </linearGradient>
+    <linearGradient id="page-gloss" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="page-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <!-- A drop shadow, written out rather than as feDropShadow, which
+           Inkscape does not implement. -->
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="8" result="offset"/>
+      <feFlood flood-color="#000000" flood-opacity="0.3"/>
+      <feComposite in2="offset" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e9eef5"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a9c8ee" stop-opacity="0.30"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <!-- A drop shadow, written out rather than as feDropShadow, which
+           Inkscape does not implement: the shadow is the shape's alpha,
+           blurred, moved and coloured, with the shape drawn over it. -->
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+      <feOffset dx="0" dy="2" result="offset"/>
+      <feFlood flood-color="#1b2a44" flood-opacity="0.28"/>
+      <feComposite in2="offset" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    </defs>
+
+  <path d="M192 64 H656 L832 240 V960 H192 Z" fill="url(#page-blue)"
+        stroke="#0050d0" stroke-width="6" stroke-linejoin="round" filter="url(#page-shadow)"/>
+  <path d="M192 64 H656 L832 240 V960 H192 Z" fill="url(#page-gloss)"/>
+  <path d="M656 64 V240 H832 Z" fill="#8cc8ff" stroke="#0050d0" stroke-width="6"
+        stroke-linejoin="round"/>
+
+  <g transform="translate(193.7 196.8) scale(4.7908)">
+
+  <!-- Everything is drawn 13 down, which centres it in the square. -->
+  <g transform="translate(0 13)">
+
+  <!-- The sheaf: three sheets fanned from a point low down. -->
+  <g filter="url(#shadow)">
+    <g transform="rotate(-20 64 104)">
+      <rect x="36" y="16" width="56" height="74" rx="5" fill="#7fcb8f" stroke="#2c6e3d" stroke-width="3"/>
+    </g>
+    <g transform="rotate(18 64 104)">
+      <rect x="36" y="16" width="56" height="74" rx="5" fill="#f4a95a" stroke="#99581a" stroke-width="3"/>
+    </g>
+    <rect x="36" y="14" width="56" height="76" rx="5" fill="url(#page)" stroke="#2f4f80" stroke-width="3"/>
+  </g>
+  <g stroke="#9aaccc" stroke-width="4.5" stroke-linecap="round">
+    <line x1="46" y1="27" x2="82" y2="27"/>
+    <rect x="42" y="32.5" width="40" height="11" rx="2" fill="#ffd84a" stroke="none"/>
+    <line x1="46" y1="38" x2="78" y2="38" stroke="#6f84a8"/>
+    <line x1="46" y1="49" x2="82" y2="49"/>
+    <line x1="46" y1="60" x2="76" y2="60"/>
+  </g>
+
+  <!-- The reader: a pair of glasses put down on the sheets, tilted and to one
+       side, arms out behind them, as glasses are left on whatever was being
+       read. Drawn level about
+       (64, 48) and then placed. -->
+  <g transform="translate(54 70) rotate(-20) scale(0.82) translate(-64 -48)">
+    <g fill="none" stroke="#f4f7fb" stroke-width="9" stroke-linecap="round">
+      <path d="M25 44 L42 49"/>
+      <path d="M103 44 L120 49"/>
+    </g>
+    <g fill="none" stroke="#b8322a" stroke-width="5" stroke-linecap="round">
+      <path d="M25 44 L42 49"/>
+      <path d="M103 44 L120 49"/>
+    </g>
+    <circle cx="42" cy="48" r="17" fill="url(#lens)"/>
+    <circle cx="86" cy="48" r="17" fill="url(#lens)"/>
+    <g filter="url(#shadow)" fill="none" stroke="#b8322a" stroke-width="5" stroke-linecap="round">
+      <circle cx="42" cy="48" r="17"/>
+      <circle cx="86" cy="48" r="17"/>
+      <path d="M57 44 Q64 37 71 44"/>
+    </g>
+    <path d="M33 41 a11 11 0 0 1 9 -5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+    <path d="M77 41 a11 11 0 0 1 9 -5" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  </g>
+
+  <!-- A light edge under the wand, so it holds on a dark background. -->
+  <line x1="122" y1="50" x2="96" y2="18" stroke="#f4f7fb" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- The arranger: a wand over the sheets, its tip sparkling. -->
+  <g filter="url(#shadow)">
+    <line x1="122" y1="50" x2="96" y2="18" stroke="#6a3fb5" stroke-width="7" stroke-linecap="round"/>
+    <line x1="100" y1="22.9" x2="96" y2="18" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M92 2 L95.5 10.5 L104 14 L95.5 17.5 L92 26 L88.5 17.5 L80 14 L88.5 10.5 Z"
+        fill="#ffd84a" stroke="#c9961a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M112 6 l1.6 3.4 l3.4 1.6 l-3.4 1.6 l-1.6 3.4 l-1.6 -3.4 l-3.4 -1.6 l3.4 -1.6 z" fill="#ffd84a"/>
+  <path d="M76 26 l1.3 2.7 l2.7 1.3 l-2.7 1.3 l-1.3 2.7 l-1.3 -2.7 l-2.7 -1.3 l2.7 -1.3 z" fill="#ffd84a"/>
+  </g>
+  </g>
+</svg>

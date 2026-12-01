@@ -78,6 +78,9 @@ Name: "pdfassoc"; Description: "Add {#MyAppName} to the ""Open with"" list for P
 [Files]
 Source: "..\dist\sheaf\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\dist\sheaf\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+; The icon PDFs carry when Sheaf opens them: the application icon on a page,
+; rendered from data\icons\sheaf-pdf.svg by tools\render_icons.py.
+Source: "..\build\icons\sheaf-pdf.ico"; DestDir: "{app}"; Flags: ignoreversion
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files
 
 [Icons]
@@ -96,7 +99,7 @@ Root: HKA; Subkey: "Software\Classes\{#MyAppProgId}"; ValueType: string; ValueNa
 ; "Acrobat" and "Edge", and a sentence there reads as a mistake.
 Root: HKA; Subkey: "Software\Classes\{#MyAppProgId}"; ValueType: string; ValueName: "FriendlyAppName"; ValueData: "{#MyAppName}"; Tasks: pdfassoc
 Root: HKA; Subkey: "Software\Classes\Applications\{#MyAppExeName}"; ValueType: string; ValueName: "FriendlyAppName"; ValueData: "{#MyAppName}"; Flags: uninsdeletekey; Tasks: pdfassoc
-Root: HKA; Subkey: "Software\Classes\{#MyAppProgId}\DefaultIcon"; ValueType: string; ValueName: ""; ValueData: "{app}\{#MyAppExeName},0"; Tasks: pdfassoc
+Root: HKA; Subkey: "Software\Classes\{#MyAppProgId}\DefaultIcon"; ValueType: string; ValueName: ""; ValueData: "{app}\sheaf-pdf.ico"; Tasks: pdfassoc
 Root: HKA; Subkey: "Software\Classes\{#MyAppProgId}\shell\open\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#MyAppExeName}"" ""%1"""; Tasks: pdfassoc
 Root: HKA; Subkey: "Software\Classes\.pdf\OpenWithProgids"; ValueType: string; ValueName: "{#MyAppProgId}"; ValueData: ""; Flags: uninsdeletevalue; Tasks: pdfassoc
 Root: HKA; Subkey: "Software\Classes\Applications\{#MyAppExeName}\SupportedTypes"; ValueType: string; ValueName: ".pdf"; ValueData: ""; Flags: uninsdeletekey; Tasks: pdfassoc

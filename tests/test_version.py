@@ -176,6 +176,20 @@ class TestBuildScripts(unittest.TestCase):
                              f"{path} is not executable in git; fix with "
                              f"git update-index --chmod=+x {path}")
 
+    def test_the_mac_bundle_gives_pdfs_a_document_icon(self):
+        """Without one, the Finder shows a plain page wherever it shows an icon
+        rather than a preview, even with Sheaf the default."""
+        spec = self.read("sheaf.spec")
+        self.assertIn('"CFBundleTypeIconFile": "sheaf-pdf.icns"', spec)
+        self.assertIn("sheaf-pdf.icns", self.read("make_icns.sh"))
+        self.assertIn('"LSHandlerRank": "Default"', spec)
+
+    def test_the_windows_installer_gives_pdfs_the_same_document_icon(self):
+        iss = self.read("sheaf.iss")
+        self.assertIn(r'Source: "..\build\icons\sheaf-pdf.ico"', iss)
+        self.assertIn(r'DefaultIcon"; ValueType: string; ValueName: ""; '
+                      r'ValueData: "{app}\sheaf-pdf.ico"', iss)
+
     def test_the_spec_bundles_the_build_number(self):
         spec = self.read("sheaf.spec")
         self.assertIn("version_build", spec)

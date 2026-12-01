@@ -17,6 +17,7 @@
 - Bookmarks keep their colour and bold or italic style when a single page is exported to its own file.
 - An image too large to import is refused with a message, instead of failing with an error.
 - On macOS, the Dock keeps Sheaf's rounded blue icon once Sheaf has started, instead of switching to the bare drawing.
+- With Sheaf as your default PDF app, PDFs carry a Sheaf document icon — a blue page with Sheaf's drawing on it. On macOS it replaces the plain page wherever the Finder shows an icon rather than a preview of the first page; on Windows it replaces Sheaf's application icon in Explorer.
 
 ---
 

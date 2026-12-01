@@ -27,6 +27,8 @@ the only source:
 
 - ``data/icons/sheaf.svg`` -- the drawing on its own,
   which Windows and Linux show;
+- ``data/icons/sheaf-pdf.svg`` -- the drawing on a blue page: the icon a PDF
+  carries when Sheaf is its default app, in the Finder and in Explorer;
 - ``data/icons/sheaf-macos.svg`` -- the same drawing on a rounded square, which
   is what the Dock expects.
 
@@ -40,6 +42,11 @@ What comes out, and who reads it:
     The Linux AppImage, .deb and .rpm.
 ``sheaf-macos-1024.png``
     ``packaging/make_icns.sh``, which scales it into the .icns.
+``sheaf-pdf-1024.png``
+    ``packaging/make_icns.sh`` again, for the PDF document icon.
+``sheaf-pdf.ico``
+    The same document icon for Windows, which the installer copies beside the
+    executable and names as the icon of PDFs when Sheaf opens them.
 
 Qt renders the SVGs, because Qt is what draws the application and is already
 installed wherever it is built; rsvg-convert or Inkscape would be another tool
@@ -55,6 +62,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAWING = os.path.join(ROOT, "data", "icons", "sheaf.svg")
 MACOS = os.path.join(ROOT, "data", "icons", "sheaf-macos.svg")
+DOCUMENT = os.path.join(ROOT, "data", "icons", "sheaf-pdf.svg")
 OUT = os.path.join(ROOT, "build", "icons")
 
 #: The sizes in the .ico. 256 is the largest the format holds.
@@ -95,11 +103,17 @@ def main() -> int:
     os.makedirs(OUT, exist_ok=True)
     drawing = renderer(DRAWING)
 
-    images = [render(drawing, size) for size in ICO_SIZES]
-    ico = os.path.join(OUT, "sheaf.ico")
-    images[-1].save(ico, sizes=[(s, s) for s in ICO_SIZES], append_images=images[:-1])
-    images[-1].save(os.path.join(OUT, "sheaf-256.png"))
+    def save_ico(svg, name):
+        images = [render(svg, size) for size in ICO_SIZES]
+        images[-1].save(os.path.join(OUT, name), sizes=[(s, s) for s in ICO_SIZES],
+                        append_images=images[:-1])
+        return images[-1]
+
+    save_ico(drawing, "sheaf.ico").save(os.path.join(OUT, "sheaf-256.png"))
     render(renderer(MACOS), 1024).save(os.path.join(OUT, "sheaf-macos-1024.png"))
+    document = renderer(DOCUMENT)
+    render(document, 1024).save(os.path.join(OUT, "sheaf-pdf-1024.png"))
+    save_ico(document, "sheaf-pdf.ico")
 
     for name in sorted(os.listdir(OUT)):
         print(f"  {os.path.relpath(os.path.join(OUT, name), ROOT)}")
