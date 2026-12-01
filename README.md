@@ -100,9 +100,9 @@ message-box recorders — and `tests/support.py` the shared helpers and fixture 
 
 ## Building installers
 
-One script per platform in [packaging/](packaging/). Each does the same four things —
-compile the translation catalogues, stamp the build number from git, run PyInstaller,
-then wrap the result in the platform's installer format.
+One script per platform in [packaging/](packaging/). Each does the same five things —
+compile the translation catalogues, render the icons from their SVGs, stamp the build
+number from git, run PyInstaller, then wrap the result in the platform's installer format.
 
 | Platform | Command | Produces |
 | --- | --- | --- |

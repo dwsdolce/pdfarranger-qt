@@ -141,7 +141,9 @@ def icon_path() -> Optional[str]:
         candidates = [os.path.join(sys._MEIPASS, "sheaf.ico")]
     else:
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-        candidates = [os.path.join(root, "data", "sheaf.ico")]
+        # Rendered from the SVG by tools/render_icons.py, which every build
+        # runs; a fresh checkout has none until it has been run once.
+        candidates = [os.path.join(root, "build", "icons", "sheaf.ico")]
     for path in candidates:
         if os.path.isfile(path):
             return path

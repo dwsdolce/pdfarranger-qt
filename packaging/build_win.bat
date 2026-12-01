@@ -60,6 +60,17 @@ if errorlevel 1 (
 )
 
 REM ===============================================
+REM Render the icons
+REM ===============================================
+REM From the SVGs in data\icons into build\icons, which the spec and the
+REM installer read.
+python tools\render_icons.py
+if errorlevel 1 (
+    echo Rendering the icons failed
+    exit /b 1
+)
+
+REM ===============================================
 REM Generate version_build from the git commit count
 REM ===============================================
 python tools\gen_version_build.py

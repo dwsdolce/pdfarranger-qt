@@ -1,57 +1,49 @@
 #!/bin/bash
 #
-# Build build/sheaf.icns from the hicolor icon set.
+# Build build/sheaf.icns from the macOS icon, build/icons/sheaf-macos-1024.png.
 #
 #   packaging/make_icns.sh
 #
 # macOS only: uses sips and iconutil, which ship with the system. Called by
-# packaging/build_mac; the result is generated rather than committed so there is
-# no second copy of the artwork to keep in step.
+# packaging/build_mac; the result is generated rather than committed.
 #
-# The scalable SVG would be the better source, but rendering it needs
-# rsvg-convert or Inkscape, neither of which is on a stock macOS. The 256px PNG
-# is upscaled for the 512 and 1024 slots instead, which the Finder only shows at
-# large icon sizes.
+# macOS has its own icon: the drawing on a rounded square, as the Dock
+# expects, where Windows and Linux use the drawing alone. Its source is
+# data/icons/macos/sheaf.svg, which tools/render_icons.py renders at 1024px
+# before this runs; every slot is scaled down from that.
 
 set -e
 
 cd "$(dirname "$0")/.."
 
-SRC_DIR=data/icons/hicolor
 OUT_DIR=build
 ICONSET="$OUT_DIR/sheaf.iconset"
-LARGEST="$SRC_DIR/256x256/apps/sheaf.png"
+LARGEST=build/icons/sheaf-macos-1024.png
 
 if [ ! -f "$LARGEST" ]; then
-    echo "make_icns: $LARGEST is missing"
+    echo "make_icns: $LARGEST is missing - run tools/render_icons.py"
     exit 1
 fi
 
 rm -rf "$ICONSET"
 mkdir -p "$ICONSET"
 
-# Sizes macOS wants, and where each comes from. Anything at or below 256 uses
-# the hand-drawn PNG of that size where one exists; the rest are scaled.
-copy_or_scale() {
+# Sizes macOS wants, each scaled down from the 1024.
+scale() {
     local size="$1" name="$2"
-    local exact="$SRC_DIR/${size}x${size}/apps/sheaf.png"
-    if [ -f "$exact" ]; then
-        cp "$exact" "$ICONSET/$name"
-    else
-        sips -z "$size" "$size" "$LARGEST" --out "$ICONSET/$name" >/dev/null
-    fi
+    sips -z "$size" "$size" "$LARGEST" --out "$ICONSET/$name" >/dev/null
 }
 
-copy_or_scale 16   icon_16x16.png
-copy_or_scale 32   icon_16x16@2x.png
-copy_or_scale 32   icon_32x32.png
-copy_or_scale 64   icon_32x32@2x.png
-copy_or_scale 128  icon_128x128.png
-copy_or_scale 256  icon_128x128@2x.png
-copy_or_scale 256  icon_256x256.png
-copy_or_scale 512  icon_256x256@2x.png
-copy_or_scale 512  icon_512x512.png
-copy_or_scale 1024 icon_512x512@2x.png
+scale 16   icon_16x16.png
+scale 32   icon_16x16@2x.png
+scale 32   icon_32x32.png
+scale 64   icon_32x32@2x.png
+scale 128  icon_128x128.png
+scale 256  icon_128x128@2x.png
+scale 256  icon_256x256.png
+scale 512  icon_256x256@2x.png
+scale 512  icon_512x512.png
+cp "$LARGEST" "$ICONSET/icon_512x512@2x.png"
 
 iconutil -c icns "$ICONSET" -o "$OUT_DIR/sheaf.icns"
 rm -rf "$ICONSET"

@@ -5,11 +5,12 @@ Build from the repository root:
 
     pip install -e ".[dev]"
     python tools/build_mo.py            # translations must exist first
+    python tools/render_icons.py        # and the icons
     python tools/gen_version_build.py   # stamps the build number from git
     pyinstaller -y packaging/sheaf.spec
 
 Or just run `packaging/build_win` (bash) / `packaging\\build_win.bat` (cmd),
-which does all four and then builds the installer.
+which does all five and then builds the installer.
 """
 
 import os
@@ -55,9 +56,12 @@ if os.path.isdir(mo_root):
 else:
     print("WARNING: build/mo is missing - run tools/build_mo.py for translations")
 
-icon_ico = os.path.join(project_root, "data", "sheaf.ico")
+# Rendered from data/icons by tools/render_icons.py, not committed.
+icon_ico = os.path.join(project_root, "build", "icons", "sheaf.ico")
 if os.path.isfile(icon_ico):
     datas.append((icon_ico, "."))
+else:
+    print("WARNING: build/icons/sheaf.ico is missing - run tools/render_icons.py")
 
 # Shown by Help > Release Notes, found by app.release_notes_path() under the
 # same docs/ it has in the repository.

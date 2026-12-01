@@ -113,6 +113,16 @@ if [ $? -ne 0 ]; then
 fi
 
 #===============================================
+# Render the icons
+#===============================================
+# From the SVGs in data/icons into build/icons, which the spec and the packages read.
+python tools/render_icons.py
+if [ $? -ne 0 ]; then
+    echo "Rendering the icons failed"
+    exit 1
+fi
+
+#===============================================
 # Generate version_build from the git commit count
 #===============================================
 # Writes sheaf/version_build, which the spec bundles so the
@@ -174,7 +184,7 @@ if [ "$mode" = "app" ]; then
 fi
 
 ARCH=$(uname -m)
-ICON=data/icons/hicolor/256x256/apps/sheaf.png
+ICON=build/icons/sheaf-256.png
 
 #===============================================
 # Assemble AppDir and build the AppImage

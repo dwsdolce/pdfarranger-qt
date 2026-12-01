@@ -123,6 +123,16 @@ if [ $? -ne 0 ]; then
 fi
 
 #===============================================
+# Render the icons
+#===============================================
+# From the SVGs in data/icons into build/icons, which the spec and make_icns.sh read.
+python tools/render_icons.py
+if [ $? -ne 0 ]; then
+    echo "Rendering the icons failed"
+    exit 1
+fi
+
+#===============================================
 # Generate the .icns from the hicolor icon set
 #===============================================
 ./packaging/make_icns.sh

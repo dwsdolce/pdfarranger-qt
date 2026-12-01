@@ -61,6 +61,11 @@ jobs:
       - name: Compile the message catalogues
         run: python tools/build_mo.py
 
+      # The icons are rendered from their SVGs, not committed; the spec bundles
+      # build/icons/sheaf.ico and --self-test checks it is there.
+      - name: Render the icons
+        run: python tools/render_icons.py
+
       - name: Stamp the build number
         run: python tools/gen_version_build.py
 

@@ -72,6 +72,11 @@ jobs:
       - name: Compile the message catalogues
         run: python tools/build_mo.py
 
+      # The window icon is rendered from its SVG into build/icons, and
+      # tests/test_i18n.py checks the application finds it there.
+      - name: Render the icons
+        run: python tools/render_icons.py
+
       # Documentation hygiene, and the rule that the source never refers to
       # the documentation tree. A tool rather than a test, because a test that
       # reads that tree is a test that depends on it -- and the whole point is
