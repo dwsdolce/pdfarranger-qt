@@ -173,7 +173,19 @@ def install_icon(app) -> bool:
     Windows' icon cache when frozen. The artwork was already being bundled by
     the PyInstaller spec and simply never asked for at runtime.
     """
-    path = icon_path()
+    if sys.platform == "darwin":
+        # On macOS this call sets the Dock icon too. A built app already has
+        # the right one -- the rounded square from its .icns -- and setting
+        # the .ico replaced it a moment after launch with the bare drawing.
+        if getattr(sys, "frozen", False):
+            return True
+        # From source there is no bundle, so the same rounded square is set
+        # here, as tools/render_icons.py rendered it for the .icns.
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        tile = os.path.join(root, "build", "icons", "sheaf-macos-1024.png")
+        path = tile if os.path.isfile(tile) else icon_path()
+    else:
+        path = icon_path()
     if path is None:
         return False
     icon = QIcon(path)

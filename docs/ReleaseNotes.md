@@ -16,6 +16,7 @@
 
 - Bookmarks keep their colour and bold or italic style when a single page is exported to its own file.
 - An image too large to import is refused with a message, instead of failing with an error.
+- On macOS, the Dock keeps Sheaf's rounded blue icon once Sheaf has started, instead of switching to the bare drawing.
 
 ---
 

@@ -417,6 +417,41 @@ class TestApplicationIcon(unittest.TestCase):
         self.assertFalse(win.windowIcon().isNull(),
                          "the window inherited no icon")
 
+    def test_a_built_mac_app_keeps_its_bundle_icon(self):
+        """Setting one on macOS sets the Dock icon, which replaced the
+        rounded square from the .icns with the bare drawing."""
+        import sys
+        import unittest.mock
+
+        from PySide6.QtWidgets import QApplication
+
+        from sheaf.app import install_icon
+
+        app = unittest.mock.Mock(spec=QApplication)
+        with unittest.mock.patch.object(sys, "platform", "darwin"), \
+             unittest.mock.patch.object(sys, "frozen", True, create=True):
+            self.assertTrue(install_icon(app))
+        app.setWindowIcon.assert_not_called()
+
+    def test_from_source_a_mac_gets_the_rounded_square(self):
+        import sys
+        import unittest.mock
+
+        from PySide6.QtWidgets import QApplication
+
+        from sheaf import app as app_module
+
+        tile = os.path.join(os.path.dirname(os.path.dirname(app_module.__file__)),
+                            "build", "icons", "sheaf-macos-1024.png")
+        if not os.path.isfile(tile):
+            self.skipTest("tools/render_icons.py has not been run")
+        app = unittest.mock.Mock(spec=QApplication)
+        with unittest.mock.patch.object(sys, "platform", "darwin"), \
+             unittest.mock.patch("sheaf.app.QIcon") as icon:
+            icon.return_value.isNull.return_value = False
+            self.assertTrue(app_module.install_icon(app))
+        icon.assert_called_once_with(tile)
+
     def test_the_frozen_build_looks_where_pyinstaller_puts_it(self):
         import sys
         import unittest.mock
